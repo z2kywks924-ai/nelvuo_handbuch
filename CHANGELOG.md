@@ -2,6 +2,18 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 15.11.2026 · NELVUO beta.341 · Zimmer bei Anfrage blockieren, Übernehmen legt Buchung an
+
+Wunsch Mike 15.11.2026: „nach eingang einer Buchungsanfrage sollte ein Zimmer der Kategorie blockiert sein“ und „mit Buchung übernehmen sollte die Buchung zustande kommen, als Formular mit der Möglichkeit der Zimmervergabe“.
+
+**In NELVUO (Repo nelvuo, beta.341)**
+- Offene Anfragen blockieren je Zimmer eine Einheit der Kategorie (Buchungsformular, Channex/Portale, Google, Belegungsplan „ohne Zimmer“) bis Übernahme, Absage, „Blockierung aufheben“ oder Ablauf der Haltefrist (Standard 3 Tage, Einstellung in Gäste & Mails).
+- „Übernehmen“ öffnet ein Fenster mit Zimmerauswahl und legt die Buchung direkt an; „Im Formular“ wie bisher.
+
+**Im Handbuch**
+- Seite `/reservierung`: Schritt `#anfragen` angepasst, neuer Schritt `#blockieren`.
+- Seite `/neuigkeiten`: Abschnitt `beta-341`.
+
 ## 15.11.2026 · NELVUO beta.340 · Buchungsanfrage und Danke-Seite
 
 Wunsch Mike 15.11.2026: „da sollte stehen Buchungsanfrage mit dem Hinweis das eine Buchung mit der Bestätigung zustande kommt“ und „nach absenden muss der Kunde zur dankeseite weiter geleitet werden“.
