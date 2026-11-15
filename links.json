@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "base_url": "https://handbuch.nelvuo.de",
+  "description": "Stabile Direktlinks für die kontextbezogene Hilfe in NELVUO.",
+  "pages": [
+    {"id":"start","title":"Willkommen","url":"https://handbuch.nelvuo.de/"},
+    {"id":"schnellstart","title":"Schnellstart","url":"https://handbuch.nelvuo.de/schnellstart"},
+    {"id":"betrieb","title":"Betrieb und Buchungsplan","url":"https://handbuch.nelvuo.de/betrieb"},
+    {"id":"buchungsakte","title":"Buchungsakte","url":"https://handbuch.nelvuo.de/buchungsakte"},
+    {"id":"gaeste","title":"Gäste und Kundenkartei","url":"https://handbuch.nelvuo.de/gaeste"},
+    {"id":"anreise-abreise","title":"Anreise und Abreise","url":"https://handbuch.nelvuo.de/anreise-abreise"},
+    {"id":"fruehstueck","title":"Frühstück","url":"https://handbuch.nelvuo.de/fruehstueck"},
+    {"id":"housekeeping","title":"Housekeeping","url":"https://handbuch.nelvuo.de/housekeeping"},
+    {"id":"roomservice","title":"Roomservice","url":"https://handbuch.nelvuo.de/roomservice"},
+    {"id":"rezeption-verkauf","title":"Rezeptionsverkauf","url":"https://handbuch.nelvuo.de/rezeption-verkauf"},
+    {"id":"kasse-tse","title":"Kasse und TSE","url":"https://handbuch.nelvuo.de/kasse-tse"},
+    {"id":"rechnungen","title":"Rechnungen","url":"https://handbuch.nelvuo.de/rechnungen"},
+    {"id":"preise","title":"Preise und Raten","url":"https://handbuch.nelvuo.de/preise"},
+    {"id":"zimmer","title":"Zimmer und Ausstattung","url":"https://handbuch.nelvuo.de/zimmer"},
+    {"id":"mail","title":"E-Mail und Mailings","url":"https://handbuch.nelvuo.de/mail"},
+    {"id":"onlinebuchung","title":"Onlinebuchung und WordPress","url":"https://handbuch.nelvuo.de/onlinebuchung"},
+    {"id":"channelmanager","title":"Channel-Manager","url":"https://handbuch.nelvuo.de/channelmanager"},
+    {"id":"buchhaltung","title":"Buchhaltung und Export","url":"https://handbuch.nelvuo.de/buchhaltung"},
+    {"id":"benutzer","title":"Mitarbeiter und Rechte","url":"https://handbuch.nelvuo.de/benutzer"},
+    {"id":"schnittstellen","title":"Schnittstellen und API","url":"https://handbuch.nelvuo.de/schnittstellen"},
+    {"id":"verwaltung","title":"Verwaltung und Updates","url":"https://handbuch.nelvuo.de/verwaltung"},
+    {"id":"hilfe","title":"Hilfe und Problembehebung","url":"https://handbuch.nelvuo.de/hilfe"}
+  ]
+}
