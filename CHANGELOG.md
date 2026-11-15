@@ -11,7 +11,7 @@ Wunsch Mike 15.11.2026: „bei den Fastenraten müssen wir von dem reinen Übern
 - Rechnung: eigene Zeile je Anteil, Gesamtpreis unverändert.
 
 **Im Handbuch**
-- Seite `/raten`: neuer Schritt „Steueranteile, z. B. Betreuung bei Fasten“ (`#steueranteile`).
+- Seite `/preise`: neuer Schritt „Steueranteile, z. B. Betreuung bei Fasten“ (`#steueranteile`).
 - Seite `/neuigkeiten`: Abschnitt `beta-337`.
 
 ## 15.11.2026 · NELVUO beta.336 · Schnellansichten statt Filter
