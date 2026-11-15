@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 15.11.2026 · NELVUO beta.338 · Knopf über dem Plan entfällt
+
+Wunsch Mike 15.11.2026: „der Button kann weg, mit dem Reiter elegant gelöst“.
+
+**In NELVUO (Repo nelvuo, beta.338)**
+- Knopf „▸ Schnellansichten“ über der Belegungsmatrix entfernt; Auf-/Zuklappen nur noch über den Reiter „» Schnellansichten“ und „«“.
+
+**Im Handbuch**
+- Seite `/betrieb`, Schritt `#schnellansichten`: Satz zum Knopf gestrichen.
+- Seite `/neuigkeiten`: Abschnitt `beta-338`.
+
 ## 15.11.2026 · NELVUO beta.337 · Steueranteile in Raten, Fasten-Betreuung 40 % zu 19 %
 
 Wunsch Mike 15.11.2026: „bei den Fastenraten müssen wir von dem reinen Übernachtungspreis 40% als Betreuungsanteil separat versteuern …“ und „wir müssen das für die bestehenden Fastenprogramme mit einbauen“.
