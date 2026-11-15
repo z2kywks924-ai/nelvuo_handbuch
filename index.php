@@ -27,6 +27,16 @@ $pages = [
         ],
         'tips'=>['Wenn Sie unsicher sind, öffnen Sie die Buchungsakte statt Daten an mehreren Stellen zu ändern.'],
     ],
+    'einfache-ansicht' => [
+        'title'=>'Einfache Ansicht', 'group'=>'Start', 'icon'=>'▢',
+        'intro'=>'Die einfache Ansicht ist eine aufgeräumte Startseite für die Rezeption: wenige große Kacheln, große Schrift und große Knöpfe. Welche Kacheln erscheinen, legt die Administration je Benutzergruppe fest.',
+        'steps'=>[
+            ['id'=>'kacheln', 'title'=>'Die Kacheln', 'text'=>'Anreisen heute, Abreisen heute, Gäste im Haus, Neue Buchung, Belegungsplan, Kasse, Frühstück, Zimmer & Reinigung und Tageswechsel. Die Zahl auf einer Kachel zeigt, was noch offen ist.'],
+            ['id'=>'vollansicht', 'title'=>'Zur Vollansicht wechseln', 'text'=>'Wer es darf, kommt über den Knopf „Vollansicht“ zu allen Bereichen. „Einfache Ansicht“ führt zurück; die Wahl gilt bis zum Abmelden.'],
+            ['id'=>'sprache', 'title'=>'Sprache wählen', 'text'=>'Der Sprachknopf oben (z. B. 🌐 DE) bietet Deutsch, Englisch, Polnisch, Russisch, Kroatisch und Bosnisch. Die Wahl gilt für Ihren Benutzer an jedem Arbeitsplatz.'],
+        ],
+        'tips'=>['„← Zurück zur Startseite“ führt immer zu den Kacheln zurück.'],
+    ],
     'betrieb' => [
         'title'=>'Betrieb und Buchungsplan', 'group'=>'Tagesgeschäft', 'icon'=>'▦',
         'intro'=>'Der Buchungsplan ist Ihre zentrale Arbeitsfläche. Jede Zeile steht für ein Zimmer, jeder Balken für einen Aufenthalt.',
@@ -49,6 +59,51 @@ $pages = [
         ],
         'tips'=>['Eine Rechnungsanschrift können Sie vor Rechnungsfreigabe korrigieren. Inhaltliche Rechnungsänderungen erfolgen über Storno und Neurechnung.'],
     ],
+    'reservierung' => [
+        'title'=>'Reservierung und Anfragen', 'group'=>'Tagesgeschäft', 'icon'=>'✎',
+        'intro'=>'Unter Betrieb › Reservierung & Anfragen legen Sie neue Buchungen an, übernehmen Anfragen von der Website und verwalten befristete Optionen.',
+        'steps'=>[
+            ['id'=>'neu', 'title'=>'Neue Reservierung anlegen', 'text'=>'Tippen Sie den Nachnamen ein. Schon ab zwei Buchstaben schlägt NELVUO vorhandene Gäste mit Ort und letztem Aufenthalt vor. Ein Klick übernimmt die Angaben. Nach einer vollständigen Postleitzahl ergänzt NELVUO den Ort von selbst.'],
+            ['id'=>'aufenthalt', 'title'=>'Aufenthalt festlegen', 'text'=>'Wählen Sie Anreise, Abreise, Zimmerkategorie, Rate und Zimmer. Ein Arrangement setzt Kategorie, Rate und Abreise selbst. Der Preis ist immer brutto: Preis der Rate, pro Nacht oder gesamt für den Aufenthalt.'],
+            ['id'=>'anfragen', 'title'=>'Offene Anfragen übernehmen', 'text'=>'Anfragen aus dem Buchungsformular und dem WordPress-Plugin sind noch keine Buchung. „Übernehmen“ trägt sie ins Formular ein, erst dort entsteht die feste Buchung. „Ablehnen“ verlangt einen Grund. „Alle Angaben anzeigen“ zeigt alles, was auch in der Mail an das Haus steht.'],
+            ['id'=>'optionen', 'title'=>'Optionen', 'text'=>'Eine Option hält ein Zimmer bis zu einem Datum frei. Läuft sie ab, ist das Zimmer automatisch wieder frei.'],
+        ],
+        'tips'=>['Hat eine Rate feste Anreisetage, warnt das Formular bei einem anderen Termin. Mit „Abweichung mit dem Gast abgestimmt?“ buchen Sie trotzdem; die Buchung erhält einen Vermerk.'],
+    ],
+    'gruppen' => [
+        'title'=>'Gruppenbuchungen', 'group'=>'Tagesgeschäft', 'icon'=>'⧉',
+        'intro'=>'Eine Gruppenbuchung fasst mehrere Zimmer unter einem Bucher zusammen. Jedes Zimmer bleibt trotzdem eine eigene Buchung mit eigener Akte.',
+        'steps'=>[
+            ['id'=>'anlegen', 'title'=>'Gruppe anlegen', 'text'=>'Betrieb › Gruppen › „Neue Gruppenbuchung“ oder der Knopf „Gruppenbuchung“ über dem Belegungsplan: Name der Gruppe, Bucher, Zeitraum und die Anzahl der Zimmer. NELVUO schlägt die ersten freien Zimmer vor; Sie haken an, welche genau.'],
+            ['id'=>'ganz-oder-gar-nicht', 'title'=>'Ganz oder gar nicht', 'text'=>'Ist ein Zimmer im Zeitraum belegt, legt NELVUO nichts an und nennt das Zimmer. So entsteht nie eine halbe Gruppe.'],
+            ['id'=>'gruppenakte', 'title'=>'Gruppenakte nutzen', 'text'=>'In der Gruppenakte fügen Sie Zimmer hinzu, ordnen Gäste zu, buchen Produkte je Zimmer (z. B. ein Lunchpaket nur für Zimmer 3), lösen eine Buchung aus der Gruppe oder stornieren die Gruppe.'],
+            ['id'=>'abrechnung', 'title'=>'Abrechnen', 'text'=>'Abgerechnet wird getrennt (jedes Zimmer selbst) oder über die Gruppe: als Gruppenrechnung an den Bucher, als Einzelrechnung je Zimmer oder als aufgeteilte Rechnung. Alles zusammen ergibt immer genau die Gesamtsumme.'],
+        ],
+        'tips'=>['Für Gruppen ab drei Zimmern können eigene Stornobedingungen gelten.'],
+    ],
+    'storno' => [
+        'title'=>'Stornieren und Nichtanreise', 'group'=>'Tagesgeschäft', 'icon'=>'✕',
+        'intro'=>'Storno und Nichtanreise (No-Show) sehen ähnlich aus, werden steuerlich aber unterschiedlich behandelt. NELVUO führt Sie durch beide Wege.',
+        'steps'=>[
+            ['id'=>'stornieren', 'title'=>'Stornieren', 'text'=>'Der Gast sagt vor der Anreise ab. Rechtsklick auf den Balken im Belegungsplan › „Stornieren …“ oder in der Buchungsakte „Stornieren“. Stornokosten sind pauschalierter Schadensersatz ohne Umsatzsteuer.'],
+            ['id'=>'noshow', 'title'=>'Nichtanreise (No-Show)', 'text'=>'Der Gast erscheint ohne Absage nicht. Der Knopf ist ab dem Anreisetag aktiv. Berechnet wird der eingestellte Anteil mit den normalen Steuersätzen der gebuchten Leistung.'],
+            ['id'=>'abfrage', 'title'=>'Die Abfrage', 'text'=>'Oben stehen die geltenden Bedingungen, die Tage bis zur Anreise und die greifende Stufe, z. B. „13 bis 8 Tage vor Anreise: 50 %“. Frühstück, Kurtaxe und ausgenommene Leistungen werden nicht berechnet. Ändern Sie den Prozentsatz, ist ein Grund Pflicht.'],
+            ['id'=>'gutschrift', 'title'=>'Gutschrift als Gutschein', 'text'=>'Bei Fastenbuchungen kann statt Stornokosten eine Gutschrift als Gutschein ausgestellt werden. NELVUO legt dafür einen echten Gutschein mit Nummer und Code an.'],
+            ['id'=>'gast-storniert', 'title'=>'Storno durch den Gast', 'text'=>'Bei Direktbuchungen enthält die Buchungsbestätigung einen Link, mit dem der Gast innerhalb von 24 Stunden kostenfrei storniert. Das Haus erhält dazu eine Mail.'],
+        ],
+        'tips'=>['Nach dem Storno ist das Zimmer sofort wieder frei, auch für die angeschlossenen Portale.'],
+    ],
+    'ressourcen' => [
+        'title'=>'Ressourcen: Räume, Fahrzeuge, Geräte', 'group'=>'Tagesgeschäft', 'icon'=>'◫',
+        'intro'=>'Ressourcen sind alles, was zusätzlich zu den Zimmern gebucht wird: Yogaraum, Seminarraum, Sauna, Kleinbus oder Fahrräder. Jede Ressource hat eine eigene Zeile im Belegungsplan.',
+        'steps'=>[
+            ['id'=>'anlegen', 'title'=>'Ressource anlegen', 'text'=>'Administration › Haus & Zimmer › Ressourcen › „Neue Ressource“: Name, Art, Plätze, exklusiv oder geteilt, Beschreibung und Preis. Ressourcen werden nicht gelöscht, nur deaktiviert.'],
+            ['id'=>'buchen', 'title'=>'Einer Buchung hinzufügen', 'text'=>'In der Buchungsakte unter „Ressourcen“ oder per Doppelklick auf einen Tag in der Zeile der Ressource. Gebucht werden ganze Tage innerhalb des Aufenthalts, wahlweise mit Uhrzeit.'],
+            ['id'=>'ueberschneidung', 'title'=>'Überschneidungen', 'text'=>'Exklusive Ressourcen lassen keine Überschneidung zu. Bei geteilten Ressourcen dürfen sich Belegungen überschneiden, solange die Plätze reichen.'],
+            ['id'=>'gruppenanfrage', 'title'=>'In der Gruppenanfrage anbieten', 'text'=>'Mit „In der Gruppenanfrage (Website) anbieten“ erscheint die Ressource mit Preis in der Gruppenanfrage des Buchungsformulars.'],
+        ],
+        'tips'=>['Eine Ressourcenbelegung erzeugt keine Rechnungsposition. Soll sie etwas kosten, buchen Sie ein Produkt auf die Buchung.'],
+    ],
     'gaeste' => [
         'title'=>'Gäste und Kundenkartei', 'group'=>'Gäste & Verkauf', 'icon'=>'☺',
         'intro'=>'Die Kundenkartei spart Zeit und macht den Aufenthalt persönlicher – ohne unnötige Daten zu sammeln.',
@@ -70,6 +125,26 @@ $pages = [
         ],
         'tips'=>['Bei einer unklaren Zahlung nicht raten: markieren Sie den Vorgang und holen Sie die zuständige Person hinzu.'],
     ],
+    'tageslisten' => [
+        'title'=>'Tageslisten zum Drucken', 'group'=>'Tagesgeschäft', 'icon'=>'☰',
+        'intro'=>'Die Tageslisten zeigen auf Papier, was heute zu tun ist: Anreisen und Abreisen, Hausgäste, Zimmerservice, Frühstück und Hausmeister.',
+        'steps'=>[
+            ['id'=>'oeffnen', 'title'=>'Listen öffnen', 'text'=>'Oben in der Kopfleiste auf „Listen“, im Betrieb über „Tageslisten“ oder in der einfachen Ansicht über die Kachel. Den Tag wählen Sie mit ◀ ▶, dem Kalender, „Heute“ oder „Morgen“.'],
+            ['id'=>'inhalt', 'title'=>'Welche Listen es gibt', 'text'=>'Anreisen & Abreisen nach Zimmer sortiert, Hausgäste der Nacht, Zimmerservice mit End- und Zwischenreinigung, Frühstück mit Zimmern und Fasten, Hausmeister mit allen offenen Aufträgen.'],
+            ['id'=>'drucken', 'title'=>'Drucken', 'text'=>'„Liste drucken“ druckt die gewählte Liste auf A4, „Alle Listen drucken“ jede Liste auf eine eigene Seite. Die Kästchen links sind zum Abhaken auf Papier.'],
+        ],
+        'tips'=>['Ein Klick auf eine Buchung in der Liste öffnet direkt die Buchungsakte.'],
+    ],
+    'tageswechsel' => [
+        'title'=>'Geschäftstag und Tageswechsel', 'group'=>'Tagesgeschäft', 'icon'=>'◐',
+        'intro'=>'Alles, was in NELVUO „heute“ ist – Anreisen, Abreisen, Frühstück, Kasse und Buchungsdatum – richtet sich nach dem Geschäftstag. Die Rezeption sieht ihn oben im Betrieb.',
+        'steps'=>[
+            ['id'=>'automatisch', 'title'=>'Automatischer Wechsel', 'text'=>'Der Tag wechselt zur eingestellten Uhrzeit, ab Werk um Mitternacht.'],
+            ['id'=>'manuell', 'title'=>'Manueller Wechsel', 'text'=>'Nach Mitternacht zeigt die Rezeption „Tageswechsel durchführen“. Die Prüfliste nennt Anreisen ohne Check-in, Abreisen ohne Check-out, offene Kassenvorgänge und das Frühstück am neuen Morgen.'],
+            ['id'=>'einstellen', 'title'=>'Einstellen', 'text'=>'Administration › Kasse & Finanzen › Kasse & Meldungen › Tageswechsel, wahlweise mit automatischem Z-Bericht.'],
+        ],
+        'tips'=>['Beim Wechsel werden keine Buchungen verändert. Offene Anreisen und Abreisen klärt die Rezeption.'],
+    ],
     'fruehstueck' => [
         'title'=>'Frühstück', 'group'=>'Tagesgeschäft', 'icon'=>'☕',
         'intro'=>'Die Frühstücksseite zeigt, wer heute zum Frühstück erwartet wird – sauber getrennt nach Zimmer, Personen und Hinweisen.',
@@ -77,6 +152,7 @@ $pages = [
             ['title'=>'Liste öffnen','text'=>'Wählen Sie den gewünschten Tag. Prüfen Sie Zimmer, Personenzahl und besondere Hinweise.'],
             ['title'=>'Frühstück aufbuchen','text'=>'Bei einer Zimmerbuchung wird Frühstück als Leistung auf das Gästekonto gebucht. Bei externen Gästen kassieren Sie direkt bar oder mit Karte.'],
             ['title'=>'Änderungen erfassen','text'=>'Korrigieren Sie fehlende oder zusätzliche Personen am selben Tag. Die Buchungsakte hält die Änderung fest.'],
+            ['id'=>'tablet', 'title'=>'Frühstücks-Tablet am Eingang', 'text'=>'Am Eingang des Frühstücksraums melden sich Gäste mit der Zimmernummer an. Die Rezeption sieht sofort, wer schon da war. Eine Teilnahme erzeugt keine Belastung.'],
         ],
         'tips'=>['Frühstück und Getränke können unterschiedliche Mehrwertsteuersätze haben. Ändern Sie diese Zuordnung nur in der Konfiguration.'],
     ],
@@ -100,6 +176,17 @@ $pages = [
         ],
         'tips'=>['Bei falscher Buchung nicht einfach eine Gegenbuchung erfinden: nutzen Sie die vorgesehene Korrektur mit Begründung.'],
     ],
+    'hausmeister' => [
+        'title'=>'Hausmeister und Zimmerakte', 'group'=>'Tagesgeschäft', 'icon'=>'⚒',
+        'intro'=>'Jedes Zimmer hat eine Zimmerakte mit zwei Bereichen: Hausmeister (Störungen, Reparaturen, Wartung) und Zimmerservice (Reinigung, Ausstattung, Wäsche). Unterwegs arbeiten beide mit dem Telefon.',
+        'steps'=>[
+            ['id'=>'zimmerakte', 'title'=>'Zimmerakte öffnen', 'text'=>'Im Belegungsplan auf die Zimmernummer klicken und „Zimmerakte öffnen“ wählen. Betrieb › Hausmeister & Zimmerservice zeigt alle offenen Aufträge. Zimmer mit offenen Aufträgen tragen im Plan ein kleines 🔧.'],
+            ['id'=>'auftrag', 'title'=>'Auftrag eintragen', 'text'=>'Akte, Art, Priorität (Sofort, Hoch, Normal, Niedrig), Kurzbeschreibung und auf Wunsch Termin und Zuständige. Ohne Zuständige sehen alle Mitarbeitenden der Akte den Auftrag.'],
+            ['id'=>'handy', 'title'=>'Am Handy arbeiten', 'text'=>'Die Seiten /hausmeister und /zimmerservice sind für das Telefon gemacht. Anmelden mit Namen und PIN. „Übernehmen“ zeigt allen, dass Sie dran sind, „Erledigt“ meldet den Auftrag an die Rezeption zurück.'],
+            ['id'=>'push', 'title'=>'Benachrichtigungen', 'text'=>'„Benachrichtigungen einschalten“ meldet das Handy für neue Aufträge an. Auf dem iPhone zuerst in Safari „Zum Home-Bildschirm“ wählen und die App von dort öffnen.'],
+        ],
+        'tips'=>['Ein Auftrag sperrt das Zimmer nicht. Muss es gesperrt werden, setzen Sie den Zimmerstatus auf „Außer Betrieb“.'],
+    ],
     'rezeption-verkauf' => [
         'title'=>'Rezeptionsverkauf und Kasse', 'group'=>'Gäste & Verkauf', 'icon'=>'€',
         'intro'=>'Hier verkaufen Sie Artikel und Leistungen wie Bademantel, Frühstück oder Gutscheine – aufs Zimmer oder direkt bezahlt.',
@@ -110,6 +197,27 @@ $pages = [
         ],
         'tips'=>['Barverkauf und Zimmerbuchung niemals vertauschen: das beeinflusst Kasse, Forderung und Rechnung.'],
     ],
+    'haussafe' => [
+        'title'=>'Haussafe', 'group'=>'Gäste & Verkauf', 'icon'=>'⛁',
+        'intro'=>'Bargeld, das ein Gast zur Aufbewahrung gibt, ist fremdes Geld. Es wird nicht in der Kasse gebucht, sondern im Verwahrbuch der Buchung geführt.',
+        'steps'=>[
+            ['id'=>'einlagern', 'title'=>'Geld einlagern', 'text'=>'Buchungsakte › Haussafe › „Geld einlagern“: Betrag, Eigentümer und optional Umschlag oder Fach.'],
+            ['id'=>'abgeben', 'title'=>'Geld abgeben', 'text'=>'Auch in Teilbeträgen, höchstens der aktuelle Bestand. Jede Bewegung erhält eine Nummer HS-… und eine Quittung mit zwei Unterschriftsfeldern.'],
+            ['id'=>'uebergabe', 'title'=>'Schichtübergabe', 'text'=>'Rezeptionsverkauf › Bargeld & Haussafe zeigt alle Buchungen mit Geld im Safe und die Summe.'],
+        ],
+        'tips'=>['Eine Korrektur ist nur per Storno mit Grund möglich.'],
+    ],
+    'tagesabschluss' => [
+        'title'=>'Tagesabschluss (Z-Bericht)', 'group'=>'Gäste & Verkauf', 'icon'=>'Σ',
+        'intro'=>'Mit dem Tagesabschluss schließen Sie die Kasse ab. Die Vorschau zeigt alle offenen Vorgänge je Steuersatz und Zahlart.',
+        'steps'=>[
+            ['id'=>'zaehlen', 'title'=>'Kasse zählen', 'text'=>'Tragen Sie die Anzahl je Schein und Münze ein. NELVUO rechnet Soll-Bestand, Ist-Bestand und Differenz.'],
+            ['id'=>'anfangsbestand', 'title'=>'Anfangsbestand', 'text'=>'Beim ersten Abschluss tragen Sie einmal das Wechselgeld ein. Danach übernimmt NELVUO den Endbestand des letzten Abschlusses.'],
+            ['id'=>'differenz', 'title'=>'Differenz und Entnahme', 'text'=>'Eine Differenz wird in der Notiz begründet und gebucht. Eine Entnahme, z. B. in den Tresor oder zur Bank, ist optional.'],
+            ['id'=>'abschliessen', 'title'=>'Abschließen', 'text'=>'Der Abschluss erhält eine Z-Nummer und ist danach unveränderbar. Mehrere Abschlüsse am Tag sind möglich.'],
+        ],
+        'tips'=>['Der Tagesabschluss kann auch automatisch beim Tageswechsel entstehen.'],
+    ],
     'kasse-tse' => [
         'title'=>'Kasse, Bon und TSE', 'group'=>'Büro', 'icon'=>'▣',
         'intro'=>'Die Kasse ist für bar und Karte. Fiskalische Vorgänge werden nachvollziehbar geführt; für den rechtssicheren Betrieb ist eine korrekt eingerichtete TSE nötig.',
@@ -117,8 +225,21 @@ $pages = [
             ['title'=>'Vor Verkauf prüfen','text'=>'Kontrollieren Sie Kassenstatus, Drucker und TSE-Status. Bei einer Störung folgen Sie dem angezeigten Ausfallverfahren.'],
             ['title'=>'Verkauf abschließen','text'=>'Zahlungsart wählen, Betrag prüfen und Beleg ausgeben. Stornos erfolgen immer über die vorgesehene Stornofunktion.'],
             ['title'=>'Nachschau und Export','text'=>'Kassenberichte, DSFinV-K- und Prüfexporte gehören in den Bereich Kasse & Nachschau. Zugriff nur für berechtigte Personen.'],
+            ['id'=>'tse', 'title'=>'TSE und Monatsmeldung', 'text'=>'Die TSE signiert jeden Kassenvorgang. Eingerichtet wird sie in NELVUO unter Administration › Kasse & Finanzen › Kasse & Meldungen. Prüfen Sie regelmäßig Signatur und QR-Code auf den Belegen.'],
         ],
         'tips'=>['NELVUO unterstützt Prozesse und Dokumentation. Steuerliche und fiskalische Verantwortung bleibt beim Betrieb und seinen Fachleuten.'],
+    ],
+    'finanzen' => [
+        'title'=>'Verwaltung: Finanzen und Auswertungen', 'group'=>'Büro', 'icon'=>'▥',
+        'intro'=>'Der Menüpunkt Verwaltung bündelt alles rund um Finanzen: Auswertungen, Berichte, Rechnungen, Kasse und Buchhaltung, dazu DATEV und Lexware.',
+        'steps'=>[
+            ['id'=>'auswertungen', 'title'=>'Auswertungen', 'text'=>'Tagesbericht, Umsatz, Kassenbericht, Zahlungen, Segmente sowie Storno und No-Show. Der gewählte Zeitraum gilt für alle Auswertungen; jede lässt sich drucken und als CSV laden.'],
+            ['id'=>'berichte', 'title'=>'Berichte', 'text'=>'Monatsmeldung an das Statistische Landesamt, Kurtaxe, Geschäftsentwicklung und Kennzahlen.'],
+            ['id'=>'rechnungen', 'title'=>'Rechnungen und Angebote', 'text'=>'Offene Posten, Rechnungsausgangsbuch und Angebote an einem Ort.'],
+            ['id'=>'nachschau', 'title'=>'Kasse und Nachschau', 'text'=>'Kassenberichte und Exporte für eine Kassen-Nachschau, nur für berechtigte Personen.'],
+            ['id'=>'einrichtung', 'title'=>'Einrichtung', 'text'=>'Zahlungsarten, Kontenplan, DATEV und Lexware richten Sie unter Administration › Kasse & Finanzen › Konten, DATEV & Lexware ein.'],
+        ],
+        'tips'=>['Alle Beträge sind brutto, wo nicht anders genannt. Gutscheinverkäufe stehen getrennt, weil sie kein Umsatz sind.'],
     ],
     'rechnungen' => [
         'title'=>'Rechnungen, Storno und Versand', 'group'=>'Büro', 'icon'=>'▧',
@@ -142,6 +263,16 @@ $pages = [
         ],
         'tips'=>['Ändern Sie Steuerlogik nicht rückwirkend an bereits abgerechneten Leistungen.'],
     ],
+    'zuschlaege' => [
+        'title'=>'Zuschläge und dynamische Preise', 'group'=>'Administration', 'icon'=>'↗',
+        'intro'=>'Unter Administration › Betrieb › Preise & Angebote › Zuschläge und dynamische Preise legen Sie fest, wann der Zimmerpreis steigt oder sinkt.',
+        'steps'=>[
+            ['id'=>'arten', 'title'=>'Arten von Zuschlägen', 'text'=>'Verlängertes Wochenende, Nacht vor einem Feiertag, Veranstaltung aus dem Kalender, fester Zeitraum oder bestimmte Wochentage – in Prozent oder Euro, negativ als Abschlag.'],
+            ['id'=>'dynamisch', 'title'=>'Dynamisch nach Auslastung', 'text'=>'Ab einer Auslastung steigt der Preis um einen Prozentsatz, z. B. ab 80 % um 10 %. Es gilt die höchste erreichte Stufe.'],
+            ['id'=>'lastminute', 'title'=>'Last Minute', 'text'=>'Steht eine Nacht kurz bevor und sind noch viele Zimmer frei, entfallen alle Zuschläge und es gilt der Normalpreis der Rate.'],
+        ],
+        'tips'=>['Die Vorschau zeigt vor dem Speichern, wie sich die Regeln auf die nächsten Nächte auswirken.'],
+    ],
     'zimmer' => [
         'title'=>'Haus, Zimmer und Ausstattung', 'group'=>'Administration', 'icon'=>'⌂',
         'intro'=>'Hier pflegen Sie die Grundlage für Buchungsplan, Preise, Housekeeping und Vertrieb.',
@@ -151,6 +282,28 @@ $pages = [
             ['title'=>'Zimmer sperren','text'=>'Für Reparaturen oder Eigenbedarf sperren Sie das Zimmer mit Zeitraum und Begründung.'],
         ],
         'tips'=>['Die Zimmernummer sollte eindeutig sein und nach dem Start nur in Ausnahmefällen geändert werden.'],
+    ],
+    'gutscheine' => [
+        'title'=>'Gutscheine', 'group'=>'Gäste & Verkauf', 'icon'=>'✦',
+        'intro'=>'Unter Gutscheine verkaufen, drucken und verwalten Sie Wertgutscheine. Eingelöst werden sie an der Kasse, an der Rechnung oder direkt in der Buchungsakte.',
+        'steps'=>[
+            ['id'=>'verkaufen', 'title'=>'Gutschein verkaufen', 'text'=>'Wert, Zahlart und auf Wunsch Käufer, beschenkte Person und Widmung eintragen. Beim Tippen im Feld Käufer schlägt NELVUO vorhandene Kontakte vor. Jeder Gutschein erhält eine Nummer mit Datum und einen Code aus acht Zeichen.'],
+            ['id'=>'drucken', 'title'=>'Drucken', 'text'=>'„Gutschein drucken“ liefert den Gutschein zum Verschenken ohne Zahlungsangaben, „Kassenbeleg“ den Beleg für den Käufer.'],
+            ['id'=>'einloesen', 'title'=>'In der Buchungsakte einlösen', 'text'=>'Der Knopf „Gutschein einlösen“ sucht im Gutscheinbestand nach Nummer, Code oder Name und rechnet den Betrag auf die Rechnung an. Ein Teilbetrag ist möglich; der Rest bleibt auf dem Gutschein.'],
+            ['id'=>'altgutscheine', 'title'=>'Altgutscheine übernehmen', 'text'=>'Gutscheine aus der Zeit vor NELVUO erfassen Sie einzeln beim Einlösen oder als Liste unter Gutscheine › „Altgutscheine übernehmen“. Die alte Nummer bleibt suchbar.'],
+            ['id'=>'steuer', 'title'=>'Umsatzsteuer', 'text'=>'Wertgutscheine sind Mehrzweckgutscheine. Der Verkauf ist ohne Umsatzsteuer und kein Erlös; die Steuer entsteht erst beim Einlösen.'],
+        ],
+        'tips'=>['Stornieren, Gültigkeit ändern und Restwert ausbuchen darf nur die Verwaltung.'],
+    ],
+    'wellness' => [
+        'title'=>'Wellness-Karte und Anfragen', 'group'=>'Gäste & Verkauf', 'icon'=>'❀',
+        'intro'=>'Mit der Wellness-Karte wählen Gäste Anwendungen auf der Website aus und fragen Wunschtermine unverbindlich an. Der Bereich lässt sich jederzeit ein- und ausschalten.',
+        'steps'=>[
+            ['id'=>'karte', 'title'=>'Die Wellness-Karte', 'text'=>'Alle Anwendungen nach Gruppen mit Bild, Dauer und Bruttopreis. Der Gast wählt Anwendungen, Personenzahl und je Anwendung einen Wunschtag mit Tageszeit.'],
+            ['id'=>'einrichten', 'title'=>'Anwendungen einrichten', 'text'=>'Administration › Betrieb › Wellness: Anwendungen und Einstellungen der Karte an einem Ort. In der Rate fügen Sie Anwendungen über „+ Wellness-Anwendung hinzufügen“ hinzu.'],
+            ['id'=>'ausschalten', 'title'=>'Wellness ein- oder ausschalten', 'text'=>'Mit dem Haken „Wellness anbieten“ erscheinen oder verschwinden Menüpunkt, Karte und „Wellness dazubuchen“ in allen Buchungsstrecken.'],
+        ],
+        'tips'=>['Anfragen sind unverbindlich. Die Rezeption bestätigt die Termine anschließend.'],
     ],
     'mail' => [
         'title'=>'Mail, Vorlagen und Automailing', 'group'=>'Gäste & Verkauf', 'icon'=>'✉',
@@ -188,12 +341,33 @@ $pages = [
         'title'=>'Buchhaltung, DATEV und Lexware', 'group'=>'Büro', 'icon'=>'▤',
         'intro'=>'NELVUO bereitet Ihre Buchungen nachvollziehbar für Buchhaltung und Steuerberatung vor.',
         'steps'=>[
-            ['title'=>'Konten zuordnen','text'=>'Ordnen Sie Raten, Artikel und Zahlungsarten den passenden Erlös- und Zahlungskonten zu.'],
-            ['title'=>'DATEV exportieren','text'=>'Erzeugen Sie den Export für den abgestimmten Zeitraum und übergeben Sie ihn an Steuerberatung oder Buchhaltung.'],
-            ['title'=>'Lexware Office','text'=>'Je nach Einstellung erstellt NELVUO Rechnungen intern oder über Lexware Office. Die Lexware-Software selbst ist nicht Bestandteil von NELVUO.'],
+            ['id'=>'konten', 'title'=>'Konten zuordnen','text'=>'Ordnen Sie Raten, Artikel und Zahlungsarten den passenden Erlös- und Zahlungskonten zu.'],
+            ['id'=>'datev', 'title'=>'DATEV exportieren','text'=>'Erzeugen Sie den Export für den abgestimmten Zeitraum und übergeben Sie ihn an Steuerberatung oder Buchhaltung.'],
+            ['id'=>'lexware', 'title'=>'Lexware Office','text'=>'Je nach Einstellung erstellt NELVUO Rechnungen intern oder über Lexware Office. Die Lexware-Software selbst ist nicht Bestandteil von NELVUO.'],
             ['title'=>'Abstimmen','text'=>'Vergleichen Sie offene Posten, Zahlungen und Exporte regelmäßig. Unklare Differenzen zuerst dokumentieren, dann korrigieren.'],
+            ['id'=>'buchhaltungsansicht', 'title'=>'Zugang für Buchhaltung und Steuerberatung', 'text'=>'Die Rolle Buchhaltung sieht in der Verwaltung die Finanzseiten und DATEV nur lesend und lädt den DATEV-Export herunter.'],
         ],
         'tips'=>['Die richtige Kontenzuordnung wird gemeinsam mit Ihrer Buchhaltung eingerichtet und danach nur bewusst geändert.'],
+    ],
+    'pruefpaket' => [
+        'title'=>'Prüfpaket für die Betriebsprüfung', 'group'=>'Büro', 'icon'=>'⎙',
+        'intro'=>'Unter Verwaltung › Buchhaltung & Archiv › Prüfpaket Betriebsprüfung entsteht für einen Zeitraum ein ZIP mit allem, was eine Prüfung zu Rechnungen und Kasse sehen will.',
+        'steps'=>[
+            ['id'=>'inhalt', 'title'=>'Inhalt', 'text'=>'Rechnungsausgangsbuch mit Positionen und Prüfsummenkette, versiegelte Rechnungsfassungen, Kasse und TSE (DSFinV-K, Z-Berichte, signierte Vorgänge, TSE-Exporte) sowie Kontenplan und Buchungsjournal.'],
+            ['id'=>'format', 'title'=>'Format', 'text'=>'Die Tabellen sind CSV mit einer Beschreibung index.xml nach GDPdU-Standard, wie Prüfprogramme sie einlesen. Eine Datei mit Prüfsummen liegt bei.'],
+            ['id'=>'tse', 'title'=>'TSE-Exporte ablegen', 'text'=>'Wer den TSE-Export unter Verwaltung › Kasse und Nachschau herunterlädt, legt automatisch eine Kopie auf dem Server ab.'],
+        ],
+        'tips'=>['Rechnungen sind acht Jahre, Bücher zehn Jahre aufzubewahren.'],
+    ],
+    'verfahrensdokumentation' => [
+        'title'=>'Verfahrensdokumentation', 'group'=>'Büro', 'icon'=>'§',
+        'intro'=>'Das Finanzamt erwartet für jede Kasse eine Beschreibung, wie Umsätze erfasst, gesichert und aufbewahrt werden. NELVUO schreibt diese Verfahrensdokumentation für Sie.',
+        'steps'=>[
+            ['id'=>'erzeugen', 'title'=>'Erzeugen', 'text'=>'Administration › Kasse & Finanzen › Verfahrensdokumentation. NELVUO übernimmt Unternehmen, Kasse, TSE, Zahlarten, Abläufe, Rechte, Schnittstellen und Datensicherung aus der Einrichtung.'],
+            ['id'=>'ergaenzen', 'title'=>'Ergänzen', 'text'=>'Was nur Sie wissen, tragen Sie einmal ein: Verantwortliche, Steuerberatung, Stichtag, Kassenführung, Aufbewahrungsort der TSE-PIN (nur den Ort, nie die PIN).'],
+            ['id'=>'fortschreiben', 'title'=>'Fortschreiben', 'text'=>'Ändert sich die Einrichtung, zeigt die Seite die Unterschiede. Auf Wunsch entsteht die neue Fassung automatisch; jede Fassung bleibt unverändert erhalten.'],
+        ],
+        'tips'=>['Ein Programm-Update allein erzeugt keine neue Fassung; Programmänderungen stehen im Änderungsprotokoll.'],
     ],
     'benutzer' => [
         'title'=>'Personal, Rechte und Sicherheit', 'group'=>'Administration', 'icon'=>'♙',
@@ -202,8 +376,29 @@ $pages = [
             ['title'=>'Mitarbeitende anlegen','text'=>'Name, Bereich und Rolle erfassen. Die PIN wird persönlich vergeben und nicht geteilt.'],
             ['title'=>'Rollen wählen','text'=>'Rezeption, Frühstück, Roomservice, Housekeeping, Verwaltung und Administration sehen nur, was sie für ihre Aufgabe brauchen.'],
             ['title'=>'Rechte überprüfen','text'=>'Prüfen Sie Rechte bei Aufgabenwechsel oder Austritt sofort. Sperren Sie nicht mehr benötigte Zugänge.'],
+            ['id'=>'personalakte', 'title'=>'Personalakte und Rechte', 'text'=>'Unter Personal führen Sie die Personalakte und legen fest, welche Rechte eine Person über ihre Rolle hinaus erhält oder nicht erhält.'],
         ],
         'tips'=>['Die Administration sollte nur wenige, vertrauenswürdige Personen erhalten.'],
+    ],
+    'kontrollansicht' => [
+        'title'=>'Unterseiten prüfen (Kontrollansicht)', 'group'=>'Administration', 'icon'=>'⧉',
+        'intro'=>'Der Knopf „⧉ Seiten prüfen“ öffnet ein großes Fenster mit allen Unterseiten von NELVUO. So kontrollieren Sie alles, ohne sich neu anzumelden.',
+        'steps'=>[
+            ['id'=>'seiten', 'title'=>'Welche Seiten', 'text'=>'Hauptsystem, Kasse und Frühstück in Tablet-Breite, die Handyseiten für Hausmeister und Zimmerservice, die einfache Ansicht je Benutzergruppe und die Buchungsformulare.'],
+            ['id'=>'bedienung', 'title'=>'Bedienung', 'text'=>'Handy, Tablet und Volle Breite stellen die Breite um. „Eigenes Fenster“ öffnet die Seite außerhalb mit derselben Anmeldung.'],
+            ['id'=>'hinweise', 'title'=>'Gut zu wissen', 'text'=>'Die Seiten arbeiten mit den echten Daten des Hauses. Was Sie im Rahmen speichern, ist wirklich gespeichert.'],
+        ],
+        'tips'=>['Den Knopf sieht nur, wer das Recht „Unterseiten zur Kontrolle öffnen“ hat.'],
+    ],
+    'google-hotels' => [
+        'title'=>'Google Hotels', 'group'=>'Schnittstellen', 'icon'=>'G',
+        'intro'=>'Mit Google Hotels erscheint Ihr Haus in der Google-Suche und in Google Maps mit Preisen, freien Terminen und einem kostenlosen Buchungslink. NELVUO nutzt dafür den Channel-Manager.',
+        'steps'=>[
+            ['id'=>'einrichten', 'title'=>'Einrichten', 'text'=>'Channel-Manager einrichten, dann unter Administration › Schnittstellen › Google Hotels Kartenposition, Beschreibung und Fotos eintragen und die Hausdaten senden. Im Channel-Manager den Kanal Google Hotel Search anlegen.'],
+            ['id'=>'pruefliste', 'title'=>'Prüfliste', 'text'=>'Die Prüfliste zeigt, was für die Freischaltung noch fehlt. Name, Anschrift und Telefon müssen genau wie im Google-Unternehmensprofil lauten.'],
+            ['id'=>'buchungen', 'title'=>'Buchungen', 'text'=>'Buchungen kommen wie Portalbuchungen automatisch in den Belegungsplan.'],
+        ],
+        'tips'=>['Google prüft neue Häuser etwa einmal pro Woche.'],
     ],
     'schnittstellen' => [
         'title'=>'Schnittstellen, API und Lizenz', 'group'=>'Schnittstellen', 'icon'=>'⌘',
@@ -212,7 +407,7 @@ $pages = [
             ['title'=>'API-Schlüssel verwalten','text'=>'Erstellen Sie Schlüssel nur für konkrete Anwendungen und speichern Sie sie sicher. Ein neuer Schlüssel kann einen alten ungültig machen.'],
             ['title'=>'Partner-API','text'=>'Externe Tools erhalten nur die Daten und Funktionen, die für ihre Aufgabe freigegeben sind.'],
             ['title'=>'Lizenzserver','text'=>'Der NHZ-Lizenzserver verwaltet Lizenz, Module und bereitgestellte Dokumente. Prüfen Sie dort den Modulstatus.'],
-            ['title'=>'Datenübernahme aus Ihrem derzeitigen Buchungssystem','text'=>'Die Übernahme erfolgt schrittweise und zunächst nur lesend. Jeder Import wird kontrolliert, bevor weitere Daten folgen.'],
+            ['id'=>'datenuebernahme', 'title'=>'Datenübernahme aus Ihrem derzeitigen Buchungssystem','text'=>'Die Übernahme erfolgt schrittweise und zunächst nur lesend. Jeder Import wird kontrolliert, bevor weitere Daten folgen.'],
         ],
         'tips'=>['Teilen Sie API-Schlüssel nie per E-Mail, Chat oder Screenshot.'],
     ],
@@ -220,12 +415,24 @@ $pages = [
         'title'=>'Administration und System', 'group'=>'Administration', 'icon'=>'⚙',
         'intro'=>'In der Administration richten Sie das Haus ein. Nehmen Sie Änderungen ruhig und einzeln vor – vieles wirkt sich auf Rechnungen, Portale oder Formulare aus.',
         'steps'=>[
-            ['title'=>'Unternehmensdaten','text'=>'Name, Anschrift, Steuerangaben, Bankdaten und Rechnungsfuß werden hier gepflegt.'],
+            ['id'=>'unternehmensdaten', 'title'=>'Unternehmensdaten','text'=>'Name, Anschrift, Steuerangaben, Bankdaten und Rechnungsfuß werden hier gepflegt.'],
             ['title'=>'Betriebsmodus','text'=>'Wählen Sie Hotel/Pension, Ferienwohnungen oder mehrere Objekte. Begriffe und Ansichten passen sich daran an.'],
-            ['title'=>'Updates','text'=>'Prüfen Sie Version, Änderungsübersicht und Sicherung. Installieren Sie Updates geplant und nachvollziehbar.'],
+            ['id'=>'updates', 'title'=>'Updates','text'=>'Prüfen Sie Version, Änderungsübersicht und Sicherung. Installieren Sie Updates geplant und nachvollziehbar.'],
             ['title'=>'Technische Einstellungen','text'=>'E-Mail, Drucker, Schnittstellen und Zweitmonitor werden nur von berechtigten Personen eingerichtet.'],
+            ['id'=>'aenderungsprotokoll', 'title'=>'Änderungsprotokoll', 'text'=>'„Was ist neu“ zeigt alle Versionen, „Letzte Datenänderungen“ wer wann was geändert hat. Das Protokoll ist nur lesend.'],
+            ['id'=>'datensicherung', 'title'=>'Lizenz und Datensicherung', 'text'=>'Lizenzstatus und Datensicherung stehen unter Administration › System. Prüfen Sie, dass die Sicherung regelmäßig läuft.'],
         ],
         'tips'=>['Vor größeren Änderungen erst prüfen, dann speichern und anschließend die betroffene Funktion testen.'],
+    ],
+    'vertrag' => [
+        'title'=>'Vertrag und Rechtliches', 'group'=>'Administration', 'icon'=>'✍',
+        'intro'=>'Unter Vertrag & Rechtliches finden Sie die Vertragsdokumente zwischen Ihrem Unternehmen und NHZ Systems und bestätigen sie elektronisch.',
+        'steps'=>[
+            ['id'=>'dokumente', 'title'=>'Dokumente', 'text'=>'Allgemeine Geschäftsbedingungen, Auftragsverarbeitung mit technischen und organisatorischen Maßnahmen, Haftungsausschluss für Kasse, TSE und Steuern sowie die Datenschutzinformation. Jedes Dokument lässt sich lesen und als PDF laden.'],
+            ['id'=>'bestaetigen', 'title'=>'Elektronisch bestätigen', 'text'=>'Unternehmen, Name und Funktion eintragen, jedem Dokument zustimmen und den eigenen Namen als Unterschrift eintippen. Der Nachweis wird unveränderlich gespeichert.'],
+            ['id'=>'siegel', 'title'=>'Online-Siegel', 'text'=>'NHZ Systems versiegelt den Nachweis online. „Online prüfen“ öffnet die Prüfseite.'],
+        ],
+        'tips'=>['Für Endeinrichtung und Kontrolle der TSE sowie die Meldung an das Finanzamt ist der Betrieb selbst verantwortlich.'],
     ],
     'hilfe' => [
         'title'=>'Hilfe, Probleme und Support', 'group'=>'Hilfe', 'icon'=>'?',
@@ -234,9 +441,23 @@ $pages = [
             ['title'=>'Meldung lesen','text'=>'Notieren Sie Wortlaut, Zeitpunkt und die letzte Aktion. Machen Sie bei Bedarf einen Screenshot ohne sensible Gastdaten.'],
             ['title'=>'Nicht mehrfach klicken','text'=>'Warten Sie nach Speichern, Senden oder Stornieren auf die Rückmeldung. So vermeiden Sie doppelte Vorgänge.'],
             ['title'=>'Kontext-Hilfe öffnen','text'=>'Das Fragezeichen erklärt die aktuelle Seite. Mike kann Begriffe und übliche Abläufe verständlich erklären.'],
-            ['title'=>'Support kontaktieren','text'=>'Bei technischen Problemen nennen Sie Version, Bereich und Fehlermeldung. Bei steuerlichen Fragen wenden Sie sich an Ihre Fachleute.'],
+            ['id'=>'support', 'title'=>'Support kontaktieren','text'=>'Bei technischen Problemen nennen Sie Version, Bereich und Fehlermeldung. Bei steuerlichen Fragen wenden Sie sich an Ihre Fachleute.'],
+            ['id'=>'mike', 'title'=>'Mike, Ihre Hilfe im Programm', 'text'=>'Der Knopf mit Mikes Bild neben dem Fragezeichen beantwortet Fragen zum Programm und zeigt, wo etwas zu finden ist. Jede Hilfeseite in NELVUO hat zusätzlich den Link „Im Handbuch lesen“, der direkt zur passenden Seite hier führt.'],
+            ['id'=>'ideen', 'title'=>'Ideen und Wünsche', 'text'=>'Unter Ideen & Wünsche schlagen Sie neue Funktionen vor. So fließen Erfahrungen aus dem Alltag in die nächsten Versionen ein.'],
         ],
         'tips'=>['Senden Sie niemals PINs, API-Schlüssel oder Zahlungsdaten an den Support.'],
+    ],
+    'neuigkeiten' => [
+        'title'=>'Neu in NELVUO', 'group'=>'Hilfe', 'icon'=>'★',
+        'intro'=>'Hier steht, was sich in NELVUO zuletzt geändert hat – kurz und verständlich. Die vollständige Liste finden Sie im Programm unter Änderungsprotokoll › „Was ist neu“.',
+        'steps'=>[
+            ['id'=>'beta-334', 'title'=>'NELVUO beta.334 · 15.11.2026: Hilfe verlinkt das Handbuch', 'text'=>'Jedes Hilfethema in NELVUO hat jetzt den Link „Im Handbuch lesen“. Er öffnet die passende Seite dieses Handbuchs, oft direkt am richtigen Abschnitt. Dazu kamen 19 neue Handbuchseiten, etwa Reservierung, Gruppen, Storno, Gutscheine, Tagesabschluss und Google Hotels.'],
+            ['id'=>'beta-333', 'title'=>'NELVUO beta.333 · 15.11.2026: Gutschein in der Buchungsakte einlösen', 'text'=>'Der Knopf „Gutschein einlösen“ sucht im Gutscheinbestand und rechnet den Gutschein auf die Rechnung an. Altgutscheine aus der Zeit vor NELVUO lassen sich einzeln oder als Liste übernehmen.'],
+            ['id'=>'beta-332', 'title'=>'NELVUO beta.332 · 15.11.2026: Käufer aus den Kontakten', 'text'=>'Beim Gutscheinverkauf schlägt das Feld Käufer vorhandene Kontakte vor. Die Gästeakte zeigt „Gekaufte Gutscheine“.'],
+            ['id'=>'beta-331', 'title'=>'NELVUO beta.331 · 14.11.2026: WordPress-Plugin aus NELVUO', 'text'=>'Das Buchungsformular-Plugin kommt mit jedem NELVUO-Update mit und aktualisiert sich in WordPress selbst.'],
+            ['id'=>'beta-330', 'title'=>'NELVUO beta.330 · 14.11.2026: Kostenfrei stornieren in 24 Stunden', 'text'=>'Direktbuchungen erhalten in der Bestätigung einen Link, mit dem der Gast innerhalb von 24 Stunden kostenfrei storniert.'],
+        ],
+        'tips'=>['Jede neue Version von NELVUO wird hier ergänzt.'],
     ],
 ];
 
@@ -252,6 +473,12 @@ foreach ($pages as $key => $item) { $groups[$item['group']][$key] = $item; }
 
 function h(string $value): string { return htmlspecialchars($value, ENT_QUOTES, 'UTF-8'); }
 function url_for(string $slug): string { return $slug === 'start' ? '/' : '/'.rawurlencode($slug); }
+// Sprungmarke eines Abschnitts: feste 'id' (von NELVUO verlinkt) oder aus dem Titel gebildet.
+function step_id(array $step): string {
+    if (!empty($step['id'])) return (string)$step['id'];
+    $t = strtr(mb_strtolower($step['title'], 'UTF-8'), ['ä'=>'ae','ö'=>'oe','ü'=>'ue','ß'=>'ss']);
+    return trim((string)preg_replace('/[^a-z0-9]+/', '-', $t), '-');
+}
 ?><!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title><?=h($page['title'])?> · NELVUO Handbuch</title><meta name="description" content="Das einfache Online-Handbuch für NELVUO."><link rel="stylesheet" href="/style.css">
@@ -260,7 +487,7 @@ function url_for(string $slug): string { return $slug === 'start' ? '/' : '/'.ra
 <div class="layout"><aside><p class="aside-title">Handbuch</p><?php foreach($groups as $group=>$items): ?><section><h2><?=h($group)?></h2><?php foreach($items as $key=>$item): ?><a class="<?= $key===$slug?'active':'' ?>" href="<?=h(url_for($key))?>"><span><?=h($item['icon'])?></span><?=h($item['title'])?></a><?php endforeach; ?></section><?php endforeach; ?></aside>
 <main><nav class="crumb"><a href="/">Handbuch</a><span>›</span><span><?=h($page['group'])?></span></nav><article><div class="hero"><div class="hero-icon"><?=h($page['icon'])?></div><div><p><?=h($page['group'])?></p><h1><?=h($page['title'])?></h1><div class="version">Gültig für NELVUO Beta · Stand 15. November 2026</div></div></div><p class="lead"><?=h($page['intro'])?></p>
 <section class="demo-callout" aria-label="NELVUO-Demo"><div class="demo-mark">▦</div><div><p>Interaktive Ansicht</p><h2>Direkt in der NELVUO-Demo ausprobieren</h2><span>Mit Beispieldaten können Sie die beschriebene Funktion selbst ansehen – ganz ohne etwas am eigenen Haus zu verändern.</span></div><a href="https://demo.nelvuo.de/app/index.html" target="_blank" rel="noopener">Demo öffnen <b>↗</b></a></section>
-<h2>So gehen Sie vor</h2><ol class="steps"><?php foreach($page['steps'] as $step): ?><li><strong><?=h($step['title'])?></strong><p><?=h($step['text'])?></p></li><?php endforeach; ?></ol>
+<h2>So gehen Sie vor</h2><ol class="steps"><?php foreach($page['steps'] as $step): $sid = step_id($step); ?><li id="<?=h($sid)?>"><strong><?=h($step['title'])?> <a class="anchor" href="#<?=h($sid)?>" aria-label="Link zu diesem Abschnitt">#</a></strong><p><?=h($step['text'])?></p></li><?php endforeach; ?></ol>
 <?php if(!empty($page['tips'])): ?><aside class="tip"><strong>Gut zu wissen</strong><?php foreach($page['tips'] as $tip): ?><p><?=h($tip)?></p><?php endforeach; ?></aside><?php endif; ?>
 <div class="next"><span>Sie sind fertig?</span><a href="/schnellstart">Zurück zum Schnellstart</a><a href="/hilfe">Hilfe bei einem Problem</a></div></article>
 <section class="cards"><h2>Direkt zu häufigen Themen</h2><div><?php foreach(['betrieb','buchungsakte','rechnungen','channelmanager','verwaltung','hilfe'] as $key): ?><a href="<?=h(url_for($key))?>"><span><?=h($pages[$key]['icon'])?></span><strong><?=h($pages[$key]['title'])?></strong><small><?=h($pages[$key]['intro'])?></small></a><?php endforeach; ?></div></section></main></div>

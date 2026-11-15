@@ -1,0 +1,20 @@
+# Änderungen am NELVUO Handbuch
+
+Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
+
+## 15.11.2026 · NELVUO beta.334 · Hilfe verlinkt das Handbuch
+
+Wunsch Mike 15.11.2026: „bitte verlinke aus dem Programm die Hilfethemen … dokumentiere deine Arbeiten dort“.
+
+**In NELVUO (Repo nelvuo, beta.334)**
+- Jedes der 49 Hilfethemen zeigt oben den Link „Im Handbuch lesen“ (neuer Tab). Zuordnung in `hilfe.js` (`HELP_HANDBUCH`, `HELP_HANDBUCH_ANKER`, `handbuchLink`).
+- Öffnet die Hilfe einen Unterabschnitt (z. B. Verwaltung › Auswertungen), springt der Link direkt zum passenden Abschnitt im Handbuch, soweit es ihn gibt (20 Abschnitte).
+
+**Im Handbuch**
+- 20 neue Seiten: Reservierung, Gruppen, Storno, Ressourcen, Tageslisten, Tageswechsel, Hausmeister und Zimmerakte, Einfache Ansicht, Gutscheine, Wellness, Haussafe, Tagesabschluss, Verwaltung/Finanzen, Prüfpaket, Verfahrensdokumentation, Zuschläge, Kontrollansicht, Vertrag, Google Hotels und „Neu in NELVUO“ (jetzt 42 Seiten).
+- Neue Abschnitte in bestehenden Seiten: Frühstücks-Tablet, TSE, Zugang für Buchhaltung, Personalakte, Änderungsprotokoll, Lizenz und Datensicherung, Mike, Ideen und Wünsche.
+- Jeder Abschnitt hat eine Sprungmarke (`#…`), angesprungene Abschnitte werden hervorgehoben; `#` neben dem Titel kopiert den Link.
+- `links.json` 1.1.0 mit allen Seiten, Sprungmarken und der Zuordnung aus NELVUO; `sitemap.xml` mit allen Seiten.
+- `werkzeug/pruefe-hilfe-links.mjs` prüft die Zuordnung; `.htaccess` liefert `werkzeug/`, README und CHANGELOG nicht aus.
+
+**Hochladen:** Inhalt des Repos (ohne `.git`) in das Webverzeichnis von handbuch.nelvuo.de; ersetzt `index.php`, `style.css`, `.htaccess`, `links.json`, `sitemap.xml`.
