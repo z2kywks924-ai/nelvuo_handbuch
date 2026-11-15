@@ -182,7 +182,7 @@ $pages = [
             ['title'=>'Zuordnen','text'=>'In Channex ordnen Sie jeden Portal-Zimmertyp und jede Portal-Rate genau einer NELVUO-Kategorie bzw. Rate zu.'],
             ['title'=>'Kontrolliert einschalten','text'=>'Prüfen Sie erst Preise und Verfügbarkeit im Portal. Ein Portal darf immer nur an einem führenden System hängen.'],
         ],
-        'tips'=>['Bei parallelem Betrieb mit Ibelsa bleibt die Richtung zunächst kontrolliert und eindeutig. Keine doppelte Booking.com-Anbindung aktivieren.'],
+        'tips'=>['Bei parallelem Betrieb mit Ihrem derzeitigen Buchungssystem bleibt die Richtung zunächst kontrolliert und eindeutig. Keine doppelte Booking.com-Anbindung aktivieren.'],
     ],
     'buchhaltung' => [
         'title'=>'Buchhaltung, DATEV und Lexware', 'group'=>'Büro', 'icon'=>'▤',
@@ -212,7 +212,7 @@ $pages = [
             ['title'=>'API-Schlüssel verwalten','text'=>'Erstellen Sie Schlüssel nur für konkrete Anwendungen und speichern Sie sie sicher. Ein neuer Schlüssel kann einen alten ungültig machen.'],
             ['title'=>'Partner-API','text'=>'Externe Tools erhalten nur die Daten und Funktionen, die für ihre Aufgabe freigegeben sind.'],
             ['title'=>'Lizenzserver','text'=>'Der NHZ-Lizenzserver verwaltet Lizenz, Module und bereitgestellte Dokumente. Prüfen Sie dort den Modulstatus.'],
-            ['title'=>'Ibelsa-Übernahme','text'=>'Die Übernahme erfolgt schrittweise und zunächst nur lesend. Jeder Import wird kontrolliert, bevor weitere Daten folgen.'],
+            ['title'=>'Datenübernahme aus Ihrem derzeitigen Buchungssystem','text'=>'Die Übernahme erfolgt schrittweise und zunächst nur lesend. Jeder Import wird kontrolliert, bevor weitere Daten folgen.'],
         ],
         'tips'=>['Teilen Sie API-Schlüssel nie per E-Mail, Chat oder Screenshot.'],
     ],
