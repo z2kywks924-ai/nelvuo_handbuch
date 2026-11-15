@@ -2,6 +2,18 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 15.11.2026 · NELVUO beta.337 · Steueranteile in Raten, Fasten-Betreuung 40 % zu 19 %
+
+Wunsch Mike 15.11.2026: „bei den Fastenraten müssen wir von dem reinen Übernachtungspreis 40% als Betreuungsanteil separat versteuern …“ und „wir müssen das für die bestehenden Fastenprogramme mit einbauen“.
+
+**In NELVUO (Repo nelvuo, beta.337)**
+- Rate: „Steueranteile vom Übernachtungspreis“ (Name, Prozent, Steuersatz, Erlöskonto); Vorgabe Fasten Betreuung 40 % zu 19 %, auch für bestehende Fastenraten.
+- Rechnung: eigene Zeile je Anteil, Gesamtpreis unverändert.
+
+**Im Handbuch**
+- Seite `/raten`: neuer Schritt „Steueranteile, z. B. Betreuung bei Fasten“ (`#steueranteile`).
+- Seite `/neuigkeiten`: Abschnitt `beta-337`.
+
 ## 15.11.2026 · NELVUO beta.336 · Schnellansichten statt Filter
 
 Wunsch Mike 15.11.2026: „anstatt Filter sollte da auch Schnellansicht stehen, es muss offensichtlich sein das man erweitern kann“.
