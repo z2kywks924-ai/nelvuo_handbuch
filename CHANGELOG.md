@@ -2,6 +2,18 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 15.11.2026 · NELVUO beta.340 · Buchungsanfrage und Danke-Seite
+
+Wunsch Mike 15.11.2026: „da sollte stehen Buchungsanfrage mit dem Hinweis das eine Buchung mit der Bestätigung zustande kommt“ und „nach absenden muss der Kunde zur dankeseite weiter geleitet werden“.
+
+**In NELVUO (Repo nelvuo, beta.340)**
+- Knopf „Buchungsanfrage senden“ statt „Unverbindlich anfragen“, Hinweis „Dies ist eine Buchungsanfrage. Die Buchung kommt erst mit unserer Bestätigung per E-Mail zustande. Die Anfrage ist kostenlos.“ (6 Sprachen, /buchen/ und WordPress-Plugin).
+- Neue Einstellung „Danke-Seite nach dem Absenden“ in Administration › Gäste & Mails; /buchen/ und Plugin (ab 1.340, sofern dort keine eigene Weiterleitung steht) leiten nach der Anfrage dorthin.
+
+**Im Handbuch**
+- Seite `/onlinebuchung`: Einleitung angepasst, neuer Schritt `#danke`.
+- Seite `/neuigkeiten`: Abschnitt `beta-340`.
+
 ## 15.11.2026 · NELVUO beta.339 · Abmelden-Knopf für den Personalwechsel
 
 Wunsch Mike 15.11.2026: „wir brauchen noch einen abmeldebutton bei Personalwechsel“.

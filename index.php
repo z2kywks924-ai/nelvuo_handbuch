@@ -322,11 +322,12 @@ $pages = [
     ],
     'onlinebuchung' => [
         'title'=>'Eigene Onlinebuchung und WordPress', 'group'=>'Schnittstellen', 'icon'=>'⌁',
-        'intro'=>'Das NELVUO-Buchungsformular zeigt Verfügbarkeit und Bruttopreise auf Ihrer Website und legt unverbindliche Anfragen direkt in NELVUO an.',
+        'intro'=>'Das NELVUO-Buchungsformular zeigt Verfügbarkeit und Bruttopreise auf Ihrer Website und legt Buchungsanfragen direkt in NELVUO an. Die Buchung kommt erst mit Ihrer Bestätigung per E-Mail zustande.',
         'steps'=>[
             ['title'=>'Formular einbinden','text'=>'Das WordPress-Plugin nutzt einen eigenen Website-Schlüssel. Die Adresse von NELVUO wird ohne /app eingetragen.'],
             ['title'=>'Anfragen bearbeiten','text'=>'Online-Anfragen erscheinen im Betrieb unter offenen Anfragen. Erst die Übernahme durch die Rezeption macht daraus eine feste Buchung.'],
             ['title'=>'Fasten und Gruppen','text'=>'Für Fastenkuren und Gruppen stehen eigene Formulare bereit. Prüfen Sie deren Texte und Raten getrennt.'],
+            ['id'=>'danke', 'title'=>'Buchungsanfrage und Danke-Seite','text'=>'Im letzten Schritt senden Gäste mit „Buchungsanfrage senden“. Darüber steht: „Dies ist eine Buchungsanfrage. Die Buchung kommt erst mit unserer Bestätigung per E-Mail zustande.“ Unter Administration › Betrieb › Gäste & Mails › Buchungsformular für Gäste tragen Sie bei „Danke-Seite nach dem Absenden“ die Danke-Seite Ihrer Website ein (https://…). Dann kommen Gäste nach der Anfrage dorthin, im Formular unter /buchen/ und im WordPress-Plugin. Leer bleibt der Dank im Formular stehen. Gutscheinbestellungen leiten nicht weiter.'],
         ],
         'tips'=>['Nach Änderungen immer die öffentliche Seite testen, nicht nur den WordPress-Editor.'],
     ],
@@ -455,6 +456,7 @@ $pages = [
         'title'=>'Neu in NELVUO', 'group'=>'Hilfe', 'icon'=>'★',
         'intro'=>'Hier steht, was sich in NELVUO zuletzt geändert hat – kurz und verständlich. Die vollständige Liste finden Sie im Programm unter Änderungsprotokoll › „Was ist neu“.',
         'steps'=>[
+            ['id'=>'beta-340', 'title'=>'NELVUO beta.340 · 15.11.2026: Buchungsanfrage und Danke-Seite im Buchungsformular', 'text'=>'Der letzte Knopf im Buchungsformular heißt jetzt „Buchungsanfrage senden“, mit dem Hinweis, dass die Buchung erst mit Ihrer Bestätigung per E-Mail zustande kommt (in allen sechs Sprachen). Neu unter Administration › Gäste & Mails: „Danke-Seite nach dem Absenden“. Ist sie eingetragen, kommen Gäste nach der Anfrage auf diese Seite, auch über das WordPress-Plugin.'],
             ['id'=>'beta-339', 'title'=>'NELVUO beta.339 · 15.11.2026: Abmelden-Knopf für den Personalwechsel', 'text'=>'Unten in der Seitenleiste steht unter Ihrem Namen der rote Knopf „Abmelden“ (in der einfachen Ansicht oben rechts, bei eingeklappter Leiste als Symbol). Ein Klick meldet Sie ab und zeigt sofort die PIN-Anmeldung, damit sich die nächste Person mit ihrer eigenen PIN anmeldet. Das automatische Abmelden bleibt ausgeschaltet.'],
             ['id'=>'beta-337', 'title'=>'NELVUO beta.337 · 15.11.2026: Betreuungsanteil bei Fastenraten getrennt versteuert', 'text'=>'Raten können Anteile vom Übernachtungspreis mit eigenem Steuersatz haben. Fastenraten weisen 40 % des reinen Übernachtungspreises als Betreuung zu 19 % aus, als eigene Zeile auf der Rechnung; der Gesamtpreis bleibt gleich. Bestehende Fastenraten haben die Vorgabe mit dem Update bekommen, alles bleibt je Rate änderbar (Administration › Betrieb › Preise & Angebote › Raten).'],
             ['id'=>'beta-338', 'title'=>'NELVUO beta.338 · 15.11.2026: Schnellansichten nur über den Reiter', 'text'=>'Der Knopf „Schnellansichten“ über dem Belegungsplan ist weg. Die Leiste klappen Sie über den Reiter „» Schnellansichten“ links auf und mit „«“ wieder zu.'],
