@@ -2,6 +2,18 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 15.11.2026 · NELVUO beta.336 · Schnellansichten statt Filter
+
+Wunsch Mike 15.11.2026: „anstatt Filter sollte da auch Schnellansicht stehen, es muss offensichtlich sein das man erweitern kann“.
+
+**In NELVUO (Repo nelvuo, beta.336)**
+- Knopf über der Belegungsmatrix „☰ Filter“ → „Schnellansichten“ mit Pfeil (▸ zu, ◂ offen).
+- Eingeklappt: schmale Leiste „» Schnellansichten“ links neben der Matrix zum Aufklappen; offen: „«“ neben der Überschrift zum Einklappen.
+
+**Im Handbuch**
+- Seite `/betrieb`: neuer Schritt „Schnellansichten auf- und zuklappen“ (`#schnellansichten`).
+- Seite `/neuigkeiten`: Abschnitt `beta-336`.
+
 ## 15.11.2026 · NELVUO beta.335 · Farbschema im Look des Handbuchs
 
 Wunsch Mike 15.11.2026: „ich finde diese Gelbtöne und das Layout richtig gut, bitte für NELVUO anlegen“.
