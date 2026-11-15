@@ -2,24 +2,44 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://handbuch.nelvuo.de/</loc></url>
   <url><loc>https://handbuch.nelvuo.de/schnellstart</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/einfache-ansicht</loc></url>
   <url><loc>https://handbuch.nelvuo.de/betrieb</loc></url>
   <url><loc>https://handbuch.nelvuo.de/buchungsakte</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/reservierung</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/gruppen</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/storno</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/ressourcen</loc></url>
   <url><loc>https://handbuch.nelvuo.de/gaeste</loc></url>
   <url><loc>https://handbuch.nelvuo.de/anreise-abreise</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/tageslisten</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/tageswechsel</loc></url>
   <url><loc>https://handbuch.nelvuo.de/fruehstueck</loc></url>
   <url><loc>https://handbuch.nelvuo.de/housekeeping</loc></url>
   <url><loc>https://handbuch.nelvuo.de/roomservice</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/hausmeister</loc></url>
   <url><loc>https://handbuch.nelvuo.de/rezeption-verkauf</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/haussafe</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/tagesabschluss</loc></url>
   <url><loc>https://handbuch.nelvuo.de/kasse-tse</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/finanzen</loc></url>
   <url><loc>https://handbuch.nelvuo.de/rechnungen</loc></url>
   <url><loc>https://handbuch.nelvuo.de/preise</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/zuschlaege</loc></url>
   <url><loc>https://handbuch.nelvuo.de/zimmer</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/gutscheine</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/wellness</loc></url>
   <url><loc>https://handbuch.nelvuo.de/mail</loc></url>
   <url><loc>https://handbuch.nelvuo.de/onlinebuchung</loc></url>
   <url><loc>https://handbuch.nelvuo.de/channelmanager</loc></url>
   <url><loc>https://handbuch.nelvuo.de/buchhaltung</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/pruefpaket</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/verfahrensdokumentation</loc></url>
   <url><loc>https://handbuch.nelvuo.de/benutzer</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/kontrollansicht</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/google-hotels</loc></url>
   <url><loc>https://handbuch.nelvuo.de/schnittstellen</loc></url>
   <url><loc>https://handbuch.nelvuo.de/verwaltung</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/vertrag</loc></url>
   <url><loc>https://handbuch.nelvuo.de/hilfe</loc></url>
+  <url><loc>https://handbuch.nelvuo.de/neuigkeiten</loc></url>
 </urlset>

@@ -1,29 +1,537 @@
 {
-  "version": "1.0.0",
-  "base_url": "https://handbuch.nelvuo.de",
-  "description": "Stabile Direktlinks für die kontextbezogene Hilfe in NELVUO.",
-  "pages": [
-    {"id":"start","title":"Willkommen","url":"https://handbuch.nelvuo.de/"},
-    {"id":"schnellstart","title":"Schnellstart","url":"https://handbuch.nelvuo.de/schnellstart"},
-    {"id":"betrieb","title":"Betrieb und Buchungsplan","url":"https://handbuch.nelvuo.de/betrieb"},
-    {"id":"buchungsakte","title":"Buchungsakte","url":"https://handbuch.nelvuo.de/buchungsakte"},
-    {"id":"gaeste","title":"Gäste und Kundenkartei","url":"https://handbuch.nelvuo.de/gaeste"},
-    {"id":"anreise-abreise","title":"Anreise und Abreise","url":"https://handbuch.nelvuo.de/anreise-abreise"},
-    {"id":"fruehstueck","title":"Frühstück","url":"https://handbuch.nelvuo.de/fruehstueck"},
-    {"id":"housekeeping","title":"Housekeeping","url":"https://handbuch.nelvuo.de/housekeeping"},
-    {"id":"roomservice","title":"Roomservice","url":"https://handbuch.nelvuo.de/roomservice"},
-    {"id":"rezeption-verkauf","title":"Rezeptionsverkauf","url":"https://handbuch.nelvuo.de/rezeption-verkauf"},
-    {"id":"kasse-tse","title":"Kasse und TSE","url":"https://handbuch.nelvuo.de/kasse-tse"},
-    {"id":"rechnungen","title":"Rechnungen","url":"https://handbuch.nelvuo.de/rechnungen"},
-    {"id":"preise","title":"Preise und Raten","url":"https://handbuch.nelvuo.de/preise"},
-    {"id":"zimmer","title":"Zimmer und Ausstattung","url":"https://handbuch.nelvuo.de/zimmer"},
-    {"id":"mail","title":"E-Mail und Mailings","url":"https://handbuch.nelvuo.de/mail"},
-    {"id":"onlinebuchung","title":"Onlinebuchung und WordPress","url":"https://handbuch.nelvuo.de/onlinebuchung"},
-    {"id":"channelmanager","title":"Channel-Manager","url":"https://handbuch.nelvuo.de/channelmanager"},
-    {"id":"buchhaltung","title":"Buchhaltung und Export","url":"https://handbuch.nelvuo.de/buchhaltung"},
-    {"id":"benutzer","title":"Mitarbeiter und Rechte","url":"https://handbuch.nelvuo.de/benutzer"},
-    {"id":"schnittstellen","title":"Schnittstellen und API","url":"https://handbuch.nelvuo.de/schnittstellen"},
-    {"id":"verwaltung","title":"Verwaltung und Updates","url":"https://handbuch.nelvuo.de/verwaltung"},
-    {"id":"hilfe","title":"Hilfe und Problembehebung","url":"https://handbuch.nelvuo.de/hilfe"}
-  ]
+ "version": "1.1.0",
+ "stand": "2026-11-15",
+ "base_url": "https://handbuch.nelvuo.de",
+ "description": "Stabile Direktlinks für die kontextbezogene Hilfe in NELVUO. Abschnitte sind als #sprungmarke erreichbar.",
+ "pages": [
+  {
+   "id": "start",
+   "title": "Willkommen bei NELVUO",
+   "url": "https://handbuch.nelvuo.de/",
+   "sections": [
+    "so-finden-sie-sich-zurecht",
+    "im-alltag-starten",
+    "hilfe-holen"
+   ]
+  },
+  {
+   "id": "schnellstart",
+   "title": "Schnellstart für die Rezeption",
+   "url": "https://handbuch.nelvuo.de/schnellstart",
+   "sections": [
+    "1-anmelden",
+    "2-betrieb-oeffnen",
+    "3-tagesliste-pruefen",
+    "4-offene-aufgaben-erledigen"
+   ]
+  },
+  {
+   "id": "einfache-ansicht",
+   "title": "Einfache Ansicht",
+   "url": "https://handbuch.nelvuo.de/einfache-ansicht",
+   "sections": [
+    "kacheln",
+    "vollansicht",
+    "sprache"
+   ]
+  },
+  {
+   "id": "betrieb",
+   "title": "Betrieb und Buchungsplan",
+   "url": "https://handbuch.nelvuo.de/betrieb",
+   "sections": [
+    "zeitraum-waehlen",
+    "balken-lesen",
+    "buchung-oeffnen",
+    "zimmer-wechseln"
+   ]
+  },
+  {
+   "id": "buchungsakte",
+   "title": "Buchungsakte und Historie",
+   "url": "https://handbuch.nelvuo.de/buchungsakte",
+   "sections": [
+    "stammdaten-pruefen",
+    "leistungen-bearbeiten",
+    "kommunikation-ansehen",
+    "historie-lesen"
+   ]
+  },
+  {
+   "id": "reservierung",
+   "title": "Reservierung und Anfragen",
+   "url": "https://handbuch.nelvuo.de/reservierung",
+   "sections": [
+    "neu",
+    "aufenthalt",
+    "anfragen",
+    "optionen"
+   ]
+  },
+  {
+   "id": "gruppen",
+   "title": "Gruppenbuchungen",
+   "url": "https://handbuch.nelvuo.de/gruppen",
+   "sections": [
+    "anlegen",
+    "ganz-oder-gar-nicht",
+    "gruppenakte",
+    "abrechnung"
+   ]
+  },
+  {
+   "id": "storno",
+   "title": "Stornieren und Nichtanreise",
+   "url": "https://handbuch.nelvuo.de/storno",
+   "sections": [
+    "stornieren",
+    "noshow",
+    "abfrage",
+    "gutschrift",
+    "gast-storniert"
+   ]
+  },
+  {
+   "id": "ressourcen",
+   "title": "Ressourcen: Räume, Fahrzeuge, Geräte",
+   "url": "https://handbuch.nelvuo.de/ressourcen",
+   "sections": [
+    "anlegen",
+    "buchen",
+    "ueberschneidung",
+    "gruppenanfrage"
+   ]
+  },
+  {
+   "id": "gaeste",
+   "title": "Gäste und Kundenkartei",
+   "url": "https://handbuch.nelvuo.de/gaeste",
+   "sections": [
+    "gast-suchen",
+    "neue-gaeste-anlegen",
+    "historie-nutzen"
+   ]
+  },
+  {
+   "id": "anreise-abreise",
+   "title": "Anreise, Aufenthalt und Abreise",
+   "url": "https://handbuch.nelvuo.de/anreise-abreise",
+   "sections": [
+    "anreise-vorbereiten",
+    "check-in-durchfuehren",
+    "waehrend-des-aufenthalts",
+    "check-out"
+   ]
+  },
+  {
+   "id": "tageslisten",
+   "title": "Tageslisten zum Drucken",
+   "url": "https://handbuch.nelvuo.de/tageslisten",
+   "sections": [
+    "oeffnen",
+    "inhalt",
+    "drucken"
+   ]
+  },
+  {
+   "id": "tageswechsel",
+   "title": "Geschäftstag und Tageswechsel",
+   "url": "https://handbuch.nelvuo.de/tageswechsel",
+   "sections": [
+    "automatisch",
+    "manuell",
+    "einstellen"
+   ]
+  },
+  {
+   "id": "fruehstueck",
+   "title": "Frühstück",
+   "url": "https://handbuch.nelvuo.de/fruehstueck",
+   "sections": [
+    "liste-oeffnen",
+    "fruehstueck-aufbuchen",
+    "aenderungen-erfassen",
+    "tablet"
+   ]
+  },
+  {
+   "id": "housekeeping",
+   "title": "Housekeeping und Zimmerstatus",
+   "url": "https://handbuch.nelvuo.de/housekeeping",
+   "sections": [
+    "zimmerliste-ansehen",
+    "status-melden",
+    "probleme-weitergeben"
+   ]
+  },
+  {
+   "id": "roomservice",
+   "title": "Roomservice",
+   "url": "https://handbuch.nelvuo.de/roomservice",
+   "sections": [
+    "mit-pin-anmelden",
+    "zimmer-waehlen",
+    "leistung-buchen"
+   ]
+  },
+  {
+   "id": "hausmeister",
+   "title": "Hausmeister und Zimmerakte",
+   "url": "https://handbuch.nelvuo.de/hausmeister",
+   "sections": [
+    "zimmerakte",
+    "auftrag",
+    "handy",
+    "push"
+   ]
+  },
+  {
+   "id": "rezeption-verkauf",
+   "title": "Rezeptionsverkauf und Kasse",
+   "url": "https://handbuch.nelvuo.de/rezeption-verkauf",
+   "sections": [
+    "artikel-waehlen",
+    "zahlungsweg-festlegen",
+    "beleg-ausgeben"
+   ]
+  },
+  {
+   "id": "haussafe",
+   "title": "Haussafe",
+   "url": "https://handbuch.nelvuo.de/haussafe",
+   "sections": [
+    "einlagern",
+    "abgeben",
+    "uebergabe"
+   ]
+  },
+  {
+   "id": "tagesabschluss",
+   "title": "Tagesabschluss (Z-Bericht)",
+   "url": "https://handbuch.nelvuo.de/tagesabschluss",
+   "sections": [
+    "zaehlen",
+    "anfangsbestand",
+    "differenz",
+    "abschliessen"
+   ]
+  },
+  {
+   "id": "kasse-tse",
+   "title": "Kasse, Bon und TSE",
+   "url": "https://handbuch.nelvuo.de/kasse-tse",
+   "sections": [
+    "vor-verkauf-pruefen",
+    "verkauf-abschliessen",
+    "nachschau-und-export",
+    "tse"
+   ]
+  },
+  {
+   "id": "finanzen",
+   "title": "Verwaltung: Finanzen und Auswertungen",
+   "url": "https://handbuch.nelvuo.de/finanzen",
+   "sections": [
+    "auswertungen",
+    "berichte",
+    "rechnungen",
+    "nachschau",
+    "einrichtung"
+   ]
+  },
+  {
+   "id": "rechnungen",
+   "title": "Rechnungen, Storno und Versand",
+   "url": "https://handbuch.nelvuo.de/rechnungen",
+   "sections": [
+    "entwurf-pruefen",
+    "rechnung-erzeugen",
+    "rechnung-berichtigen",
+    "anschrift-aendern"
+   ]
+  },
+  {
+   "id": "preise",
+   "title": "Raten, Preise und Leistungen",
+   "url": "https://handbuch.nelvuo.de/preise",
+   "sections": [
+    "rate-anlegen",
+    "fruehstueck-und-extras",
+    "tagespreise",
+    "externe-portale"
+   ]
+  },
+  {
+   "id": "zuschlaege",
+   "title": "Zuschläge und dynamische Preise",
+   "url": "https://handbuch.nelvuo.de/zuschlaege",
+   "sections": [
+    "arten",
+    "dynamisch",
+    "lastminute"
+   ]
+  },
+  {
+   "id": "zimmer",
+   "title": "Haus, Zimmer und Ausstattung",
+   "url": "https://handbuch.nelvuo.de/zimmer",
+   "sections": [
+    "zimmer-anlegen",
+    "ausstattung-pflegen",
+    "zimmer-sperren"
+   ]
+  },
+  {
+   "id": "gutscheine",
+   "title": "Gutscheine",
+   "url": "https://handbuch.nelvuo.de/gutscheine",
+   "sections": [
+    "verkaufen",
+    "drucken",
+    "einloesen",
+    "altgutscheine",
+    "steuer"
+   ]
+  },
+  {
+   "id": "wellness",
+   "title": "Wellness-Karte und Anfragen",
+   "url": "https://handbuch.nelvuo.de/wellness",
+   "sections": [
+    "karte",
+    "einrichten",
+    "ausschalten"
+   ]
+  },
+  {
+   "id": "mail",
+   "title": "Mail, Vorlagen und Automailing",
+   "url": "https://handbuch.nelvuo.de/mail",
+   "sections": [
+    "posteingang-zuordnen",
+    "vorlagen-verwenden",
+    "automails-planen",
+    "versand-pruefen"
+   ]
+  },
+  {
+   "id": "onlinebuchung",
+   "title": "Eigene Onlinebuchung und WordPress",
+   "url": "https://handbuch.nelvuo.de/onlinebuchung",
+   "sections": [
+    "formular-einbinden",
+    "anfragen-bearbeiten",
+    "fasten-und-gruppen"
+   ]
+  },
+  {
+   "id": "channelmanager",
+   "title": "Channel-Manager und Portale",
+   "url": "https://handbuch.nelvuo.de/channelmanager",
+   "sections": [
+    "vorher-im-portal-vorbereiten",
+    "portal-verbinden",
+    "zuordnen",
+    "kontrolliert-einschalten"
+   ]
+  },
+  {
+   "id": "buchhaltung",
+   "title": "Buchhaltung, DATEV und Lexware",
+   "url": "https://handbuch.nelvuo.de/buchhaltung",
+   "sections": [
+    "konten",
+    "datev",
+    "lexware",
+    "abstimmen",
+    "buchhaltungsansicht"
+   ]
+  },
+  {
+   "id": "pruefpaket",
+   "title": "Prüfpaket für die Betriebsprüfung",
+   "url": "https://handbuch.nelvuo.de/pruefpaket",
+   "sections": [
+    "inhalt",
+    "format",
+    "tse"
+   ]
+  },
+  {
+   "id": "verfahrensdokumentation",
+   "title": "Verfahrensdokumentation",
+   "url": "https://handbuch.nelvuo.de/verfahrensdokumentation",
+   "sections": [
+    "erzeugen",
+    "ergaenzen",
+    "fortschreiben"
+   ]
+  },
+  {
+   "id": "benutzer",
+   "title": "Personal, Rechte und Sicherheit",
+   "url": "https://handbuch.nelvuo.de/benutzer",
+   "sections": [
+    "mitarbeitende-anlegen",
+    "rollen-waehlen",
+    "rechte-ueberpruefen",
+    "personalakte"
+   ]
+  },
+  {
+   "id": "kontrollansicht",
+   "title": "Unterseiten prüfen (Kontrollansicht)",
+   "url": "https://handbuch.nelvuo.de/kontrollansicht",
+   "sections": [
+    "seiten",
+    "bedienung",
+    "hinweise"
+   ]
+  },
+  {
+   "id": "google-hotels",
+   "title": "Google Hotels",
+   "url": "https://handbuch.nelvuo.de/google-hotels",
+   "sections": [
+    "einrichten",
+    "pruefliste",
+    "buchungen"
+   ]
+  },
+  {
+   "id": "schnittstellen",
+   "title": "Schnittstellen, API und Lizenz",
+   "url": "https://handbuch.nelvuo.de/schnittstellen",
+   "sections": [
+    "api-schluessel-verwalten",
+    "partner-api",
+    "lizenzserver",
+    "datenuebernahme"
+   ]
+  },
+  {
+   "id": "verwaltung",
+   "title": "Administration und System",
+   "url": "https://handbuch.nelvuo.de/verwaltung",
+   "sections": [
+    "unternehmensdaten",
+    "betriebsmodus",
+    "updates",
+    "technische-einstellungen",
+    "aenderungsprotokoll",
+    "datensicherung"
+   ]
+  },
+  {
+   "id": "vertrag",
+   "title": "Vertrag und Rechtliches",
+   "url": "https://handbuch.nelvuo.de/vertrag",
+   "sections": [
+    "dokumente",
+    "bestaetigen",
+    "siegel"
+   ]
+  },
+  {
+   "id": "hilfe",
+   "title": "Hilfe, Probleme und Support",
+   "url": "https://handbuch.nelvuo.de/hilfe",
+   "sections": [
+    "meldung-lesen",
+    "nicht-mehrfach-klicken",
+    "kontext-hilfe-oeffnen",
+    "support",
+    "mike",
+    "ideen"
+   ]
+  },
+  {
+   "id": "neuigkeiten",
+   "title": "Neu in NELVUO",
+   "url": "https://handbuch.nelvuo.de/neuigkeiten",
+   "sections": [
+    "beta-334",
+    "beta-333",
+    "beta-332",
+    "beta-331",
+    "beta-330"
+   ]
+  }
+ ],
+ "nelvuo_hilfe": {
+  "quelle": "nelvuo: php-beta/public-site/app/hilfe.js (HELP_HANDBUCH, HELP_HANDBUCH_ANKER), seit beta.334",
+  "themen": {
+   "start": "https://handbuch.nelvuo.de/schnellstart",
+   "betrieb": "https://handbuch.nelvuo.de/betrieb",
+   "reservierung": "https://handbuch.nelvuo.de/reservierung",
+   "akte": "https://handbuch.nelvuo.de/buchungsakte",
+   "rechnung": "https://handbuch.nelvuo.de/rechnungen",
+   "storno": "https://handbuch.nelvuo.de/storno",
+   "ressourcen": "https://handbuch.nelvuo.de/ressourcen",
+   "gruppen": "https://handbuch.nelvuo.de/gruppen",
+   "verkauf": "https://handbuch.nelvuo.de/rezeption-verkauf",
+   "safe": "https://handbuch.nelvuo.de/haussafe",
+   "zbericht": "https://handbuch.nelvuo.de/tagesabschluss",
+   "kasse": "https://handbuch.nelvuo.de/kasse-tse",
+   "fruehstueck": "https://handbuch.nelvuo.de/fruehstueck",
+   "fruehstueck-tablet": "https://handbuch.nelvuo.de/fruehstueck#tablet",
+   "roomservice": "https://handbuch.nelvuo.de/roomservice",
+   "tageswechsel": "https://handbuch.nelvuo.de/tageswechsel",
+   "listen": "https://handbuch.nelvuo.de/tageslisten",
+   "gast": "https://handbuch.nelvuo.de/gaeste",
+   "mail": "https://handbuch.nelvuo.de/mail",
+   "finanzen": "https://handbuch.nelvuo.de/finanzen",
+   "gutscheine": "https://handbuch.nelvuo.de/gutscheine",
+   "wellness": "https://handbuch.nelvuo.de/wellness",
+   "datev": "https://handbuch.nelvuo.de/buchhaltung#datev",
+   "buchhaltung": "https://handbuch.nelvuo.de/buchhaltung#buchhaltungsansicht",
+   "pruefpaket": "https://handbuch.nelvuo.de/pruefpaket",
+   "lexware": "https://handbuch.nelvuo.de/buchhaltung#lexware",
+   "channel": "https://handbuch.nelvuo.de/channelmanager",
+   "google": "https://handbuch.nelvuo.de/google-hotels",
+   "preise": "https://handbuch.nelvuo.de/preise",
+   "zuschlaege": "https://handbuch.nelvuo.de/zuschlaege",
+   "haus": "https://handbuch.nelvuo.de/zimmer",
+   "unternehmen": "https://handbuch.nelvuo.de/verwaltung#unternehmensdaten",
+   "webformular": "https://handbuch.nelvuo.de/onlinebuchung",
+   "tse": "https://handbuch.nelvuo.de/kasse-tse#tse",
+   "ibelsa": "https://handbuch.nelvuo.de/schnittstellen#datenuebernahme",
+   "einfach": "https://handbuch.nelvuo.de/einfache-ansicht",
+   "benutzer": "https://handbuch.nelvuo.de/benutzer",
+   "kontrolle": "https://handbuch.nelvuo.de/kontrollansicht",
+   "personal": "https://handbuch.nelvuo.de/benutzer#personalakte",
+   "system": "https://handbuch.nelvuo.de/verwaltung#updates",
+   "zimmerakte": "https://handbuch.nelvuo.de/hausmeister#zimmerakte",
+   "hausmeister": "https://handbuch.nelvuo.de/hausmeister",
+   "housekeeping": "https://handbuch.nelvuo.de/housekeeping",
+   "alfred": "https://handbuch.nelvuo.de/hilfe#mike",
+   "support": "https://handbuch.nelvuo.de/hilfe#support",
+   "verfahrensdoku": "https://handbuch.nelvuo.de/verfahrensdokumentation",
+   "vertrag": "https://handbuch.nelvuo.de/vertrag",
+   "ideen": "https://handbuch.nelvuo.de/hilfe#ideen",
+   "aenderungen": "https://handbuch.nelvuo.de/verwaltung#aenderungsprotokoll"
+  },
+  "abschnitte": {
+   "reservierung#anfragen": "https://handbuch.nelvuo.de/reservierung#anfragen",
+   "reservierung#optionen": "https://handbuch.nelvuo.de/reservierung#optionen",
+   "storno#noshow": "https://handbuch.nelvuo.de/storno#noshow",
+   "storno#abfrage": "https://handbuch.nelvuo.de/storno#abfrage",
+   "finanzen#auswertungen": "https://handbuch.nelvuo.de/finanzen#auswertungen",
+   "finanzen#berichte": "https://handbuch.nelvuo.de/finanzen#berichte",
+   "finanzen#nachschau": "https://handbuch.nelvuo.de/finanzen#nachschau",
+   "finanzen#einrichtung": "https://handbuch.nelvuo.de/finanzen#einrichtung",
+   "gutscheine#verkauf": "https://handbuch.nelvuo.de/gutscheine#verkaufen",
+   "gutscheine#kaeufer": "https://handbuch.nelvuo.de/gutscheine#verkaufen",
+   "gutscheine#steuer": "https://handbuch.nelvuo.de/gutscheine#steuer",
+   "wellness#ausschalten": "https://handbuch.nelvuo.de/wellness#ausschalten",
+   "zuschlaege#dynamisch": "https://handbuch.nelvuo.de/zuschlaege#dynamisch",
+   "zuschlaege#lastminute": "https://handbuch.nelvuo.de/zuschlaege#lastminute",
+   "hausmeister#zimmerservice": "https://handbuch.nelvuo.de/hausmeister#handy",
+   "hausmeister#push": "https://handbuch.nelvuo.de/hausmeister#push",
+   "einfach#vollansicht": "https://handbuch.nelvuo.de/einfache-ansicht#vollansicht",
+   "einfach#sprache": "https://handbuch.nelvuo.de/einfache-ansicht#sprache",
+   "vertrag#bestaetigen": "https://handbuch.nelvuo.de/vertrag#bestaetigen",
+   "pruefpaket#tse": "https://handbuch.nelvuo.de/pruefpaket#tse"
+  }
+ }
 }
