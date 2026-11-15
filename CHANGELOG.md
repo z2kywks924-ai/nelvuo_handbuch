@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 15.11.2026 · NELVUO beta.335 · Farbschema im Look des Handbuchs
+
+Wunsch Mike 15.11.2026: „ich finde diese Gelbtöne und das Layout richtig gut, bitte für NELVUO anlegen“.
+
+**In NELVUO (Repo nelvuo, beta.335)**
+- Neues Farbschema „Waldgrün & Sonnengelb“ (`handbuch`) mit den Farben aus `style.css` dieses Handbuchs (Waldgrün #173c38, Salbei #eaf2df, Creme #fffdf7, Sonnengelb #f0ca4d, Hellgelb #fff3b7, Gold #c8961c) und dessen Aufbau (weiße Seitenleiste mit gelb-grüner Pille, runde Karten, Tipp-Kästen).
+- Wählbar je Benutzer („Mein Farbschema“) oder als Hausstandard; Standard bleibt „Klar“.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-335`. Keine Änderungen an Farben oder Layout des Handbuchs.
+
 ## 15.11.2026 · NELVUO beta.334 · Hilfe verlinkt das Handbuch
 
 Wunsch Mike 15.11.2026: „bitte verlinke aus dem Programm die Hilfethemen … dokumentiere deine Arbeiten dort“.
