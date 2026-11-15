@@ -2,6 +2,19 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 15.11.2026 · NELVUO beta.342 · Schalter und Regel je automatischer Mail
+
+Wunsch Mike 15.11.2026: „es sollte ein Schalter und Regel für jeden Typ von Automail geben“.
+
+**In NELVUO (Repo nelvuo, beta.342)**
+- Kasten „Automatische Mails“ (Administration › Gäste & Mails) mit Übersicht aller 10 Automails: Empfänger, Regel, Schalter.
+- Buchungsbestätigung, Begrüßung, Dank: Regeln Herkunft (alle/Direkt/Portal) und Linie (beide/Standard/Fasten); Begrüßung optional ohne kurzfristige Buchungen.
+- Neu schaltbar: Stornobestätigung, Gutschein-Bestellbestätigung, Wellness-Eingangsbestätigung, Hinweise ans Haus.
+
+**Im Handbuch**
+- Seite `/mail`: Schritte `#automails` und `#automail-regeln` (ersetzt „Automails planen“).
+- Seite `/neuigkeiten`: Abschnitt `beta-342`.
+
 ## 15.11.2026 · NELVUO beta.341 · Zimmer bei Anfrage blockieren, Übernehmen legt Buchung an
 
 Wunsch Mike 15.11.2026: „nach eingang einer Buchungsanfrage sollte ein Zimmer der Kategorie blockiert sein“ und „mit Buchung übernehmen sollte die Buchung zustande kommen, als Formular mit der Möglichkeit der Zimmervergabe“.
