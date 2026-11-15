@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 15.11.2026 · NELVUO beta.343 · Knopf in der Anfrage-Mail
+
+Wunsch Mike 15.11.2026: „in der Benachrichtigung neue Buchungsanfrage wäre ein Button mit direktlink zu Maske Offene Anfrage nicht schlecht“.
+
+**In NELVUO (Repo nelvuo, beta.343)**
+- Mail „Neue Buchungsanfrage“ ans Haus mit Knopf „Anfrage in NELVUO öffnen“; nach der PIN-Anmeldung ist die Anfrage unter „Offene Anfragen“ hervorgehoben.
+
+**Im Handbuch**
+- Seite `/reservierung`: Schritt `#anfrage-aus-mail`.
+- Seite `/neuigkeiten`: Abschnitt `beta-343`.
+
 ## 15.11.2026 · NELVUO beta.342 · Schalter und Regel je automatischer Mail
 
 Wunsch Mike 15.11.2026: „es sollte ein Schalter und Regel für jeden Typ von Automail geben“.
