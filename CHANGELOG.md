@@ -2,6 +2,20 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 15.11.2026 · NELVUO beta.339 · Abmelden-Knopf für den Personalwechsel
+
+Wunsch Mike 15.11.2026: „wir brauchen noch einen abmeldebutton bei Personalwechsel“.
+
+**In NELVUO (Repo nelvuo, beta.339)**
+- Roter Knopf „Abmelden“ unten in der Seitenleiste unter dem Namen (eingeklappt als Symbol, schmal in der Kopfzeile); in der einfachen Ansicht oben rechts.
+- Ein Klick beendet die Sitzung beim Server, vergisst Ansicht und Startseite und zeigt die PIN-Anmeldung; Rückfrage, wenn eine Akte oder ein Fenster offen ist; Zweitbildschirm-Fenster schließt mit.
+- Automatisches Abmelden bleibt aus.
+
+**Im Handbuch**
+- Seite `/schnellstart`: Schritt „5. Abmelden bei Personalwechsel“ (`#personalwechsel`).
+- Seite `/einfache-ansicht`: Schritt `#abmelden`.
+- Seite `/neuigkeiten`: Abschnitt `beta-339`.
+
 ## 15.11.2026 · NELVUO beta.338 · Knopf über dem Plan entfällt
 
 Wunsch Mike 15.11.2026: „der Button kann weg, mit dem Reiter elegant gelöst“.

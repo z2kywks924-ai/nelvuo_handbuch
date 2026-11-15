@@ -24,6 +24,7 @@ $pages = [
             ['title'=>'2. Betrieb öffnen','text'=>'Im Buchungsplan sehen Sie Zimmer, Belegung und den heutigen Tag auf einen Blick.'],
             ['title'=>'3. Tagesliste prüfen','text'=>'Öffnen Sie Anreisen und Abreisen. Notieren Sie Besonderheiten direkt in der Buchungsakte.'],
             ['title'=>'4. Offene Aufgaben erledigen','text'=>'Prüfen Sie Housekeeping, Frühstück, Nachrichten und Zahlungen.'],
+            ['id'=>'personalwechsel', 'title'=>'5. Abmelden bei Personalwechsel','text'=>'Bei Schichtwechsel oder wenn jemand anderes an den Rezeptions-PC geht: unten in der Seitenleiste, direkt unter Ihrem Namen, auf den roten Knopf „Abmelden“ klicken (in der einfachen Ansicht oben rechts). NELVUO zeigt sofort die Anmeldung; die nächste Person wählt ihren Namen und gibt ihre eigene PIN ein. Ist noch eine Buchungsakte offen, fragt NELVUO vorher nach. Ein offenes Fenster „Zweiter Bildschirm“ schließt mit. An der Kasse gilt weiter „Bediener wechseln“.'],
         ],
         'tips'=>['Wenn Sie unsicher sind, öffnen Sie die Buchungsakte statt Daten an mehreren Stellen zu ändern.'],
     ],
@@ -33,6 +34,7 @@ $pages = [
         'steps'=>[
             ['id'=>'kacheln', 'title'=>'Die Kacheln', 'text'=>'Anreisen heute, Abreisen heute, Gäste im Haus, Neue Buchung, Belegungsplan, Kasse, Frühstück, Zimmer & Reinigung und Tageswechsel. Die Zahl auf einer Kachel zeigt, was noch offen ist.'],
             ['id'=>'vollansicht', 'title'=>'Zur Vollansicht wechseln', 'text'=>'Wer es darf, kommt über den Knopf „Vollansicht“ zu allen Bereichen. „Einfache Ansicht“ führt zurück; die Wahl gilt bis zum Abmelden.'],
+            ['id'=>'abmelden', 'title'=>'Abmelden bei Personalwechsel', 'text'=>'Oben rechts steht der rote Knopf „Abmelden“. Ein Klick beendet Ihre Anmeldung und zeigt die PIN-Anmeldung für die nächste Person.'],
             ['id'=>'sprache', 'title'=>'Sprache wählen', 'text'=>'Der Sprachknopf oben (z. B. 🌐 DE) bietet Deutsch, Englisch, Polnisch, Russisch, Kroatisch und Bosnisch. Die Wahl gilt für Ihren Benutzer an jedem Arbeitsplatz.'],
         ],
         'tips'=>['„← Zurück zur Startseite“ führt immer zu den Kacheln zurück.'],
@@ -453,6 +455,7 @@ $pages = [
         'title'=>'Neu in NELVUO', 'group'=>'Hilfe', 'icon'=>'★',
         'intro'=>'Hier steht, was sich in NELVUO zuletzt geändert hat – kurz und verständlich. Die vollständige Liste finden Sie im Programm unter Änderungsprotokoll › „Was ist neu“.',
         'steps'=>[
+            ['id'=>'beta-339', 'title'=>'NELVUO beta.339 · 15.11.2026: Abmelden-Knopf für den Personalwechsel', 'text'=>'Unten in der Seitenleiste steht unter Ihrem Namen der rote Knopf „Abmelden“ (in der einfachen Ansicht oben rechts, bei eingeklappter Leiste als Symbol). Ein Klick meldet Sie ab und zeigt sofort die PIN-Anmeldung, damit sich die nächste Person mit ihrer eigenen PIN anmeldet. Das automatische Abmelden bleibt ausgeschaltet.'],
             ['id'=>'beta-337', 'title'=>'NELVUO beta.337 · 15.11.2026: Betreuungsanteil bei Fastenraten getrennt versteuert', 'text'=>'Raten können Anteile vom Übernachtungspreis mit eigenem Steuersatz haben. Fastenraten weisen 40 % des reinen Übernachtungspreises als Betreuung zu 19 % aus, als eigene Zeile auf der Rechnung; der Gesamtpreis bleibt gleich. Bestehende Fastenraten haben die Vorgabe mit dem Update bekommen, alles bleibt je Rate änderbar (Administration › Betrieb › Preise & Angebote › Raten).'],
             ['id'=>'beta-338', 'title'=>'NELVUO beta.338 · 15.11.2026: Schnellansichten nur über den Reiter', 'text'=>'Der Knopf „Schnellansichten“ über dem Belegungsplan ist weg. Die Leiste klappen Sie über den Reiter „» Schnellansichten“ links auf und mit „«“ wieder zu.'],
             ['id'=>'beta-336', 'title'=>'NELVUO beta.336 · 15.11.2026: Schnellansichten sichtbar aufklappbar', 'text'=>'Der Knopf über dem Belegungsplan heißt jetzt „Schnellansichten“ statt „Filter“. Ein Pfeil zeigt, ob die Leiste offen ist. Ist sie eingeklappt, steht links ein schmaler Streifen „» Schnellansichten“ zum Aufklappen; „«“ klappt sie wieder ein.'],
