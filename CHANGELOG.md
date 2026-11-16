@@ -2,6 +2,13 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 16.11.2026 · NELVUO beta.350 · Fastenkuren einheitlich bis/ab Stichtag
+
+Mike 16.11.2026: 7 und 21 Nächte einheitlich wie 5 Nächte.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-350`.
+
 ## 16.11.2026 · NELVUO beta.349 · Fasten: Einzelzimmer-Aufschlag zubuchbar
 
 Mike 16.11.2026: „Aufschlag Doppel für Einzel Fasten“ stand nach beta.348 noch unter „Enthalten“.
