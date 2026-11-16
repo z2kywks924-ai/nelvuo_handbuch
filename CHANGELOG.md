@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 16.11.2026 · NELVUO beta.348 · Fastenkuren: enthalten oder zubuchbar
+
+Wunsch Mike 16.11.2026: Bei Fasten ist nur Thermalbaden 3h enthalten, alles andere optional und in der Buchungsstrecke zubuchbar.
+
+**In NELVUO (Repo nelvuo, beta.348)**
+- Arrangement-Produkte „im Preis enthalten“ oder „wählbar (Aufpreis)“; Formular und WordPress-Plugin zeigen „Enthalten“ und „Zubuchbar“, wählbare als Extras mit Preis.
+
+**Im Handbuch**
+- Seite `/preise`: Schritt `#arrangement-waehlbar`.
+- Seite `/neuigkeiten`: Abschnitt `beta-348`.
+
 ## 16.11.2026 · NELVUO beta.347 · Tagespreise und Sprungleiste
 
 Wunsch Mike 16.11.2026: Ansicht Tagespreise mit Monatsauswahl für alle Mitarbeiter, Knöpfe beim Umschalten oben zum Springen.
