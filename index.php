@@ -32,12 +32,13 @@ $pages = [
         'title'=>'Einfache Ansicht', 'group'=>'Start', 'icon'=>'▢',
         'intro'=>'Die einfache Ansicht ist eine aufgeräumte Startseite für die Rezeption: wenige große Kacheln, große Schrift und große Knöpfe. Welche Kacheln erscheinen, legt die Administration je Benutzergruppe fest.',
         'steps'=>[
-            ['id'=>'kacheln', 'title'=>'Die Kacheln', 'text'=>'Anreisen heute, Abreisen heute, Gäste im Haus, Neue Buchung, Belegungsplan, Kasse, Frühstück, Zimmer & Reinigung und Tageswechsel. Die Zahl auf einer Kachel zeigt, was noch offen ist.'],
+            ['id'=>'kacheln', 'title'=>'Die Kacheln', 'text'=>'Anreisen heute, Abreisen heute, Gäste im Haus, Neue Buchung, Belegungsplan, Tagespreise, Kasse, Frühstück, Zimmer & Reinigung und Tageswechsel. Die Zahl auf einer Kachel zeigt, was noch offen ist. „Tagespreise“ hat jede Person, sie lässt sich nicht abwählen.'],
+            ['id'=>'sprungleiste', 'title'=>'Zwischen den Kacheln springen', 'text'=>'Ist eine Kachel geöffnet, stehen alle Kacheln als kleine Knöpfe oben in einer Leiste. Ein Klick springt direkt zur nächsten Ansicht, z. B. von „Anreisen heute“ zu „Tagespreise“, ohne Umweg über die Startseite. Die Leiste bleibt beim Blättern oben stehen und erscheint auch auf Tageslisten, E-Mail, Unser Gast und Rezeptionsverkauf. „⌂ Start“ führt zu den großen Kacheln.'],
             ['id'=>'vollansicht', 'title'=>'Zur Vollansicht wechseln', 'text'=>'Wer es darf, kommt über den Knopf „Vollansicht“ zu allen Bereichen. „Einfache Ansicht“ führt zurück; die Wahl gilt bis zum Abmelden.'],
             ['id'=>'abmelden', 'title'=>'Abmelden bei Personalwechsel', 'text'=>'Oben rechts steht der rote Knopf „Abmelden“. Ein Klick beendet Ihre Anmeldung und zeigt die PIN-Anmeldung für die nächste Person.'],
             ['id'=>'sprache', 'title'=>'Sprache wählen', 'text'=>'Der Sprachknopf oben (z. B. 🌐 DE) bietet Deutsch, Englisch, Polnisch, Russisch, Kroatisch und Bosnisch. Die Wahl gilt für Ihren Benutzer an jedem Arbeitsplatz.'],
         ],
-        'tips'=>['„← Zurück zur Startseite“ führt immer zu den Kacheln zurück.'],
+        'tips'=>['„⌂ Start“ in der Leiste oder „Startseite“ oben führt immer zu den Kacheln zurück.'],
     ],
     'betrieb' => [
         'title'=>'Betrieb und Buchungsplan', 'group'=>'Tagesgeschäft', 'icon'=>'▦',
@@ -139,6 +140,16 @@ $pages = [
             ['id'=>'drucken', 'title'=>'Drucken', 'text'=>'„Liste drucken“ druckt die gewählte Liste auf A4, „Alle Listen drucken“ jede Liste auf eine eigene Seite. Die Kästchen links sind zum Abhaken auf Papier.'],
         ],
         'tips'=>['Ein Klick auf eine Buchung in der Liste öffnet direkt die Buchungsakte.'],
+    ],
+    'tagespreise' => [
+        'title'=>'Tagespreise', 'group'=>'Tagesgeschäft', 'icon'=>'€',
+        'intro'=>'Tagespreise zeigt für einen ganzen Monat, was eine Nacht kostet: je Zimmerkategorie die freien Zimmer und je Rate der Preis jeder Nacht, brutto je Zimmer bei voller Belegung, so wie ihn eine neue Buchung heute bekäme. Ideal für Anfragen am Telefon, seit es dynamische Preise gibt.',
+        'steps'=>[
+            ['id'=>'oeffnen', 'title'=>'Öffnen', 'text'=>'In der einfachen Ansicht über die Kachel „Tagespreise“ (für alle Mitarbeiter), in der Vollansicht über Tagesgeschäft › „Tagespreise“.'],
+            ['id'=>'monat', 'title'=>'Monat wählen', 'text'=>'Mit ◀ ▶, der Auswahlliste (ein Monat zurück bis 18 Monate voraus) oder „Dieser Monat“. Bei mehreren Häusern wählt „Objekt“ das Haus, „Rate“ zeigt nur eine Rate.'],
+            ['id'=>'lesen', 'title'=>'Tabelle lesen', 'text'=>'Die Zeile der Kategorie zeigt die freien Zimmer je Nacht (rot = ausgebucht, gelb = höchstens 2 frei). Darunter je Rate der Preis: Ratenpreis plus Zuschläge und dynamische Preise. Orange = Zuschlag, grün = Abschlag, blau = Last Minute. Die Maus auf dem Preis zeigt Grundpreis und Grund. Punktiert unterstrichen = an dem Tag keine Anreise mit dieser Rate, „zu“ = Haus geschlossen, „gesperrt“ = Sperrzeit der Rate, „fest“ = Rate ohne Zuschläge.'],
+        ],
+        'tips'=>['Die Ansicht ändert nichts. Gezeigt wird der Preis bei voller Belegung; Unterbelegung und Arrangements rechnet „Neue Reservierung“.', 'Eigene Tagespreise für Booking.com & Co. (Channel-Manager) erscheinen hier nicht.'],
     ],
     'tageswechsel' => [
         'title'=>'Geschäftstag und Tageswechsel', 'group'=>'Tagesgeschäft', 'icon'=>'◐',
@@ -464,6 +475,7 @@ $pages = [
         'title'=>'Neu in NELVUO', 'group'=>'Hilfe', 'icon'=>'★',
         'intro'=>'Hier steht, was sich in NELVUO zuletzt geändert hat – kurz und verständlich. Die vollständige Liste finden Sie im Programm unter Änderungsprotokoll › „Was ist neu“.',
         'steps'=>[
+            ['id'=>'beta-347', 'title'=>'NELVUO beta.347 · 16.11.2026: Tagespreise mit Monatsauswahl und Sprungleiste', 'text'=>'Neue Ansicht „Tagespreise“ für alle Mitarbeiter: Monat wählen, je Zimmerkategorie die freien Zimmer und je Rate der Preis jeder Nacht mit den dynamischen Preisen. In der einfachen Ansicht stehen beim Öffnen einer Kachel alle Kacheln als Knöpfe oben, so springen Sie direkt weiter. Siehe Seiten Tagespreise und Einfache Ansicht.'],
             ['id'=>'beta-346', 'title'=>'NELVUO beta.346 · 16.11.2026: Kopie aller ausgehenden Mails zur Kontrolle', 'text'=>'Unter Mail › Einrichtung › Absenderprofil gibt es das Feld „Kopie aller ausgehenden Mails an (Kontrolle)“. Eingetragen, bekommt diese Adresse jede Mail, die NELVUO verschickt, als unsichtbare Kopie, auch die Hinweise ans Haus. Leer = aus. Siehe Seite Mail, Abschnitt „Kopie aller ausgehenden Mails zur Kontrolle“.'],
             ['id'=>'beta-345', 'title'=>'NELVUO beta.345 · 16.11.2026: Ein Website-Schlüssel je Website', 'text'=>'Das Buchungsformular läuft jetzt auf mehreren WordPress-Websites gleichzeitig, z. B. badbertrich.com und das Fastenformular auf mikemuellers.com. Jede Website bekommt unter Administration › Gäste & Mails › WordPress-Plugin ihren eigenen Schlüssel; ein neuer Schlüssel macht die anderen nicht mehr ungültig. Die Liste zeigt je Website die letzte Anfrage und die Plugin-Fassung.'],
             ['id'=>'beta-344', 'title'=>'NELVUO beta.344 · 16.11.2026: Sperrzeiten in den Raten und Hotel schließen', 'text'=>'Jede Rate hat jetzt Sperrzeiten, zum Beispiel für Fastenkuren über Weihnachten. Zimmer mit anderen Raten bleiben buchbar. Außerdem lässt sich das ganze Haus vorübergehend schließen: Dann sind online und über die Portale keine Zimmer frei.'],

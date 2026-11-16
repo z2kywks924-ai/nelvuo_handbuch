@@ -1,6 +1,6 @@
 {
  "version": "1.1.0",
- "stand": "2026-11-15",
+ "stand": "2026-11-16",
  "base_url": "https://handbuch.nelvuo.de",
  "description": "Stabile Direktlinks für die kontextbezogene Hilfe in NELVUO. Abschnitte sind als #sprungmarke erreichbar.",
  "pages": [
@@ -31,6 +31,7 @@
    "url": "https://handbuch.nelvuo.de/einfache-ansicht",
    "sections": [
     "kacheln",
+    "sprungleiste",
     "vollansicht",
     "sprache"
    ]
@@ -132,6 +133,16 @@
     "oeffnen",
     "inhalt",
     "drucken"
+   ]
+  },
+  {
+   "id": "tagespreise",
+   "title": "Tagespreise",
+   "url": "https://handbuch.nelvuo.de/tagespreise",
+   "sections": [
+    "oeffnen",
+    "monat",
+    "lesen"
    ]
   },
   {
@@ -451,6 +462,7 @@
    "title": "Neu in NELVUO",
    "url": "https://handbuch.nelvuo.de/neuigkeiten",
    "sections": [
+    "beta-347",
     "beta-334",
     "beta-333",
     "beta-332",

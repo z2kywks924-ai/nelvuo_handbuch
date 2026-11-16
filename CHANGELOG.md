@@ -2,6 +2,19 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 16.11.2026 · NELVUO beta.347 · Tagespreise und Sprungleiste
+
+Wunsch Mike 16.11.2026: Ansicht Tagespreise mit Monatsauswahl für alle Mitarbeiter, Knöpfe beim Umschalten oben zum Springen.
+
+**In NELVUO (Repo nelvuo, beta.347)**
+- Kachel bzw. Menüpunkt „Tagespreise“: freie Zimmer und Preis je Nacht und Rate mit dynamischen Preisen, Monat wählbar.
+- Einfache Ansicht: Sprungleiste mit allen Kacheln oben, sobald eine Kachel offen ist.
+
+**Im Handbuch**
+- Neue Seite `/tagespreise` (`#oeffnen`, `#monat`, `#lesen`).
+- Seite `/einfache-ansicht`: Schritt `#sprungleiste`, Kacheln ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `beta-347`.
+
 ## 16.11.2026 · NELVUO beta.346 · Kontrollkopie aller ausgehenden Mails
 
 Wunsch Mike 16.11.2026: ausgehenden Mailverkehr zur Kontrolle in Kopie, konfigurierbar.
