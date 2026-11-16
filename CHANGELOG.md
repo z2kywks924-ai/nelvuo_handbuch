@@ -2,6 +2,18 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 16.11.2026 · NELVUO beta.345 · Website-Schlüssel je Website
+
+Wunsch Mike 16.11.2026: Fastenformular auf mikemuellers.com („Website-Schlüssel ungültig“).
+
+**In NELVUO (Repo nelvuo, beta.345)**
+- Mehrere benannte Website-Schlüssel (je Website einer), Umbenennen, Erneuern, Entfernen; der bisherige gilt weiter.
+- Fehlermeldung im Plugin nennt die letzten vier Zeichen des eingetragenen Schlüssels.
+
+**Im Handbuch**
+- Seite `/onlinebuchung`: Schritte `#website-schluessel` und `#nur-fasten`.
+- Seite `/neuigkeiten`: Abschnitt `beta-345`.
+
 ## 16.11.2026 · NELVUO beta.344 · Sperrzeiten in den Raten und Hotel schließen
 
 Wunsch Mike 16.11.2026: „Sperrzeiten nur für Fasten eintragen“ (als Sperrzeiten in den Raten) und „das Hotel temporär schließen“.
