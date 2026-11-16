@@ -2,6 +2,19 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 16.11.2026 · NELVUO beta.344 · Sperrzeiten in den Raten und Hotel schließen
+
+Wunsch Mike 16.11.2026: „Sperrzeiten nur für Fasten eintragen“ (als Sperrzeiten in den Raten) und „das Hotel temporär schließen“.
+
+**In NELVUO (Repo nelvuo, beta.344)**
+- Ratenpflege: Kasten „Sperrzeiten dieser Rate“. Die Rate ist in den gesperrten Nächten nicht buchbar (Webformular, WordPress-Plugin, Fastenkuren und Arrangements, Channex-Verkaufsstopp).
+- Administration › Haus & Zimmer: „Hotel vorübergehend schließen“. Online und über die Portale sind keine Zimmer frei, und der Plan zeigt den Zeitraum rot.
+
+**Im Handbuch**
+- Seite `/preise`: Schritt `#sperrzeiten`.
+- Seite `/zimmer`: Schritt `#schliesszeiten`.
+- Seite `/neuigkeiten`: Abschnitt `beta-344`.
+
 ## 15.11.2026 · NELVUO beta.343 · Knopf in der Anfrage-Mail
 
 Wunsch Mike 15.11.2026: „in der Benachrichtigung neue Buchungsanfrage wäre ein Button mit direktlink zu Maske Offene Anfrage nicht schlecht“.
