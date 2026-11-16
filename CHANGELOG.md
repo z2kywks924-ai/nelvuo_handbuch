@@ -2,6 +2,13 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 16.11.2026 · NELVUO beta.349 · Fasten: Einzelzimmer-Aufschlag zubuchbar
+
+Mike 16.11.2026: „Aufschlag Doppel für Einzel Fasten“ stand nach beta.348 noch unter „Enthalten“.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-349`.
+
 ## 16.11.2026 · NELVUO beta.348 · Fastenkuren: enthalten oder zubuchbar
 
 Wunsch Mike 16.11.2026: Bei Fasten ist nur Thermalbaden 3h enthalten, alles andere optional und in der Buchungsstrecke zubuchbar.
