@@ -2,6 +2,13 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 16.11.2026 · NELVUO beta.351 · Zusatzleistungen nur zu bestimmten Terminen (Yoga)
+
+Mike 16.11.2026: Yoga-Aufschlag nur zu den Yoga-Terminen, Termine 2027 eingepflegt.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-351`.
+
 ## 16.11.2026 · NELVUO beta.350 · Fastenkuren einheitlich bis/ab Stichtag
 
 Mike 16.11.2026: 7 und 21 Nächte einheitlich wie 5 Nächte.
