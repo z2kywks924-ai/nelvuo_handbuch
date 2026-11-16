@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 16.11.2026 · NELVUO beta.346 · Kontrollkopie aller ausgehenden Mails
+
+Wunsch Mike 16.11.2026: ausgehenden Mailverkehr zur Kontrolle in Kopie, konfigurierbar.
+
+**In NELVUO (Repo nelvuo, beta.346)**
+- Mail › Einrichtung › Absenderprofil: Feld „Kopie aller ausgehenden Mails an (Kontrolle)“ (leer = aus). Jede ausgehende Mail, auch interne Hinweise ans Haus, geht als Blindkopie dorthin; keine doppelten Kopien.
+
+**Im Handbuch**
+- Seite `/mail`: Schritt `#kontrollkopie`.
+- Seite `/neuigkeiten`: Abschnitt `beta-346`.
+
 ## 16.11.2026 · NELVUO beta.345 · Website-Schlüssel je Website
 
 Wunsch Mike 16.11.2026: Fastenformular auf mikemuellers.com („Website-Schlüssel ungültig“).
