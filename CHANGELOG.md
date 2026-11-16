@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 16.11.2026 · NELVUO beta.352 · Fastenformular: Überschrift und Kostenpflichtig-Hinweis
+
+Mike 16.11.2026: „da muss stehen Buchung Ihres Fastenaufenthaltes, fest gebucht erst durch Bestätigung des Hotels“ und „dem Gast klar sein das dies Kostenpflichtig ist, er jedoch 24h Zeit hat Kostenlos zu stornieren, über link in der Bestätigungsmail“.
+
+**In NELVUO (Repo nelvuo, beta.352)**
+- Fastenformular (/buchen und WordPress-Plugin): Überschrift „Buchung Ihres Fastenaufenthaltes“, Hinweis „Fest gebucht erst durch Bestätigung des Hotels.“, Knopf „Kostenpflichtig buchen“ mit 24-h-Stornohinweis. Alle sechs Sprachen.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-352`.
+
 ## 16.11.2026 · NELVUO beta.351 · Zusatzleistungen nur zu bestimmten Terminen (Yoga)
 
 Mike 16.11.2026: Yoga-Aufschlag nur zu den Yoga-Terminen, Termine 2027 eingepflegt.
