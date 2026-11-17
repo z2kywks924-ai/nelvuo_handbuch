@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 17.11.2026 · NELVUO beta.362 · Produkte mit Ibelsa abgleichen
+
+Prüfbericht Mike 17.11.2026: alle Produkte zeigten „gleicher Name wird gesucht“.
+
+**In NELVUO (Repo nelvuo, beta.362)**
+- Knopf „Produkte in Ibelsa prüfen (nur lesen)“, Stand je Produkt, mehrdeutige nie senden, Vorschau und Einschaltsperre für ungeprüfte.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-362`; Seite `/schnittstellen`, Abschnitt „Parallelbetrieb“ ergänzt.
+
 ## 17.11.2026 · NELVUO beta.361 · Schreiben nach Ibelsa überträgt mehr
 
 Mike 17.11.2026: „lass es uns noch einmal versuchen, die Zimmerzuordnung machen wir dann manuell, wichtig ist das der Rest übertragen wird“.
