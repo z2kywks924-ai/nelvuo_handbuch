@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 17.11.2026 · NELVUO beta.353 · Ibelsa-Einträge im Belegungsplan anklickbar
+
+Mike 17.11.2026: „Anreise heute, die Buchung lässt sich nicht öffnen, warum?“
+
+**In NELVUO (Repo nelvuo, beta.353)**
+- Gestrichelte Balken „Ibelsa · Name“ (nur in Ibelsa, noch keine NELVUO-Buchung) öffnen per Klick ein Fenster mit den Angaben aus Ibelsa, dem Grund und „Als NELVUO-Buchung übernehmen“. Hilfe im Belegungsplan ergänzt.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-353`.
+
 ## 16.11.2026 · NELVUO beta.352 · Fastenformular: Überschrift und Kostenpflichtig-Hinweis
 
 Mike 16.11.2026: „da muss stehen Buchung Ihres Fastenaufenthaltes, fest gebucht erst durch Bestätigung des Hotels“ und „dem Gast klar sein das dies Kostenpflichtig ist, er jedoch 24h Zeit hat Kostenlos zu stornieren, über link in der Bestätigungsmail“.
