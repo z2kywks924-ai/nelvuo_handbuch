@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 17.11.2026 · NELVUO beta.359 · Fastengast-Begleiter und Google-Bewertung für Fastengäste
+
+Mike 17.11.2026: „in die Bestätigung für Fastenbuchung muss zusätzlich noch ein Button für den Fastengastbegleiter … mit dem fixen Code 222222“, „bitte auch in die Benachrichtigung 10 Tage vor Anreise“, „nur für die Fastengäste nach Abreise die Aufforderung zur Bewertungsabgabe auf Google“.
+
+**In NELVUO (Repo nelvuo, beta.359)**
+- Fastenbuchungen: Begleiter-Knopf mit Zugangscode in Bestätigung und Begrüßung; Google-Bewertungsknopf im Dank nur für Fastengäste; Einstellungen und Platzhalter. Hilfe ergänzt.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-359`; Abschnitt „Fastengast-Begleiter und Google-Bewertung für Fastengäste“ bei den automatischen Mails.
+
 ## 17.11.2026 · NELVUO beta.358 · Stornoknopf in der Buchungsbestätigung
 
 Mike 17.11.2026: „mach mir da mal einen schönen Button, dass man diesen kryptischen Link nicht sieht“.
