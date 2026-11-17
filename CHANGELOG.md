@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 17.11.2026 · NELVUO beta.360 · Mailing an Anreisen
+
+Mike 17.11.2026: „ich brauche ein Mailing für meine Fasten Anreisen am Sonntag, mit unserem schönen Fastenbereich dem neuen Button, kein Stornolink“.
+
+**In NELVUO (Repo nelvuo, beta.360)**
+- Mail und Mailings › Schreiben & Versand › „Mailing an Anreisen“: Empfänger nach Anreisezeitraum und Fasten/Standard, eigene Mail je Gast, Textvorschlag mit Begleiter-Knopf, nie Stornolink. Hilfe ergänzt.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-360`; Abschnitt „Mailing an Anreisen“ nach dem Fastengast-Begleiter.
+
 ## 17.11.2026 · NELVUO beta.359 · Fastengast-Begleiter und Google-Bewertung für Fastengäste
 
 Mike 17.11.2026: „in die Bestätigung für Fastenbuchung muss zusätzlich noch ein Button für den Fastengastbegleiter … mit dem fixen Code 222222“, „bitte auch in die Benachrichtigung 10 Tage vor Anreise“, „nur für die Fastengäste nach Abreise die Aufforderung zur Bewertungsabgabe auf Google“.
