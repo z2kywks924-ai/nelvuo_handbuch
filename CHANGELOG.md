@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 17.11.2026 · NELVUO beta.355 · Arrangements und Raten: nur genutzte Produkte
+
+Mike 17.11.2026: „nur die angezeigt bekomme welche ich nutze und neue aus einem Pool mit einem Button Produkt Hinzufügen“, „auch bei den Raten“, „separaten Bereich für Produkte und Zusatzleistungen zum Aufklappen“.
+
+**In NELVUO (Repo nelvuo, beta.355)**
+- Arrangement- und Raten-Editor: aufklappbarer Bereich „Produkte und Zusatzleistungen“, nur genutzte Produkte, „+ Produkt hinzufügen“ mit Pool und Suche, Haken weg + Speichern nimmt heraus. Hilfe ergänzt.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-355`.
+
 ## 17.11.2026 · NELVUO beta.354 · Arrangements: nur Frühstück und Tageskarte enthalten
 
 Mike 17.11.2026: „Arrangements enthalten immer eine Tageskarte mit Sauna und das Frühstück, alles andere ist optional und kann zusätzlich gebucht werden“.
