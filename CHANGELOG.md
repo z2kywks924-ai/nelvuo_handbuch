@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 17.11.2026 · NELVUO beta.358 · Stornoknopf in der Buchungsbestätigung
+
+Mike 17.11.2026: „mach mir da mal einen schönen Button, dass man diesen kryptischen Link nicht sieht“.
+
+**In NELVUO (Repo nelvuo, beta.358)**
+- Buchungsbestätigung: Knopf „Buchung kostenfrei stornieren“ statt sichtbarem Stornolink; Textfassung behält den Link. Hilfe ergänzt.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-358`; Abschnitt „Storno durch den Gast“ angepasst.
+
 ## 17.11.2026 · NELVUO beta.357 · Stornokosten nur auf den reinen Übernachtungspreis
 
 Mike 17.11.2026: „Stornogebühren erheben wir nur auf den reinen Übernachtungspreis, alles andere ist rechtlich fraglich“.
