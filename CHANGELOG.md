@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 17.11.2026 · NELVUO beta.361 · Schreiben nach Ibelsa überträgt mehr
+
+Mike 17.11.2026: „lass es uns noch einmal versuchen, die Zimmerzuordnung machen wir dann manuell, wichtig ist das der Rest übertragen wird“.
+
+**In NELVUO (Repo nelvuo, beta.361)**
+- Gastdaten-Änderungen werden als neue Ibelsa-Reservierung übertragen; Hinweis mit Herkunft/Portal-Nr., Arrangement, Notiz, ersetzter Nummer; Portalbuchungen sofort; Vorschau „geändert seit Übertragung“.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-361`; Seite `/schnittstellen`: neuer Abschnitt „Parallelbetrieb: Buchungen nach Ibelsa schreiben“.
+
 ## 17.11.2026 · NELVUO beta.360 · Mailing an Anreisen
 
 Mike 17.11.2026: „ich brauche ein Mailing für meine Fasten Anreisen am Sonntag, mit unserem schönen Fastenbereich dem neuen Button, kein Stornolink“.
