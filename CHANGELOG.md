@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 17.11.2026 · NELVUO beta.354 · Arrangements: nur Frühstück und Tageskarte enthalten
+
+Mike 17.11.2026: „Arrangements enthalten immer eine Tageskarte mit Sauna und das Frühstück, alles andere ist optional und kann zusätzlich gebucht werden“.
+
+**In NELVUO (Repo nelvuo, beta.354)**
+- Einmalige Umstellung aller Arrangements außer Fasten: nur Frühstück und Tageskarte enthalten, übrige Leistungen wählbar und online zubuchbar. Hilfe ergänzt.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-354`; Abschnitt „Arrangements: enthalten oder zubuchbar“ ergänzt.
+
 ## 17.11.2026 · NELVUO beta.353 · Ibelsa-Einträge im Belegungsplan anklickbar
 
 Mike 17.11.2026: „Anreise heute, die Buchung lässt sich nicht öffnen, warum?“
