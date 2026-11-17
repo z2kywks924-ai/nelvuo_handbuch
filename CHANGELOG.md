@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 17.11.2026 · NELVUO beta.357 · Stornokosten nur auf den reinen Übernachtungspreis
+
+Mike 17.11.2026: „Stornogebühren erheben wir nur auf den reinen Übernachtungspreis, alles andere ist rechtlich fraglich“.
+
+**In NELVUO (Repo nelvuo, beta.357)**
+- Storno und No-Show nur auf den Übernachtungspreis; Produktauswahl in den Stornobedingungen entfällt; Fehler beim Stornieren von Gruppenbuchungen behoben. Hilfe ergänzt.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-357`; Seite Stornieren: Abfrage und Nichtanreise angepasst.
+
 ## 17.11.2026 · NELVUO beta.356 · Haarlinien zwischen Ober- und Unterreitern
 
 Mike 17.11.2026: „können wir da Haarlinien haben, so das dem Nutzer der Zusammenhang zwischen Oberkategorie und unterkategorie sieht“.
