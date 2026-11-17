@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 17.11.2026 · NELVUO beta.363 · Ibelsa-Produkt über den Namen zuordnen
+
+**In NELVUO (beta.363)**
+- Produktzuordnung nimmt Nummer oder genauen Ibelsa-Namen.
+
+**Im Handbuch**
+- `/neuigkeiten` Abschnitt `beta-363`; `/schnittstellen` Parallelbetrieb ergänzt.
+
 ## 17.11.2026 · NELVUO beta.362 · Produkte mit Ibelsa abgleichen
 
 Prüfbericht Mike 17.11.2026: alle Produkte zeigten „gleicher Name wird gesucht“.
