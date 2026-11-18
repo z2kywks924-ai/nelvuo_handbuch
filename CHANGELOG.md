@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 18.11.2026 · NELVUO beta.364 · Belegungsplan scrollt am Ende weiter
+
+Mike 18.11.2026: „scrollen auf der Belegungsmatrix, nach erreichen des unteren Endes scrollt er nicht die komplette seite weiter sondern bleibt hängen wenn die Mouse sich innerhalb der Matrix befindet“.
+
+**In NELVUO (Repo nelvuo, beta.364)**
+- Belegungsplan: Am oberen oder unteren Ende gibt das Mausrad an die Seite weiter; waagerecht bleibt alles im Plan.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-364`.
+
 ## 17.11.2026 · NELVUO beta.360 · Mailing an Anreisen
 
 Mike 17.11.2026: „ich brauche ein Mailing für meine Fasten Anreisen am Sonntag, mit unserem schönen Fastenbereich dem neuen Button, kein Stornolink“.
