@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 19.11.2026 · NELVUO beta.366 · Hund bei Fastenaufenthalten wählbar
+
+Mike 19.11.2026: „der Hund muss auch als Option zu den Fastenaufenthalten“.
+
+**In NELVUO (Repo nelvuo, beta.366)**
+- Das Haustier-Produkt (Hund) ist in allen Fastenarrangements „wählbar (Aufpreis)“, mit Anzahl der Tiere, je Tier und Nacht.
+- Fastenformular und WordPress-Plugin zeigen es bei den Extras; Rezeption bucht es über „Weitere Produkte“.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-366`.
+
 ## 19.11.2026 · NELVUO beta.365 · Zweiter Gast in der Anrede, Firma als Buchender
 
 Mike 19.11.2026: „Höflich wäre hier, wenn bei Doppelzimmer und Belegung mit zwei Personen zwei Einträge zur Verfügung stehen würden, einer Pflicht, der zweite optional, und dies dann auch in den Anschreiben benutzt wird; auch sollte die Möglichkeit bestehen, eine Firma mit Firmenanschrift als Buchender, der Gastname dann zusätzlich.“
