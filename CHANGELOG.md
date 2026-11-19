@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 19.11.2026 · NELVUO beta.368 · Gastsuche im Belegungsplan
+
+Mike 19.11.2026: „in die Belegungsmatrix muss ein Suchfeld wo ich nach Gastnamen suchen kann“.
+
+**In NELVUO (Repo nelvuo, beta.368)**
+- Feld „Gast suchen …“ über der Belegungsmatrix (Vollansicht und einfache Ansicht), Trefferliste, Klick öffnet die Buchungsakte.
+
+**Im Handbuch**
+- Seite Betrieb und Buchungsplan: Schritt `gast-suchen`.
+- Seite `/neuigkeiten`: Abschnitt `beta-368`.
+
 ## 19.11.2026 · NELVUO beta.367 · Rolle in der Personalakte wechseln
 
 Mike 19.11.2026: „ich muss die Rollen wechseln können“.
