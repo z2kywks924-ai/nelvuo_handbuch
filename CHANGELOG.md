@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 19.11.2026 · NELVUO beta.367 · Rolle in der Personalakte wechseln
+
+Mike 19.11.2026: „ich muss die Rollen wechseln können“.
+
+**In NELVUO (Repo nelvuo, beta.367)**
+- Personal › Akte › Zugang & Rechte: Feld „Rolle“ und Knopf „Rolle wechseln“ für die Administration.
+
+**Im Handbuch**
+- Seite Personal, Rechte und Sicherheit: Schritt `rolle-wechseln`.
+- Seite `/neuigkeiten`: Abschnitt `beta-367`.
+
 ## 19.11.2026 · NELVUO beta.366 · Hund bei Fastenaufenthalten wählbar
 
 Mike 19.11.2026: „der Hund muss auch als Option zu den Fastenaufenthalten“.
