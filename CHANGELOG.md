@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 19.11.2026 · NELVUO beta.369 · Check-in am Anreisetag zurücknehmen
+
+Mike 19.11.2026: „am Anreisetag muss man den Check-in noch zurücknehmen können“.
+
+**In NELVUO (Repo nelvuo, beta.369)**
+- Knopf „Check-in zurücknehmen“ (nur am Anreisetag) in Buchungsakte, Rechtsklickmenü und einfacher Ansicht, mit Rückfrage und Eintrag im Änderungsverlauf.
+
+**Im Handbuch**
+- Seite mit „Check-in durchführen“: neuer Schritt `check-in-zuruecknehmen`.
+- Seite `/neuigkeiten`: Abschnitt `beta-369`.
+
 ## 19.11.2026 · NELVUO beta.368 · Gastsuche im Belegungsplan
 
 Mike 19.11.2026: „in die Belegungsmatrix muss ein Suchfeld wo ich nach Gastnamen suchen kann“.
