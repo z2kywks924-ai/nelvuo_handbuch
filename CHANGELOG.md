@@ -2,6 +2,18 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 19.11.2026 · NELVUO beta.365 · Zweiter Gast in der Anrede, Firma als Buchender
+
+Mike 19.11.2026: „Höflich wäre hier, wenn bei Doppelzimmer und Belegung mit zwei Personen zwei Einträge zur Verfügung stehen würden, einer Pflicht, der zweite optional, und dies dann auch in den Anschreiben benutzt wird; auch sollte die Möglichkeit bestehen, eine Firma mit Firmenanschrift als Buchender, der Gastname dann zusätzlich.“
+
+**In NELVUO (Repo nelvuo, beta.365)**
+- Neue Reservierung: Anrede je Gast, zweiter Gast (optional), Haken „Eine Firma bucht (Rechnungsempfänger)“.
+- Gästemails nennen beide Gäste; Rechnung, Stornorechnung, Inforechnung und Angebot gehen an die Firma.
+- Buchungsakte: Knopf „Zweiter Gast und Firma“, „Firmenkarte“.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-365`.
+
 ## 18.11.2026 · NELVUO beta.364 · Belegungsplan scrollt am Ende weiter
 
 Mike 18.11.2026: „scrollen auf der Belegungsmatrix, nach erreichen des unteren Endes scrollt er nicht die komplette seite weiter sondern bleibt hängen wenn die Mouse sich innerhalb der Matrix befindet“.
