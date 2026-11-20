@@ -2,6 +2,18 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 20.11.2026 · NELVUO beta.371 · Buchung statt Anfrage, fester Anreisetag beim Fasten
+
+Mike 20.11.2026: „Buchungsformulare Hotel/Fasten, es darf nicht Anfrage stehen, sondern Buchung mit der Information, dass die Buchung erst mit der Bestätigung des Hotels rechtskräftig zustande kommt“ und „Anreise immer sonntags, Ausnahme Stammgäste“.
+
+**In NELVUO (Repo nelvuo, beta.371)**
+- Formulare /buchen und WordPress-Plugin: „Buchung“, Knopf „Kostenpflichtig buchen“, Hinweis zur Rechtsverbindlichkeit, „Vielen Dank für Ihre Buchung“.
+- Fastenkuren: Anreisetag der Rate online verbindlich, Stammgast-Haken mit Rückfrage und Prüfung auf frühere Fastenbuchung.
+
+**Im Handbuch**
+- Seite Eigene Onlinebuchung und WordPress: Schritt `danke` aktualisiert, neuer Schritt `fasten-anreisetag`.
+- Seite `/neuigkeiten`: Abschnitt `beta-371`.
+
 ## 20.11.2026 · NELVUO beta.370 · Startseite je Benutzer festlegen
 
 Mike 20.11.2026: „Ich möchte beim Benutzer die Startseite festlegen.“
