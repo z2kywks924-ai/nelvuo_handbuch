@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 20.11.2026 · NELVUO beta.370 · Startseite je Benutzer festlegen
+
+Mike 20.11.2026: „Ich möchte beim Benutzer die Startseite festlegen.“
+
+**In NELVUO (Repo nelvuo, beta.370)**
+- Personalakte › Zugang & Rechte: Kasten „Startseite“ mit Auswahl (Bereich oder einfache Ansicht), Reihenfolge Person › Ansicht › Rolle, gilt ab der nächsten Anmeldung.
+
+**Im Handbuch**
+- Seite Personal, Rechte und Sicherheit: neuer Schritt `startseite-festlegen`.
+- Seite `/neuigkeiten`: Abschnitt `beta-370`.
+
 ## 19.11.2026 · NELVUO beta.369 · Check-in am Anreisetag zurücknehmen
 
 Mike 19.11.2026: „am Anreisetag muss man den Check-in noch zurücknehmen können“.
