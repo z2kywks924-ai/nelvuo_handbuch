@@ -2,6 +2,18 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 20.11.2026 · NELVUO beta.373 · „Gut zu wissen“ in jeder Bestätigung, alle Website-Sprachen
+
+Mike 20.11.2026: Ankunft ab 10:00, Zimmer garantiert ab 15:00, Parken und Thermalbaden in der Vulkaneifel-Therme vorher möglich, Bezahlung bei Anreise (Karte bevorzugt, bar akzeptiert, kein Amex), „alle sprachen wie die Hotelwebsite“, auch Türkisch und Persisch.
+
+**In NELVUO (Repo nelvuo, beta.373)**
+- Abschnitt „Gut zu wissen“ in jeder Buchungsbestätigung, einstellbar unter Gäste & Mails › Automatische Mails.
+- Gästemails in 9 Sprachen (DE, EN, NL, FR, ES, RU, TR, FA, AR), Formulare in 12 Sprachen, Persisch und Arabisch von rechts nach links.
+
+**Im Handbuch**
+- Seite Gäste und Mails: neuer Schritt `gut-zu-wissen`.
+- Seite `/neuigkeiten`: Abschnitt `beta-373`.
+
 ## 20.11.2026 · NELVUO beta.372 · Zugang nur für Auswertungen und Berichte
 
 Mike 20.11.2026: „Ich brauche eine Benutzerrolle, welche nur die Auswertungen und Berichte sieht und wo dies als Startseite festgelegt ist.“
