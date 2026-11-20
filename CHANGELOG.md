@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 20.11.2026 · NELVUO beta.376 · Feiertagszeiten, Aushänge als Anhang, Parkplatz-Link
+
+Mike 20.11.2026: Google-Maps-Link zum Parkplatz, Restaurantzeiten aus dem Aushang „Wo gibt's was?“, Aushänge „vielleicht als Datei anhängen“, Thermenzeiten an Weihnachten und Silvester.
+
+**Im Handbuch**
+- Seite Gäste und Mails: Schritt `umleitung-feiertage` ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `beta-376`.
+
 ## 20.11.2026 · NELVUO beta.375 · Hinweis zur Anfahrt präzisiert
 
 Mike 20.11.2026: Umleitung nur aus Richtung Frankfurt, Köln/Belgien/Luxemburg nicht betroffen, immer Einfahrt West von Bad Bertrich, Privatparkplatz mit Google-Maps-Eintrag, bis 70 m in die Fußgängerzone.
