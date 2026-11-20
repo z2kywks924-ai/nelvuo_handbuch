@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 20.11.2026 · NELVUO beta.375 · Hinweis zur Anfahrt präzisiert
+
+Mike 20.11.2026: Umleitung nur aus Richtung Frankfurt, Köln/Belgien/Luxemburg nicht betroffen, immer Einfahrt West von Bad Bertrich, Privatparkplatz mit Google-Maps-Eintrag, bis 70 m in die Fußgängerzone.
+
+**Im Handbuch**
+- Seite Gäste und Mails: Schritt `umleitung-feiertage` ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `beta-375`.
+
 ## 20.11.2026 · NELVUO beta.374 · Umleitung und Gastronomie an den Feiertagen
 
 Mike 20.11.2026: Umleitung von Alf Fabrik über Kinderbeuren nach Bad Bertrich und Hinweis zur Gastronomie an den Feiertagen (Silvesterparty im Fürstenhof, Öffnungszeiten Therme und Restaurants, Reservierung notwendig, Quellenhof ohne Restaurant und ohne Silvesterparty) in Bestätigung und Begrüßung vor Anreise, alle Sprachen, Gastro-Hinweis endet am 31.12.
