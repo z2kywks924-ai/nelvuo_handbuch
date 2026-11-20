@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 20.11.2026 · NELVUO beta.372 · Zugang nur für Auswertungen und Berichte
+
+Mike 20.11.2026: „Ich brauche eine Benutzerrolle, welche nur die Auswertungen und Berichte sieht und wo dies als Startseite festgelegt ist.“
+
+**In NELVUO (Repo nelvuo, beta.372)**
+- Ansicht „Nur Auswertungen & Berichte“ (Startseite Auswertungen, nur lesen); Personalakte: Ansicht und Startseite zusammen wählbar.
+
+**Im Handbuch**
+- Seite Personal, Rechte und Sicherheit: neuer Schritt `nur-auswertungen`.
+- Seite `/neuigkeiten`: Abschnitt `beta-372`.
+
 ## 20.11.2026 · NELVUO beta.371 · Buchung statt Anfrage, fester Anreisetag beim Fasten
 
 Mike 20.11.2026: „Buchungsformulare Hotel/Fasten, es darf nicht Anfrage stehen, sondern Buchung mit der Information, dass die Buchung erst mit der Bestätigung des Hotels rechtskräftig zustande kommt“ und „Anreise immer sonntags, Ausnahme Stammgäste“.
