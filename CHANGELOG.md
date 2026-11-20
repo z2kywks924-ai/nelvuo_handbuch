@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 20.11.2026 · NELVUO beta.374 · Umleitung und Gastronomie an den Feiertagen
+
+Mike 20.11.2026: Umleitung von Alf Fabrik über Kinderbeuren nach Bad Bertrich und Hinweis zur Gastronomie an den Feiertagen (Silvesterparty im Fürstenhof, Öffnungszeiten Therme und Restaurants, Reservierung notwendig, Quellenhof ohne Restaurant und ohne Silvesterparty) in Bestätigung und Begrüßung vor Anreise, alle Sprachen, Gastro-Hinweis endet am 31.12.
+
+**In NELVUO (Repo nelvuo, beta.374)**
+- Zwei Hinweise unter Gäste & Mails › Automatische Mails, je schaltbar, mit „gilt ab/bis“ und eigenem Wortlaut je Sprache.
+
+**Im Handbuch**
+- Seite Gäste und Mails: neuer Schritt `umleitung-feiertage`.
+- Seite `/neuigkeiten`: Abschnitt `beta-374`.
+
 ## 20.11.2026 · NELVUO beta.373 · „Gut zu wissen“ in jeder Bestätigung, alle Website-Sprachen
 
 Mike 20.11.2026: Ankunft ab 10:00, Zimmer garantiert ab 15:00, Parken und Thermalbaden in der Vulkaneifel-Therme vorher möglich, Bezahlung bei Anreise (Karte bevorzugt, bar akzeptiert, kein Amex), „alle sprachen wie die Hotelwebsite“, auch Türkisch und Persisch.
