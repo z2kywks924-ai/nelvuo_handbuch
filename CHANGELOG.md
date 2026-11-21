@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 21.11.2026 · NELVUO beta.378 · Überall „Buchung“, Plugin aktualisiert sich selbst
+
+Mike 21.11.2026 (Testbuchung auf badbertrich.com): überall „Buchung“ statt „Anfrage“, Bestätigungshinweis behalten; Thermen-Vorteil rechts in der Zusammenfassung.
+
+**Im Handbuch**
+- Seite Eigene Onlinebuchung und WordPress: Einleitung „Buchungen“, neuer Schritt `plugin-update`, Schritt `danke` angepasst.
+- Seite `/neuigkeiten`: Abschnitt `beta-378`.
+
 ## 21.11.2026 · NELVUO beta.377 · Direktbucher-Vorteil im Buchungsformular
 
 Mike 21.11.2026: Angebot der Website („Zwei Nächte Auszeit. Drei Stunden Wärme.“) bei Direktbuchungen im Buchungsformular einbauen, Zeitraum beachten.
