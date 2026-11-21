@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 21.11.2026 · NELVUO beta.377 · Direktbucher-Vorteil im Buchungsformular
+
+Mike 21.11.2026: Angebot der Website („Zwei Nächte Auszeit. Drei Stunden Wärme.“) bei Direktbuchungen im Buchungsformular einbauen, Zeitraum beachten.
+
+**Im Handbuch**
+- Seite Eigene Onlinebuchung und WordPress: neuer Schritt `direktvorteil`.
+- Seite `/neuigkeiten`: Abschnitt `beta-377`.
+
 ## 20.11.2026 · NELVUO beta.376 · Feiertagszeiten, Aushänge als Anhang, Parkplatz-Link
 
 Mike 20.11.2026: Google-Maps-Link zum Parkplatz, Restaurantzeiten aus dem Aushang „Wo gibt's was?“, Aushänge „vielleicht als Datei anhängen“, Thermenzeiten an Weihnachten und Silvester.
