@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 21.11.2026 · NELVUO beta.379 · WordPress-Plugin sofort aktuell
+
+Mike 21.11.2026: Thermen-Vorteil auf badbertrich.com nicht sichtbar, weil dort ein älteres Plugin lief.
+
+**Im Handbuch**
+- Seite Eigene Onlinebuchung und WordPress: Schritt `plugin-update` ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `beta-379`.
+
 ## 21.11.2026 · NELVUO beta.378 · Überall „Buchung“, Plugin aktualisiert sich selbst
 
 Mike 21.11.2026 (Testbuchung auf badbertrich.com): überall „Buchung“ statt „Anfrage“, Bestätigungshinweis behalten; Thermen-Vorteil rechts in der Zusammenfassung.
