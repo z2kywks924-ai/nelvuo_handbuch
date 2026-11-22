@@ -431,6 +431,7 @@
     "updates",
     "technische-einstellungen",
     "aenderungsprotokoll",
+    "technikdoku",
     "datensicherung"
    ]
   },
@@ -525,6 +526,7 @@
    "aenderungen": "https://handbuch.nelvuo.de/verwaltung#aenderungsprotokoll"
   },
   "abschnitte": {
+   "system#technikdoku": "https://handbuch.nelvuo.de/verwaltung#technikdoku",
    "reservierung#anfragen": "https://handbuch.nelvuo.de/reservierung#anfragen",
    "reservierung#optionen": "https://handbuch.nelvuo.de/reservierung#optionen",
    "storno#noshow": "https://handbuch.nelvuo.de/storno#noshow",

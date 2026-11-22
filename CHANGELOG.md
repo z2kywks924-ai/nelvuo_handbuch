@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 22.11.2026 · NELVUO beta.383 · Technische Dokumentation zum Herunterladen
+
+Mike 22.11.2026: technische Dokumentation von NELVUO, „haarklein alles beschrieben“, als Download im Adminbereich.
+
+**Im Handbuch**
+- Seite Administration und System: Schritt `technikdoku`.
+- Seite `/neuigkeiten`: Abschnitt `beta-383`.
+
 ## 22.11.2026 · NELVUO beta.382 · An- und Abreise diagonal im Belegungsplan
 
 Mike 22.11.2026: Zimmerbelegung grafisch mit Diagonalen, Abreise in die eine, Anreise in die andere Richtung, Farben bleiben.
