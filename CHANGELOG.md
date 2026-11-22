@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 22.11.2026 · NELVUO beta.384 · Prüfbereitschaft für Kassen-Nachschau und Betriebsprüfung
+
+Mike 22.11.2026: „falls Kontrolle kommt will ich gerüstet sein“ (GoBD, Kasse, TSE).
+
+**Im Handbuch**
+- Seite Verfahrensdokumentation: Schritte `elster`, `pruefbereitschaft`, `kontrolle`.
+- Seite `/neuigkeiten`: Abschnitt `beta-384`.
+
 ## 22.11.2026 · NELVUO beta.383 · Technische Dokumentation zum Herunterladen
 
 Mike 22.11.2026: technische Dokumentation von NELVUO, „haarklein alles beschrieben“, als Download im Adminbereich.
