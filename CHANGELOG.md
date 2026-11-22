@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 22.11.2026 · NELVUO beta.382 · An- und Abreise diagonal im Belegungsplan
+
+Mike 22.11.2026: Zimmerbelegung grafisch mit Diagonalen, Abreise in die eine, Anreise in die andere Richtung, Farben bleiben.
+
+**Im Handbuch**
+- Seite Betrieb und Buchungsplan: Schritt `diagonal`.
+- Seite `/neuigkeiten`: Abschnitt `beta-382`.
+
 ## 22.11.2026 · NELVUO beta.381 · Angebot mit Zimmerblockade
 
 Mike 22.11.2026: Knopf „Angebot“ über der Belegungsmatrix, Zimmer im Angebot blockiert (z. B. 5 Tage), Preise aus NELVUO inklusive dynamischer Anpassung; dasselbe als Antwort im Mail-Bereich.
