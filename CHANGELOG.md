@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 22.11.2026 · NELVUO beta.381 · Angebot mit Zimmerblockade
+
+Mike 22.11.2026: Knopf „Angebot“ über der Belegungsmatrix, Zimmer im Angebot blockiert (z. B. 5 Tage), Preise aus NELVUO inklusive dynamischer Anpassung; dasselbe als Antwort im Mail-Bereich.
+
+**Im Handbuch**
+- Seite Rechnungen, Storno und Versand: Schritt `zimmerangebot`.
+- Seite `/neuigkeiten`: Abschnitt `beta-381`.
+
 ## 22.11.2026 · NELVUO beta.380 · Eigene Danke-Seite für Fastenbuchungen
 
 Mike 22.11.2026: unterschiedliche Conversion-Seiten, Direktbuchungen → https://badbertrich.com/danke/, Fasten → https://mikemuellers.com/danke, konfigurierbar.
