@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 22.11.2026 · NELVUO beta.380 · Eigene Danke-Seite für Fastenbuchungen
+
+Mike 22.11.2026: unterschiedliche Conversion-Seiten, Direktbuchungen → https://badbertrich.com/danke/, Fasten → https://mikemuellers.com/danke, konfigurierbar.
+
+**Im Handbuch**
+- Seite Eigene Onlinebuchung und WordPress: Schritt `danke` auf zwei Danke-Seiten umgestellt.
+- Seite `/neuigkeiten`: Abschnitt `beta-380`.
+
 ## 21.11.2026 · NELVUO beta.379 · WordPress-Plugin sofort aktuell
 
 Mike 21.11.2026: Thermen-Vorteil auf badbertrich.com nicht sichtbar, weil dort ein älteres Plugin lief.
