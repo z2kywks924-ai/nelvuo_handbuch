@@ -10,6 +10,14 @@ Mike 22.11.2026: „falls Kontrolle kommt will ich gerüstet sein“ (GoBD, Kass
 - Seite Verfahrensdokumentation: Schritte `elster`, `pruefbereitschaft`, `kontrolle`.
 - Seite `/neuigkeiten`: Abschnitt `beta-384`.
 
+## 22.11.2026 · NELVUO beta.383 · Technische Dokumentation zum Herunterladen
+
+Mike 22.11.2026: technische Dokumentation von NELVUO, „haarklein alles beschrieben“, als Download im Adminbereich.
+
+**Im Handbuch**
+- Seite Administration und System: Schritt `technikdoku`.
+- Seite `/neuigkeiten`: Abschnitt `beta-383`.
+
 ## 22.11.2026 · NELVUO beta.382 · An- und Abreise diagonal im Belegungsplan
 
 Mike 22.11.2026: Zimmerbelegung grafisch mit Diagonalen, Abreise in die eine, Anreise in die andere Richtung, Farben bleiben.
