@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 23.11.2026 · NELVUO beta.391 · Aufschlag Einzelbelegung je Zuschlagsregel
+
+Mike 23.11.2026: Einzelzimmer-Aufschlag für Doppelzimmer mit einer Person, nur in den dynamischen Preisen.
+
+**Im Handbuch**
+- Seite Zuschläge und dynamische Preise: Schritt `einzelbelegung`.
+- Seite `/neuigkeiten`: Abschnitt `beta-391`.
+
 ## 23.11.2026 · NELVUO beta.390 · Buchungsbedingungen in Zuschlägen und dynamischen Preisen
 
 Mike 23.11.2026: Bei Nürburgring-Veranstaltungen keine Doppelzimmer mit einer Person ohne Frühstück wegbuchen lassen, als Funktion in den einzelnen Konfigurationen der dynamischen Preise.
