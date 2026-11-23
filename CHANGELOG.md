@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 23.11.2026 · NELVUO beta.387 · Prüferzugang und Datenschutz & Löschfristen
+
+Mike 23.11.2026: Prüferzugang einrichten; DSGVO, Löschung nach maximal erlaubter Haltedauer wählbar.
+
+**Im Handbuch**
+- Seite Personal, Rechte und Sicherheit: Schritte `prueferzugang`, `datenschutz`.
+- Seite `/neuigkeiten`: Abschnitt `beta-387`.
+
 ## 23.11.2026 · NELVUO beta.386 · Betriebs-Registrierung mit Nummernblock
 
 Mike 23.11.2026: Registriersystem zur eindeutigen Identifizierung des Betriebs, mit Nummernblock für vorhandene Kassenplätze.
