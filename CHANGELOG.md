@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 23.11.2026 · NELVUO beta.390 · Buchungsbedingungen in Zuschlägen und dynamischen Preisen
+
+Mike 23.11.2026: Bei Nürburgring-Veranstaltungen keine Doppelzimmer mit einer Person ohne Frühstück wegbuchen lassen, als Funktion in den einzelnen Konfigurationen der dynamischen Preise.
+
+**Im Handbuch**
+- Seite Zuschläge und dynamische Preise: Schritt `bedingungen`.
+- Seite `/neuigkeiten`: Abschnitt `beta-390`.
+
 ## 23.11.2026 · NELVUO beta.389 · Ideen & Wünsche als Formular im Programm
 
 Mike 23.11.2026: Statt der Ideen-Seite auf nhz.biz ein programminternes Vorschlagsformular mit Vorauswahl des Bereichs.
