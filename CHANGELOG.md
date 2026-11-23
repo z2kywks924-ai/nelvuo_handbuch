@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 23.11.2026 · NELVUO beta.394 · Vorschlag von Claude / von DeepSeek umschalten
+
+Mike 23.11.2026: „da sollte auch Antwort von Claude stehen“, „auch zum hin und her schalten“.
+
+**Im Handbuch**
+- Seite Mail, Vorlagen und Automailing: Schritt `ki-anbieter` ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `beta-394`.
+
 ## 23.11.2026 · NELVUO beta.393 · KI-Vorschläge mit Marke ihrer KI
 
 Mike 23.11.2026: „wir müssen markieren welche Antwort von welcher KI ist“.
