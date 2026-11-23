@@ -10,6 +10,14 @@ Mike 23.11.2026: Statt der Ideen-Seite auf nhz.biz ein programminternes Vorschla
 - Seite Hilfe, Probleme und Support: Schritt `ideen` neu beschrieben.
 - Seite `/neuigkeiten`: Abschnitt `beta-389`.
 
+## 23.11.2026 · NELVUO beta.388 · Ablage am Rezeptions-PC und Kassenabschluss als PDF
+
+Mike 23.11.2026: Datensicherung monatlich auf den Rezeptions-PC, täglicher automatischer Kassenabschluss als unveränderbare PDF, automatischer TSE-Export in einen konfigurierbaren Ordner.
+
+**Im Handbuch**
+- Seite Kasse, Bon und TSE: Schritte `ablage`, `zpdf`.
+- Seite `/neuigkeiten`: Abschnitt `beta-388`.
+
 ## 23.11.2026 · NELVUO beta.387 · Prüferzugang und Datenschutz & Löschfristen
 
 Mike 23.11.2026: Prüferzugang einrichten; DSGVO, Löschung nach maximal erlaubter Haltedauer wählbar.
