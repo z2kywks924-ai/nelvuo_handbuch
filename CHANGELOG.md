@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 23.11.2026 · NELVUO beta.389 · Ideen & Wünsche als Formular im Programm
+
+Mike 23.11.2026: Statt der Ideen-Seite auf nhz.biz ein programminternes Vorschlagsformular mit Vorauswahl des Bereichs.
+
+**Im Handbuch**
+- Seite Hilfe, Probleme und Support: Schritt `ideen` neu beschrieben.
+- Seite `/neuigkeiten`: Abschnitt `beta-389`.
+
 ## 23.11.2026 · NELVUO beta.387 · Prüferzugang und Datenschutz & Löschfristen
 
 Mike 23.11.2026: Prüferzugang einrichten; DSGVO, Löschung nach maximal erlaubter Haltedauer wählbar.
