@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 23.11.2026 · NELVUO beta.386 · Betriebs-Registrierung mit Nummernblock
+
+Mike 23.11.2026: Registriersystem zur eindeutigen Identifizierung des Betriebs, mit Nummernblock für vorhandene Kassenplätze.
+
+**Im Handbuch**
+- Seite Kasse, Bon und TSE: Schritt `betrieb`.
+- Seite `/neuigkeiten`: Abschnitt `beta-386`.
+
 ## 23.11.2026 · NELVUO beta.385 · TSE-Karte mit Zertifikaten, ELSTER-Angaben und Inbetriebnahmebeleg
 
 Mike 23.11.2026: Ibelsa-Bereich „Kassensicherungsverordnung“ und „Informationen zur TSE“ – „das sollten wir auch bieten“.
