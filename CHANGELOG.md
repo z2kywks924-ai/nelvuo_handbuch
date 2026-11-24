@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 24.11.2026 · NELVUO beta.396 · Plastischere Übergänge im Belegungsplan
+
+Mike 24.11.2026: „kann man an den Übergängen den Kontrast ein wenig erhöhen und den 3d effekt“.
+
+**Im Handbuch**
+- Seite Belegungsplan: Schritt `diagonal` ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `beta-396`.
+
 ## 23.11.2026 · NELVUO beta.395 · Fehlerbehebung DeepSeek
 
 Mike 23.11.2026: „die Umschaltung auf Deepseek funktioniert nicht“.
