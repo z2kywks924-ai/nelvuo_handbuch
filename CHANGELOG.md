@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 24.11.2026 · NELVUO beta.397 · Berichte-Seiten als Startseite
+
+Mike 24.11.2026: Mitarbeiter soll dauerhaft Berichte › Geschäftsentwicklung als Startseite sehen.
+
+**Im Handbuch**
+- Seite Personal, Rechte und Sicherheit: Schritt `startseite-festlegen` ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `beta-397`.
+
 ## 24.11.2026 · NELVUO beta.396 · Plastischere Übergänge im Belegungsplan
 
 Mike 24.11.2026: „kann man an den Übergängen den Kontrast ein wenig erhöhen und den 3d effekt“.
