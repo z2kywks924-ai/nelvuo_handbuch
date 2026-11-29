@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 29.11.2026 · NELVUO beta.401 · Mehrere Zimmer: Gesamtrechnung oder einzeln
+
+Mike 29.11.2026: „eine Auswahl, Gesamtrechnung oder Zimmer einzeln“.
+
+**Im Handbuch**
+- Seite Gruppenbuchungen: Schritt `mehrere-zimmer-ein-gast` um die Wahl der Abrechnung ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `beta-401`.
+
 ## 29.11.2026 · NELVUO beta.400 · Mehrere Zimmer unter einem Gast
 
 Mike 29.11.2026: „man muss mehrere Zimmer mit unterschiedlichen Belegungen buchen können, die dann unter einem Gast laufen“.
