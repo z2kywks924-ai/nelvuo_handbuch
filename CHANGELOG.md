@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 29.11.2026 · NELVUO beta.398 · Leistungen und Preise in der Buchungsbestätigung
+
+Mike 29.11.2026: „in die Buchungsbestätigung muss die Aufstellung der Leistung und Preise“, „also in alle“.
+
+**Im Handbuch**
+- Seite E-Mail und Vorlagen: Schritt `leistungen-preise` ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `beta-398`.
+
 ## 24.11.2026 · NELVUO beta.397 · Berichte-Seiten als Startseite
 
 Mike 24.11.2026: Mitarbeiter soll dauerhaft Berichte › Geschäftsentwicklung als Startseite sehen.
