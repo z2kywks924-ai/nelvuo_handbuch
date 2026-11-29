@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 29.11.2026 · NELVUO beta.402 · Eine Buchungsakte für mehrere Zimmer
+
+Mike 29.11.2026: „bei einer Buchung mit mehreren Zimmern sollte nur eine Buchungsakte vorhanden sein und sich öffnen, egal welches Zimmer ich doppelklicke“.
+
+**Im Handbuch**
+- Seite Gruppenbuchungen: Schritt `mehrere-zimmer-ein-gast` um die gemeinsame Akte und die Bestätigung mit allen Zimmern ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `beta-402`.
+
 ## 29.11.2026 · NELVUO beta.401 · Mehrere Zimmer: Gesamtrechnung oder einzeln
 
 Mike 29.11.2026: „eine Auswahl, Gesamtrechnung oder Zimmer einzeln“.
