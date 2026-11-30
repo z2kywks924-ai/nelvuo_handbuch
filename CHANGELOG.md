@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 30.11.2026 · NELVUO beta.403 · Enthaltene Leistungen ohne Einzelpreis
+
+Mike 30.11.2026: integrierte Leistungen (Fasten, z. B. Thermeneintritte) nicht mit Betrag in der Buchungsbestätigung, nur Zusatzleistungen.
+
+**Im Handbuch**
+- Seite E-Mail und Vorlagen: Schritt `leistungen-preise` angepasst.
+- Seite `/neuigkeiten`: Abschnitt `beta-403`.
+
 ## 29.11.2026 · NELVUO beta.402 · Eine Buchungsakte für mehrere Zimmer
 
 Mike 29.11.2026: „bei einer Buchung mit mehreren Zimmern sollte nur eine Buchungsakte vorhanden sein und sich öffnen, egal welches Zimmer ich doppelklicke“.
