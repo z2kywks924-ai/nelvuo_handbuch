@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 01.12.2026 · NELVUO beta.404 · Freundlicher Hinweis zu Ankunft und Bezahlung
+
+Mike 01.12.2026: Zimmer garantiert ab 15:00 Uhr, gern früher; EC-Karte bevorzugt, Mastercard und Visa, im Notfall bar – freundlich, nicht blockierend.
+
+**Im Handbuch**
+- Seite mit Schritt `gut-zu-wissen` neu beschrieben (Texte, Gruppen/Mehrzimmer, eigene Formulierung).
+- Seite `/neuigkeiten`: Abschnitt `beta-404`.
+
 ## 30.11.2026 · NELVUO beta.403 · Enthaltene Leistungen ohne Einzelpreis
 
 Mike 30.11.2026: integrierte Leistungen (Fasten, z. B. Thermeneintritte) nicht mit Betrag in der Buchungsbestätigung, nur Zusatzleistungen.
