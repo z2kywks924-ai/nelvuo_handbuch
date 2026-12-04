@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 04.12.2026 · NELVUO beta.410 · Aktive Auswahl mit allen Punkten der rechten Maustaste
+
+Mike 04.12.2026: „Das Seitenmenü um die gleichen Punkte erweitern wie rechte Mousetaste auf Buchung“.
+
+**Im Handbuch**
+- Seite Buchungsplan: neuer Schritt `aktive-auswahl`.
+- Seite `/neuigkeiten`: Abschnitt `beta-410`.
+
 ## 04.12.2026 · NELVUO beta.409 · Bett je Zimmer in der Belegungsmatrix
 
 Mike 04.12.2026: „in der Zimmermatrix brauche ich eine Möglichkeit der Darstellung vom Bett ob zwei getrennte Matratzen oder eine“ – „so ein kleines Icon wie für Wanne oder Balkon“.
