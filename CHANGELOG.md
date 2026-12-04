@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 04.12.2026 · NELVUO beta.406 · Preis oder Rate ändern
+
+Mike 04.12.2026: „dort muss stehen Preis oder Rate ändern“.
+
+**Im Handbuch**
+- Seite Buchungsakte und Historie: neuer Schritt `preis-oder-rate`.
+- Seite `/neuigkeiten`: Abschnitt `beta-406`.
+
 ## 04.12.2026 · NELVUO beta.405 · Buchungen per Doppelklick bearbeiten
 
 Mike 04.12.2026: „wir brauchen eine Option Buchungen per Doppelklick zu bearbeiten, auch wenn mehrere Zimmer gebucht wurden“.
