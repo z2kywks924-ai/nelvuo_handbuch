@@ -10,6 +10,14 @@ Mike 04.12.2026: „in der Zimmermatrix brauche ich eine Möglichkeit der Darste
 - Seite Haus, Zimmer und Ausstattung: neuer Schritt `bett`; Tipp im Buchungsplan ergänzt.
 - Seite `/neuigkeiten`: Abschnitt `beta-409`.
 
+## 04.12.2026 · NELVUO beta.408 · Kreditkarten in der Buchungsakte
+
+Mike 04.12.2026: „die Möglichkeit eine Kreditkartennummer mit Daten abzuspeichern“, Löschung 14 Tage nach Abreise oder per Knopf, Hinweis zwei Tage vorher, konfigurierbar.
+
+**Im Handbuch**
+- Seite Buchungsakte und Historie: neuer Schritt `kreditkarte`.
+- Seite `/neuigkeiten`: Abschnitt `beta-408`.
+
 ## 04.12.2026 · NELVUO beta.407 · Dokumente in der Buchungsakte
 
 Mike 04.12.2026: „wir brauchen die Möglichkeit ein PDF an eine Buchung zu hängen und diese muss abrufbar sein, z. B. Gutscheine, Kostenübernahmen usw. in die Buchungsakte“.
