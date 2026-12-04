@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 04.12.2026 · NELVUO beta.409 · Bett je Zimmer in der Belegungsmatrix
+
+Mike 04.12.2026: „in der Zimmermatrix brauche ich eine Möglichkeit der Darstellung vom Bett ob zwei getrennte Matratzen oder eine“ – „so ein kleines Icon wie für Wanne oder Balkon“.
+
+**Im Handbuch**
+- Seite Haus, Zimmer und Ausstattung: neuer Schritt `bett`; Tipp im Buchungsplan ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `beta-409`.
+
 ## 04.12.2026 · NELVUO beta.407 · Dokumente in der Buchungsakte
 
 Mike 04.12.2026: „wir brauchen die Möglichkeit ein PDF an eine Buchung zu hängen und diese muss abrufbar sein, z. B. Gutscheine, Kostenübernahmen usw. in die Buchungsakte“.
