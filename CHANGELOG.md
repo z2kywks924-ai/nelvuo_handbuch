@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 04.12.2026 · NELVUO beta.405 · Buchungen per Doppelklick bearbeiten
+
+Mike 04.12.2026: „wir brauchen eine Option Buchungen per Doppelklick zu bearbeiten, auch wenn mehrere Zimmer gebucht wurden“.
+
+**Im Handbuch**
+- Seite Betrieb und Buchungsplan: neuer Schritt `doppelklick-bearbeiten`, Schritt „Buchung öffnen“ angepasst.
+- Seite `/neuigkeiten`: Abschnitt `beta-405`.
+
 ## 01.12.2026 · NELVUO beta.404 · Freundlicher Hinweis zu Ankunft und Bezahlung
 
 Mike 01.12.2026: Zimmer garantiert ab 15:00 Uhr, gern früher; EC-Karte bevorzugt, Mastercard und Visa, im Notfall bar – freundlich, nicht blockierend.
