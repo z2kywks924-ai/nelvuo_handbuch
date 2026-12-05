@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 05.12.2026 · NELVUO beta.411 · Öffnungszeiten über die Feiertage und Feiertags-Mailing
+
+Mike 05.12.2026: Holi's-Öffnungszeiten in die mehrsprachige Buchungsbestätigung, mehrsprachiges Mailing an alle Gäste über Weihnachten und Neujahr.
+
+**Im Handbuch**
+- Mail: neue Schritte `holis-feiertage` und `feiertags-mailing`.
+- Seite `/neuigkeiten`: Abschnitt `beta-411`.
+
 ## 04.12.2026 · NELVUO beta.410 · Aktive Auswahl mit allen Punkten der rechten Maustaste
 
 Mike 04.12.2026: „Das Seitenmenü um die gleichen Punkte erweitern wie rechte Mousetaste auf Buchung“.
