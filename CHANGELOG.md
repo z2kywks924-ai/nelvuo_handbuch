@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 05.12.2026 · NELVUO beta.412 · Holi's als Empfehlung im Ort
+
+Mike 05.12.2026: „nein ist ein Restaurant im Ort“.
+
+**Im Handbuch**
+- Mail: Schritt `holis-feiertage` neu formuliert.
+- Seite `/neuigkeiten`: Abschnitt `beta-412`.
+
 ## 05.12.2026 · NELVUO beta.411 · Öffnungszeiten über die Feiertage und Feiertags-Mailing
 
 Mike 05.12.2026: Holi's-Öffnungszeiten in die mehrsprachige Buchungsbestätigung, mehrsprachiges Mailing an alle Gäste über Weihnachten und Neujahr.
