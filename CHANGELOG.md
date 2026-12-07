@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 07.12.2026 · NELVUO beta.417 · Schnellansicht „Morgen Anreisen“
+
+Mike 07.12.2026: „brauchen wir noch Anreise morgen“.
+
+**Im Handbuch**
+- Seite Buchungsplan: Schritt `schnellansichten` nennt „Morgen Anreisen“.
+- Seite `/neuigkeiten`: Abschnitt `beta-417`.
+
 ## 07.12.2026 · NELVUO beta.416 · Alle Buchungsstrecken mit Termin zuerst
 
 Mike 07.12.2026: „auch da sollte es immer mit Termin/Personenzahl / Auswahl Aufenthaltsdauer beginnen“, „es sollten alle Buchungsstrecken so aufgebaut sein“, „außer Gutschein“.
