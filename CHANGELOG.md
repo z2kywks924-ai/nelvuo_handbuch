@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 07.12.2026 · NELVUO beta.422 · Anreisen morgen und Buchungsassistent als Kacheln
+
+Mike 07.12.2026: „da gehört auch Anreise morgen hin“ und „da gehört der Buchungsassistent hin“ (Rezeptionsarbeitsplatz).
+
+**Im Handbuch**
+- Seite Einfache Ansicht: Schritt `kacheln` ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `beta-422`.
+
 ## 07.12.2026 · NELVUO beta.420 · Arbeitsplätze je Benutzergruppe
 
 Mike 07.12.2026: „Das System ist sehr komplex geworden, wir brauchen für Rezeption eine eigene stark vereinfachte Ansicht, verknüpft mit dem Login und der Gruppenzugehörigkeit, ohne Verwaltung/Administration … genauso für die Verwaltungsgruppe, nur der Admin braucht das komplette Angebot.“
