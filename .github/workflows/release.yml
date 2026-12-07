@@ -1,0 +1,39 @@
+# Veröffentlicht nach jeder Änderung auf main ein Release mit dem Handbuch-Paket.
+# handbuch.nelvuo.de holt es per Cronjob selbst ab (aktualisieren.php): Prüfsumme aus manifest.json,
+# Sicherung, Einspielen, Selbsttest, bei Fehler zurück auf die vorige Fassung.
+# Ins Paket kommen nur die Dateien der Website, nicht werkzeug/, README, CHANGELOG oder .github/.
+name: Release
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Paket bauen und veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for f in $(git ls-files '*.php'); do php -l "$f"; done
+          V=$(date -u +%Y.%m.%d-%H%M%S)
+          TAG="handbuch-$V"
+          SHA=$(git rev-parse HEAD)
+          mkdir -p pkg out
+          git ls-files | grep -vE '^(werkzeug/|\.github/|README\.md$|CHANGELOG\.md$|\.gitignore$|aktualisieren-config\.beispiel\.php$)' > liste.txt
+          while read -r f; do mkdir -p "pkg/$(dirname "$f")"; cp "$f" "pkg/$f"; done < liste.txt
+          printf '{"version":"%s","commit":"%s","gebaut":"%s"}\n' "$V" "$SHA" "$(date -u +%FT%TZ)" > pkg/VERSION.json
+          ZIP="handbuch-$V.zip"
+          (cd pkg && TZ=UTC zip -qr -X "../out/$ZIP" .)
+          SUM=$(sha256sum "out/$ZIP" | cut -d' ' -f1)
+          printf '{"version":"%s","tag":"%s","datei":"%s","sha256":"%s","commit":"%s"}\n' "$V" "$TAG" "$ZIP" "$SUM" "$SHA" > out/manifest.json
+          cat out/manifest.json
+          gh release create "$TAG" "out/$ZIP" out/manifest.json --target "$SHA" --title "Handbuch $V" --latest \
+            --notes "Handbuch-Paket $V aus Commit ${SHA:0:7}. handbuch.nelvuo.de installiert es per Cronjob selbst (aktualisieren.php)."
+          # nur die letzten 20 Handbuch-Releases behalten
+          gh release list --limit 100 --json tagName --jq '.[].tagName' | grep '^handbuch-' | sort -r | tail -n +21 | while read -r t; do gh release delete "$t" --yes --cleanup-tag; done

@@ -10,9 +10,16 @@ Eigenständiges, WordPress-freies Online-Handbuch für [handbuch.nelvuo.de](http
 - Jede Seite hat eine kurze, dauerhafte Adresse, z. B. `/buchungsakte`, `/rechnungen` oder `/channelmanager`.
 - NELVUO kann diese Zieladressen direkt aus der Kontext-Hilfe verlinken.
 
-## Auslieferung
+## Auslieferung (Selbst-Update seit 07.12.2026)
 
-Den Inhalt dieses Ordners in das Webverzeichnis der Subdomain `handbuch.nelvuo.de` hochladen. Die Datei `.htaccess` sorgt für die kurzen Adressen.
+Kein Hochladen von Hand mehr: Jede Änderung auf `main` baut per GitHub Actions ein Release (`handbuch-<Zeitstempel>`, Paket + `manifest.json` mit SHA-256). Auf dem Server ruft ein KAS-Cronjob stündlich
+`https://handbuch.nelvuo.de/aktualisieren.php?schluessel=<Schlüssel>` auf. Das Skript holt das neueste Release, prüft die Prüfsumme, sichert die bisherigen Dateien (`.update/sicherung/`), spielt ein und macht einen Selbsttest; schlägt er fehl, kommt die vorige Fassung zurück.
+
+- Einmalige Einrichtung: `aktualisieren.php` hochladen, `aktualisieren-config.php` nach Vorlage `aktualisieren-config.beispiel.php` anlegen (nur auf dem Server, nie ins Repo), Cronjob im KAS anlegen. Anleitung für ChatGPT: Projektordner `anleitungen/Handbuch-Selbstupdate-einrichten-ChatGPT-Prompt.md`.
+- Ist das Repo öffentlich, braucht der Server keinen GitHub-Token; ist es privat, gehört ein Nur-Lese-Token in `github_token`.
+- Protokoll: `.update/protokoll.log` auf dem Server. Fußzeile des Handbuchs zeigt „Handbuch-Stand <Version>“.
+- `&erzwingen=1` an der Cronjob-Adresse spielt die neueste Fassung erneut ein.
+- Die Datei `.htaccess` sorgt für die kurzen Adressen und sperrt `werkzeug/`, `.update/` und die Konfiguration.
 
 ## Redaktion
 
@@ -33,4 +40,4 @@ Jede Änderung an NELVUO wird auch hier dokumentiert (Wunsch Mike, 15.11.2026):
 - Seite **„Neu in NELVUO“** (`/neuigkeiten`): je Version ein kurzer, verständlicher Abschnitt für Anwender.
 - Betrifft eine Version eine beschriebene Funktion, wird die passende Seite angepasst.
 
-Stand: 15. November 2026 (NELVUO beta.334).
+Stand: 7. Dezember 2026 (Selbst-Update).
