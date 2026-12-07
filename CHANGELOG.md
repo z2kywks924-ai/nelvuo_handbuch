@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 07.12.2026 · Handbuch aktualisiert sich selbst
+
+Mike 07.12.2026: Handbuch soll wie NELVUO ohne Hochladen von Hand aktuell bleiben; Repo dafür öffentlich (Inhalt steht ohnehin öffentlich auf handbuch.nelvuo.de).
+
+**Technik**
+- `.github/workflows/release.yml`: jede Änderung auf `main` baut ein Release `handbuch-<Zeitstempel>` mit `handbuch-<Version>.zip` (nur Website-Dateien + `VERSION.json`) und `manifest.json` (Version, Tag, SHA-256). PHP-Syntaxprüfung vorher, die letzten 20 Releases bleiben.
+- `aktualisieren.php`: vom KAS-Cronjob mit `?schluessel=` aufgerufen. Holt `manifest.json` vom neuesten Release (öffentlich ohne Token, privat mit `github_token`), prüft Prüfsumme und Dateinamen, sichert die bisherigen Dateien in `.update/sicherung/` (3 Stände), spielt ein, entfernt weggefallene Dateien, prüft Startseite, `/neuigkeiten` und `?ping=1`; schlägt das fehl, kommt die vorige Fassung zurück. Protokoll `.update/protokoll.log`, `&erzwingen=1` spielt erneut ein.
+- `aktualisieren-config.php` (Vorlage `aktualisieren-config.beispiel.php`) liegt nur auf dem Server, wird nie überschrieben, ist per `.htaccess` gesperrt wie `.update/`.
+- Fußzeile zeigt „Handbuch-Stand <Version>“.
+
 ## 07.12.2026 · NELVUO beta.417 · Schnellansicht „Morgen Anreisen“
 
 Mike 07.12.2026: „brauchen wir noch Anreise morgen“.

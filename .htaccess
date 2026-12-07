@@ -2,8 +2,15 @@ RewriteEngine On
 # Arbeitsdateien des Repos nicht ausliefern
 RewriteRule ^(werkzeug|entwicklung)(/|$) - [F,L]
 RewriteRule ^(README|CHANGELOG)\.md$ - [F,L]
+# Selbst-Update: Konfiguration, Status und Sicherungen nie ausliefern
+RewriteRule ^(\.update|\.github)(/|$) - [F,L]
+RewriteRule ^aktualisieren-config(\.beispiel)?\.php$ - [F,L]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.+)$ index.php?seite=$1 [L,QSA]
 
 Options -Indexes
+
+<FilesMatch "^(aktualisieren-config.*\.php|VERSION\.json)$">
+    Require all denied
+</FilesMatch>
