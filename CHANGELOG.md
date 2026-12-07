@@ -10,6 +10,14 @@ Mike 07.12.2026: „da gehört auch Anreise morgen hin“ und „da gehört der 
 - Seite Einfache Ansicht: Schritt `kacheln` ergänzt.
 - Seite `/neuigkeiten`: Abschnitt `beta-422`.
 
+## 07.12.2026 · NELVUO beta.421 · Fehlerhafte Felder rot umrandet
+
+Mike 07.12.2026: „Super wäre, wenn der Bereich, der falsch ist, in einer Buchungserzeugung einen feinen roten Rahmen bekommt, damit man weiß, was falsch ist.“
+
+**Im Handbuch**
+- Seite Reservierung und Anfragen (`reservierung`): neuer Schritt `rot-umrandet`.
+- Seite `/neuigkeiten`: Abschnitt `beta-421`.
+
 ## 07.12.2026 · NELVUO beta.420 · Arbeitsplätze je Benutzergruppe
 
 Mike 07.12.2026: „Das System ist sehr komplex geworden, wir brauchen für Rezeption eine eigene stark vereinfachte Ansicht, verknüpft mit dem Login und der Gruppenzugehörigkeit, ohne Verwaltung/Administration … genauso für die Verwaltungsgruppe, nur der Admin braucht das komplette Angebot.“
