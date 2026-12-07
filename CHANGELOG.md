@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 07.12.2026 · NELVUO beta.414 · Fasten und Arrangement als Buchungsstrecke
+
+Mike 07.12.2026: „Bau das mal um als Buchungsstrecke … erst Datum / Personen, dann die Auswahl anhand der Daten“.
+
+**Im Handbuch**
+- Seite Buchungsplan: Schritt `buchungsassistent` ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `beta-414`.
+
 ## 07.12.2026 · NELVUO beta.413 · Buchungsassistent mit Startauswahl
 
 Mike 07.12.2026: „einen zusätzlichen Buchungsassistenten, genau so aufgebaut wie das Buchungsformular, Start mit buchen von: Buchung/Fasten/Arrangement“.
