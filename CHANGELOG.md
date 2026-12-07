@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 07.12.2026 · NELVUO beta.416 · Alle Buchungsstrecken mit Termin zuerst
+
+Mike 07.12.2026: „auch da sollte es immer mit Termin/Personenzahl / Auswahl Aufenthaltsdauer beginnen“, „es sollten alle Buchungsstrecken so aufgebaut sein“, „außer Gutschein“.
+
+**Im Handbuch**
+- Seite Buchungsplan: Schritt `buchungsassistent` ergänzt (Aufenthaltsdauer, Website und Plugin).
+- Seite `/neuigkeiten`: Abschnitt `beta-416`.
+
 ## 07.12.2026 · NELVUO beta.415 · Buchungsassistent: buchbare Kuren, Weiter-Knopf, Kundenstamm
 
 Mike 07.12.2026: „nur Kuren anbieten die auch buchbar sind“, „den Weiter Button in Ihre Buchung“, „Ihre Angaben muss auf den Kundenstamm zugreifen“.
