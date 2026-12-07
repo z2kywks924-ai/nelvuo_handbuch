@@ -12,6 +12,15 @@ Mike 07.12.2026: Handbuch soll wie NELVUO ohne Hochladen von Hand aktuell bleibe
 - `aktualisieren-config.php` (Vorlage `aktualisieren-config.beispiel.php`) liegt nur auf dem Server, wird nie überschrieben, ist per `.htaccess` gesperrt wie `.update/`.
 - Fußzeile zeigt „Handbuch-Stand <Version>“.
 
+## 07.12.2026 · NELVUO beta.418 · Stammgast-Stern und Zimmervorschlag
+
+Mike 07.12.2026 nach dem Vergleich mit OPERA Cloud: „Stammgastkennzeichen und Zimmervorschlag“.
+
+**Im Handbuch**
+- Seite Gäste und Kundenkartei: neuer Schritt `stammgast`.
+- Seite Belegungsplan (`betrieb`): neuer Schritt `zimmervorschlag`.
+- Seite `/neuigkeiten`: Abschnitt `beta-418`.
+
 ## 07.12.2026 · NELVUO beta.417 · Schnellansicht „Morgen Anreisen“
 
 Mike 07.12.2026: „brauchen wir noch Anreise morgen“.
