@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 07.12.2026 · NELVUO beta.420 · Arbeitsplätze je Benutzergruppe
+
+Mike 07.12.2026: „Das System ist sehr komplex geworden, wir brauchen für Rezeption eine eigene stark vereinfachte Ansicht, verknüpft mit dem Login und der Gruppenzugehörigkeit, ohne Verwaltung/Administration … genauso für die Verwaltungsgruppe, nur der Admin braucht das komplette Angebot.“
+
+**Im Handbuch**
+- Seite Personal, Rechte und Sicherheit (`benutzer`): neuer Schritt `arbeitsplaetze`.
+- Seite `/neuigkeiten`: Abschnitt `beta-420`.
+
 ## 07.12.2026 · Handbuch aktualisiert sich selbst
 
 Mike 07.12.2026: Handbuch soll wie NELVUO ohne Hochladen von Hand aktuell bleiben; Repo dafür öffentlich (Inhalt steht ohnehin öffentlich auf handbuch.nelvuo.de).
