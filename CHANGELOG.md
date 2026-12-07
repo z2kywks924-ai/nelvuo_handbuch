@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 07.12.2026 · NELVUO beta.413 · Buchungsassistent mit Startauswahl
+
+Mike 07.12.2026: „einen zusätzlichen Buchungsassistenten, genau so aufgebaut wie das Buchungsformular, Start mit buchen von: Buchung/Fasten/Arrangement“.
+
+**Im Handbuch**
+- Seite Buchungsplan: neuer Schritt `buchungsassistent`.
+- Seite `/neuigkeiten`: Abschnitt `beta-413`.
+
 ## 05.12.2026 · NELVUO beta.412 · Holi's als Empfehlung im Ort
 
 Mike 05.12.2026: „nein ist ein Restaurant im Ort“.
