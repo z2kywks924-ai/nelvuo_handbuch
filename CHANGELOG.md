@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 08.12.2026 · NELVUO beta.424 · Umbuchen trotz Ibelsa-Ablehnung
+
+Mike 08.12.2026: „das System lässt mich die Buchung nicht auf ein Standard Doppelzimmer verschieben, obwohl noch zwei Zimmer frei sind“.
+
+**Im Handbuch**
+- Seite Schnittstellen (`schnittstellen`): neuer Schritt `ibelsa-trotzdem`.
+- Seite `/neuigkeiten`: Abschnitt `beta-424`.
+
 ## 08.12.2026 · NELVUO beta.423 · Zimmer zeitweise außer Betrieb
 
 Mike 08.12.2026: „man muss Zimmer von heute für eine bestimmte Zeit, die einstellbar sein muss, außer Betrieb nehmen können“.
