@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 08.12.2026 · NELVUO beta.426 · Anfangsbestand der Kasse
+
+Mike 08.12.2026: „wir brauchen eine einmalige Möglichkeit am 01.01.2027 den Bargeldbestand in die Kasse zu schreiben“.
+
+**Im Handbuch**
+- Seite Kasse, Bon und TSE (`kasse-tse`): neuer Schritt `anfangsbestand`.
+- Seite `/neuigkeiten`: Abschnitt `beta-426`.
+
 ## 08.12.2026 · NELVUO beta.425 · Zimmerreserve je Kategorie, Ibelsa nur Rechnungssystem
 
 Mike 08.12.2026: „bei jedem Zimmer die Möglichkeit global eine Zimmerreserve anzulegen die auf allen Buchungskanälen gilt“ (Zimmerkategorie); „wir nutzen nur noch NELVUO, Ibelsa nur als Rechnungserstellungssystem“.
