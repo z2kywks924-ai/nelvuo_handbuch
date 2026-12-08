@@ -2,6 +2,15 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 08.12.2026 · NELVUO beta.423 · Zimmer zeitweise außer Betrieb
+
+Mike 08.12.2026: „man muss Zimmer von heute für eine bestimmte Zeit, die einstellbar sein muss, außer Betrieb nehmen können“.
+
+**Im Handbuch**
+- Seite Betrieb und Buchungsplan (`betrieb`): neuer Schritt `ausser-betrieb`.
+- Seite Hausmeister: Tipp zum Sperren angepasst.
+- Seite `/neuigkeiten`: Abschnitt `beta-423`.
+
 ## 07.12.2026 · NELVUO beta.422 · Anreisen morgen und Buchungsassistent als Kacheln
 
 Mike 07.12.2026: „da gehört auch Anreise morgen hin“ und „da gehört der Buchungsassistent hin“ (Rezeptionsarbeitsplatz).
