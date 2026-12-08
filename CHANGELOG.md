@@ -2,6 +2,15 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 08.12.2026 · NELVUO beta.425 · Zimmerreserve je Kategorie, Ibelsa nur Rechnungssystem
+
+Mike 08.12.2026: „bei jedem Zimmer die Möglichkeit global eine Zimmerreserve anzulegen die auf allen Buchungskanälen gilt“ (Zimmerkategorie); „wir nutzen nur noch NELVUO, Ibelsa nur als Rechnungserstellungssystem“.
+
+**Im Handbuch**
+- Seite Haus, Zimmer und Ausstattung (`zimmer`): neuer Schritt `zimmerreserve`.
+- Seite Schnittstellen: Schritt `ibelsa-trotzdem` angepasst.
+- Seite `/neuigkeiten`: Abschnitt `beta-425`.
+
 ## 08.12.2026 · NELVUO beta.424 · Umbuchen trotz Ibelsa-Ablehnung
 
 Mike 08.12.2026: „das System lässt mich die Buchung nicht auf ein Standard Doppelzimmer verschieben, obwohl noch zwei Zimmer frei sind“.
