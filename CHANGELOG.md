@@ -10,6 +10,14 @@ Mike 09.12.2026: „der dynamische Zuschlag darf nicht separat aufgelistet sein,
 - Seite Mail (`leistungen-preise`): Zuschläge stecken im Übernachtungspreis.
 - Seite `/neuigkeiten`: Abschnitt `beta-433`.
 
+## 09.12.2026 · NELVUO beta.432 · Spam-Knopf im Posteingang
+
+Mike 09.12.2026: „Spam Button, damit das System lernen kann, was wir nicht brauchen, und später gleich selbst löschen“, „kann die vorhandene KI gleich mit auswerten und handeln“.
+
+**Im Handbuch**
+- Seite Mail, Vorlagen und Automailing (`mail`): neuer Schritt `spam`.
+- Seite `/neuigkeiten`: Abschnitt `beta-432`.
+
 ## 09.12.2026 · NELVUO beta.431 · Zimmerreserve auch im Webformular
 
 Mike 09.12.2026: letztes Doppelzimmer per Webformular verkauft, obwohl Reserve 1.
