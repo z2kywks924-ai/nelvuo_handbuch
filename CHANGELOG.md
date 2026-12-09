@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 09.12.2026 · NELVUO beta.434 · Reserve je Portal
+
+Mike 09.12.2026: „es sollte immer die höchste Blockade gelten, global 1 Zimmer, jedoch im Channelmanager steht bei HRS 3, dann gilt 3“.
+
+**Im Handbuch**
+- Seite Channel-Manager (`channelmanager`): neuer Schritt `reserve-portal`.
+- Seite `/neuigkeiten`: Abschnitt `beta-434`.
+
 ## 09.12.2026 · NELVUO beta.433 · Zuschläge unsichtbar im Zimmerpreis
 
 Mike 09.12.2026: „der dynamische Zuschlag darf nicht separat aufgelistet sein, das sollte ein Gast nicht sehen, kommt kommentarlos in die Zimmerrate“.
