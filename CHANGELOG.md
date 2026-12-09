@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 09.12.2026 · NELVUO beta.436 · Reserve je Portal nur je Kategorie
+
+Mike 09.12.2026: „da muss Reserve weg, da es über alle Zimmerkategorien wirkt“ und „dort sollte es auf die einzelnen Portale wirken und die Zimmer in der Kategorie blockieren“.
+
+**Im Handbuch**
+- Seite Channel-Manager: Schritt `reserve-portal` neu geschrieben (Knopf „je Portal …“ in Haus bei Channex).
+- Seite `/neuigkeiten`: Abschnitt `beta-436`.
+
 ## 09.12.2026 · NELVUO beta.435 · Ausweichtermine statt unpassender Zimmer
 
 Mike 09.12.2026: „wenn keine passenden Zimmer frei sind sollten auch nicht die nichtpassenden angezeigt werden, sondern vielleicht ein Ausweichtermin der in der Nähe liegt“ und „ein Verweis auf unsere Arrangements“.
