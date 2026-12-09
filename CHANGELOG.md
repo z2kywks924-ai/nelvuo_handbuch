@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 09.12.2026 · NELVUO beta.435 · Ausweichtermine statt unpassender Zimmer
+
+Mike 09.12.2026: „wenn keine passenden Zimmer frei sind sollten auch nicht die nichtpassenden angezeigt werden, sondern vielleicht ein Ausweichtermin der in der Nähe liegt“ und „ein Verweis auf unsere Arrangements“.
+
+**Im Handbuch**
+- Seite Eigene Onlinebuchung (`onlinebuchung`): neuer Schritt `ausweichtermine`.
+- Seite `/neuigkeiten`: Abschnitt `beta-435`.
+
 ## 09.12.2026 · NELVUO beta.434 · Reserve je Portal
 
 Mike 09.12.2026: „es sollte immer die höchste Blockade gelten, global 1 Zimmer, jedoch im Channelmanager steht bei HRS 3, dann gilt 3“.
