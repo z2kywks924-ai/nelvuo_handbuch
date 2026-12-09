@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 09.12.2026 · NELVUO beta.438 · Website-Formular live aus NELVUO
+
+Mike 09.12.2026: „das Formular https://badbertrich.com/buchung/ zeigt noch den alten Stand an“ – „es sollte doch automatisch mitgezogen werden?“.
+
+**Im Handbuch**
+- Seite Eigene Onlinebuchung (`onlinebuchung`): neuer Schritt `plugin-live`.
+- Seite `/neuigkeiten`: Abschnitt `beta-438`.
+
 ## 09.12.2026 · NELVUO beta.437 · Fasten mit Ausweichterminen und Sonntagsstart
 
 Mike 09.12.2026: „das machen wir auch beim Fasten“ und „wir lenken die Fastengäste auf die Anreise sonntags mit freundlichem Hinweis …, Wiederholer können starten, wann sie wollen“.
