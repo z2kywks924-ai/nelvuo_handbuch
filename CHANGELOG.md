@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 09.12.2026 · NELVUO-App 1.0.0 · iPhone und Android
+
+Mike 09.12.2026: „wir brauchen eine iphone und android app, bitte mit separatem Projekt in Github“.
+
+**Im Handbuch**
+- Seite Willkommen bei NELVUO (`start`): neuer Schritt `handy-app`.
+- Seite `/neuigkeiten`: Abschnitt `app-1-0-0`.
+
 ## 09.12.2026 · NELVUO beta.428 · Fastenanteil im Umsatzdiagramm
 
 Mike 09.12.2026: „wir können doch sicher im Graf den Fastenanteil grafisch anders darstellen mit einer leichten Grenzmarkierung“.
