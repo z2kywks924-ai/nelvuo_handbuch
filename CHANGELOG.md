@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 09.12.2026 · NELVUO beta.428 · Fastenanteil im Umsatzdiagramm
+
+Mike 09.12.2026: „wir können doch sicher im Graf den Fastenanteil grafisch anders darstellen mit einer leichten Grenzmarkierung“.
+
+**Im Handbuch**
+- Seite Finanzen (`finanzen`): neuer Schritt `fastenanteil-diagramm`.
+- Seite `/neuigkeiten`: Abschnitt `beta-428`.
+
 ## 09.12.2026 · NELVUO beta.427 · NELVUO als Desktop-App
 
 Mike 09.12.2026: „können wir nicht eine Chrome Desktop App bauen?“
