@@ -2,6 +2,13 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 09.12.2026 · NELVUO beta.431 · Zimmerreserve auch im Webformular
+
+Mike 09.12.2026: letztes Doppelzimmer per Webformular verkauft, obwohl Reserve 1.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-431`.
+
 ## 09.12.2026 · NELVUO beta.430 · Verkauf je Portal sofort stoppen
 
 Mike 09.12.2026: „cool wäre ein Button hinter jedem Anbieter Verkauf sofort stoppen“.
