@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 09.12.2026 · NELVUO beta.430 · Verkauf je Portal sofort stoppen
+
+Mike 09.12.2026: „cool wäre ein Button hinter jedem Anbieter Verkauf sofort stoppen“.
+
+**Im Handbuch**
+- Seite Channel-Manager und Portale (`channelmanager`): neuer Schritt `verkauf-stoppen`.
+- Seite `/neuigkeiten`: Abschnitt `beta-430`.
+
 ## 09.12.2026 · NELVUO beta.429 · Arrangements über den Channel-Manager
 
 Mike 09.12.2026: Social Deal über OpenGDS/Channex, „ich würde dafür je ein Arrangement anlegen wollen“.
