@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 09.12.2026 · NELVUO beta.427 · NELVUO als Desktop-App
+
+Mike 09.12.2026: „können wir nicht eine Chrome Desktop App bauen?“
+
+**Im Handbuch**
+- Seite Willkommen bei NELVUO (`start`): neuer Schritt `desktop-app` (Installation in Chrome/Edge).
+- Seite `/neuigkeiten`: Abschnitt `beta-427`.
+
 ## 08.12.2026 · NELVUO beta.426 · Anfangsbestand der Kasse
 
 Mike 08.12.2026: „wir brauchen eine einmalige Möglichkeit am 01.01.2027 den Bargeldbestand in die Kasse zu schreiben“.
