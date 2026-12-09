@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 09.12.2026 · NELVUO beta.429 · Arrangements über den Channel-Manager
+
+Mike 09.12.2026: Social Deal über OpenGDS/Channex, „ich würde dafür je ein Arrangement anlegen wollen“.
+
+**Im Handbuch**
+- Seite Channel-Manager und Portale (`channelmanager`): neuer Schritt `arrangements`.
+- Seite `/neuigkeiten`: Abschnitt `beta-429`.
+
 ## 09.12.2026 · NELVUO-App 1.0.0 · iPhone und Android
 
 Mike 09.12.2026: „wir brauchen eine iphone und android app, bitte mit separatem Projekt in Github“.
