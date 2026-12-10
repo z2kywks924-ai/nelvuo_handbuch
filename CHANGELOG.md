@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 10.12.2026 · NELVUO beta.439 · Gutscheinportal im Arrangement (Touridat)
+
+Mike 10.12.2026: Touridat-Gutscheine (3 oder 5 Nächte mit Frühstück), Umsatz in der Gruppe Arrangements, Gast zahlt nur Parken und Kurtaxe, nur intern.
+
+**Im Handbuch**
+- Seite Preise (`preise`): neuer Schritt `gutscheinportal`.
+- Seite `/neuigkeiten`: Abschnitt `beta-439`.
+
 ## 09.12.2026 · NELVUO beta.438 · Website-Formular live aus NELVUO
 
 Mike 09.12.2026: „das Formular https://badbertrich.com/buchung/ zeigt noch den alten Stand an“ – „es sollte doch automatisch mitgezogen werden?“.
