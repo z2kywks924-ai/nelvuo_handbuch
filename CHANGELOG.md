@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 10.12.2026 · NELVUO beta.440 · Storno nach Buchungsänderung
+
+Mike 10.12.2026: Eine zugestimmte Änderung der Buchung soll die Stornofristen nicht neu starten; eine geänderte Buchung wird wie ein Storno am Anreisetag behandelt.
+
+**Im Handbuch**
+- Seite Stornieren und Nichtanreise (`storno`): neuer Schritt `nach-aenderung`.
+- Seite `/neuigkeiten`: Abschnitt `beta-440`.
+
 ## 10.12.2026 · NELVUO beta.439 · Gutscheinportal im Arrangement (Touridat)
 
 Mike 10.12.2026: Touridat-Gutscheine (3 oder 5 Nächte mit Frühstück), Umsatz in der Gruppe Arrangements, Gast zahlt nur Parken und Kurtaxe, nur intern.
