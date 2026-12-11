@@ -2,6 +2,15 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 11.12.2026 · NELVUO beta.444 · Produkte markieren und löschen
+
+Mike 11.12.2026: Wellness-Artikel werden vorerst nicht verkauft und sollen aus der Auswahl verschwinden, außer den Thermeneintritten.
+
+**Im Handbuch**
+- Seite Wellness (`wellness`): neuer Schritt `artikel-loeschen`, Schritt `ausschalten` ergänzt.
+- Seite Raten, Preise und Leistungen (`preise`): neuer Schritt `produkte-loeschen`.
+- Seite `/neuigkeiten`: Abschnitt `beta-444`.
+
 ## 11.12.2026 · NELVUO beta.443 · Artikel „Rezeptionsverkauf – freier Betrag“
 
 Mike 11.12.2026: Artikel mit freiem Betrag und 19 %, um Gästewünsche bei der Buchung aufs Zimmer zu buchen; für alle Kunden einstellbar.
