@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 11.12.2026 · NELVUO beta.441 · Gleiche Buchungsbestätigung bei mehreren Zimmern
+
+Mike 11.12.2026: Die Buchungsbestätigung bei mehreren Zimmern in einer Buchung soll dieselbe sein wie bei einem Zimmer; Gruppen und Eventbuchungen bleiben mit PDF.
+
+**Im Handbuch**
+- Seite Gruppenbuchungen (`gruppen`): Schritt `mehrere-zimmer-ein-gast` um die Bestätigung ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `beta-441`.
+
 ## 10.12.2026 · NELVUO beta.440 · Storno nach Buchungsänderung
 
 Mike 10.12.2026: Eine zugestimmte Änderung der Buchung soll die Stornofristen nicht neu starten; eine geänderte Buchung wird wie ein Storno am Anreisetag behandelt.
