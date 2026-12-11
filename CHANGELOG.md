@@ -2,6 +2,15 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 11.12.2026 · NELVUO beta.443 · Artikel „Rezeptionsverkauf – freier Betrag“
+
+Mike 11.12.2026: Artikel mit freiem Betrag und 19 %, um Gästewünsche bei der Buchung aufs Zimmer zu buchen; für alle Kunden einstellbar.
+
+**Im Handbuch**
+- Seite Buchungsakte (`buchungsakte`): neuer Schritt `freier-betrag`.
+- Seite Rezeptionsverkauf und Kasse (`rezeption-verkauf`): neuer Schritt `freier-betrag`.
+- Seite `/neuigkeiten`: Abschnitt `beta-443`.
+
 ## 11.12.2026 · NELVUO beta.442 · Channel-Manager-Hinweise erledigen
 
 Mike 11.12.2026: Unter Channel-Manager › Bitte prüfen ließ sich nicht quittieren, dass der Gast einer Portalbuchung inzwischen ein Zimmer hat.
