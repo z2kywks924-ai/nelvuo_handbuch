@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 11.12.2026 · NELVUO beta.442 · Channel-Manager-Hinweise erledigen
+
+Mike 11.12.2026: Unter Channel-Manager › Bitte prüfen ließ sich nicht quittieren, dass der Gast einer Portalbuchung inzwischen ein Zimmer hat.
+
+**Im Handbuch**
+- Seite Channel-Manager und Portale (`channelmanager`): neuer Schritt `bitte-pruefen`.
+- Seite `/neuigkeiten`: Abschnitt `beta-442`.
+
 ## 11.12.2026 · NELVUO beta.441 · Gleiche Buchungsbestätigung bei mehreren Zimmern
 
 Mike 11.12.2026: Die Buchungsbestätigung bei mehreren Zimmern in einer Buchung soll dieselbe sein wie bei einem Zimmer; Gruppen und Eventbuchungen bleiben mit PDF.
