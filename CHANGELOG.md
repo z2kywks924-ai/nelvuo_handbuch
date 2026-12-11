@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 11.12.2026 · NELVUO beta.446 · Logis nach Herkunft (Website, Portale, Rezeption)
+
+Mike 11.12.2026: „wieviel Umsatz direkt über unsere Website kommt an normalen Übernachtungen, Fasten ist ja immer direkt“.
+
+**Im Handbuch**
+- Seite Verwaltung: Finanzen und Auswertungen (`finanzen`): neuer Schritt `logis-herkunft`.
+- Seite `/neuigkeiten`: Abschnitt `beta-446`.
+
 ## 11.12.2026 · NELVUO beta.445 · Freier Betrag in der Leistungstabelle
 
 Mike 11.12.2026: „da muss ich einen Preis eintragen können“ (Leistungstabelle der Buchungsakte).
