@@ -2,6 +2,12 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 11.12.2026 · NELVUO beta.448 · Ausblick nur aus NELVUO-Buchungen
+
+**Im Handbuch**
+- Seite `finanzen`, Schritt `logis-herkunft` ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `beta-448`.
+
 ## 11.12.2026 · NELVUO beta.447 · Hinweis zu Doppelerfassungen
 
 **Im Handbuch**
