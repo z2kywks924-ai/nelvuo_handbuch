@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 11.12.2026 · NELVUO beta.445 · Freier Betrag in der Leistungstabelle
+
+Mike 11.12.2026: „da muss ich einen Preis eintragen können“ (Leistungstabelle der Buchungsakte).
+
+**Im Handbuch**
+- Seite Buchungsakte (`buchungsakte`): Schritt `freier-betrag` ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `beta-445`.
+
 ## 11.12.2026 · NELVUO beta.444 · Produkte markieren und löschen
 
 Mike 11.12.2026: Wellness-Artikel werden vorerst nicht verkauft und sollen aus der Auswahl verschwinden, außer den Thermeneintritten.
