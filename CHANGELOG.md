@@ -2,6 +2,11 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 11.12.2026 · NELVUO beta.447 · Hinweis zu Doppelerfassungen
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-447`.
+
 ## 11.12.2026 · NELVUO beta.446 · Logis nach Herkunft (Website, Portale, Rezeption)
 
 Mike 11.12.2026: „wieviel Umsatz direkt über unsere Website kommt an normalen Übernachtungen, Fasten ist ja immer direkt“.
