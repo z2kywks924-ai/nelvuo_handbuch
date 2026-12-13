@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 13.12.2026 · NELVUO beta.449 · Gutscheinportal (Touridat) mit einem Klick
+
+Mike 13.12.2026: Touridat-Arrangements mit 3 und 5 Nächten, Gast zahlt nur Kurtaxe und Parkplatz, 85 € Umsatz in der Statistik, nur intern.
+
+**Im Handbuch**
+- Seite Preise, Schritt `gutscheinportal` neu geschrieben (Knopf, Beispielrechnung, Umsatz).
+- Seite `/neuigkeiten`: Abschnitt `beta-449`.
+
 ## 11.12.2026 · NELVUO beta.448 · Ausblick nur aus NELVUO-Buchungen
 
 **Im Handbuch**
