@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 14.12.2026 · NELVUO beta.450 · Widerrufsrecht beim Gutscheinverkauf online und am Telefon
+
+Mike 14.12.2026: „beim Gutscheinverkauf online/telefon müssen wir eine spezielle Bestätigungsmail beim Versand des Gutscheines schicken mit Button zur Stornierung/Widerruf 14 Tage“.
+
+**Im Handbuch**
+- Seite Gutscheine (`gutscheine`): neuer Schritt `widerruf`.
+- Seite `/neuigkeiten`: Abschnitt `beta-450`.
+
 ## 13.12.2026 · NELVUO beta.449 · Gutscheinportal (Touridat) mit einem Klick
 
 Mike 13.12.2026: Touridat-Arrangements mit 3 und 5 Nächten, Gast zahlt nur Kurtaxe und Parkplatz, 85 € Umsatz in der Statistik, nur intern.
