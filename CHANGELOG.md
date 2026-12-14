@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 14.12.2026 · NELVUO beta.451 · Wiederholer sichtbar
+
+Mike 14.12.2026: „ich brauche Buchungsherkunft Wiederholer, so dass ich weiß, wie oft der Gast schon einmal bei uns war“, dazu Buchungsmaske, Gastsuche, Gastakte mit Zimmerhistorie, zuletzt gebuchtes Zimmer im Assistenten.
+
+**Im Handbuch**
+- Neuer Schritt `wiederholer` (vor `stammgast`).
+- Seite `/neuigkeiten`: Abschnitt `beta-451`.
+
 ## 14.12.2026 · NELVUO beta.450 · Widerrufsrecht beim Gutscheinverkauf online und am Telefon
 
 Mike 14.12.2026: „beim Gutscheinverkauf online/telefon müssen wir eine spezielle Bestätigungsmail beim Versand des Gutscheines schicken mit Button zur Stornierung/Widerruf 14 Tage“.
