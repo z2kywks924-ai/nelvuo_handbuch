@@ -2,9 +2,9 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
-## 17.12.2026 · NELVUO beta.452 · Hund und Therme in der Belegungsmatrix
+## 17.12.2026 · NELVUO beta.452 · Hund, Therme und Yoga in der Belegungsmatrix
 
-Mike 17.12.2026: „buchungsmatrix, da machen wir einen kleinen Hund rein für Gäste mit Hund“ und ein Thermensymbol für Gäste im Arrangement mit Thermeneintritt.
+Mike 17.12.2026: „buchungsmatrix, da machen wir einen kleinen Hund rein für Gäste mit Hund“ und ein Thermensymbol für Gäste im Arrangement mit Thermeneintritt, dazu „ein Symbol für Yoga wäre auch top“.
 
 **Im Handbuch**
 - Neuer Schritt `symbole-balken` (nach `diagonal`).
