@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 17.12.2026 · NELVUO beta.452 · Hund und Therme in der Belegungsmatrix
+
+Mike 17.12.2026: „buchungsmatrix, da machen wir einen kleinen Hund rein für Gäste mit Hund“ und ein Thermensymbol für Gäste im Arrangement mit Thermeneintritt.
+
+**Im Handbuch**
+- Neuer Schritt `symbole-balken` (nach `diagonal`).
+- Seite `/neuigkeiten`: Abschnitt `beta-452`.
+
 ## 14.12.2026 · NELVUO beta.451 · Wiederholer sichtbar
 
 Mike 14.12.2026: „ich brauche Buchungsherkunft Wiederholer, so dass ich weiß, wie oft der Gast schon einmal bei uns war“, dazu Buchungsmaske, Gastsuche, Gastakte mit Zimmerhistorie, zuletzt gebuchtes Zimmer im Assistenten.
