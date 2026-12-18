@@ -22,7 +22,7 @@ $pages = [
         'title'=>'Schnellstart für die Rezeption', 'group'=>'Start', 'icon'=>'⚡',
         'intro'=>'In wenigen Minuten sehen Sie, was heute wichtig ist: Anreisen, Abreisen, freie Zimmer und offene Aufgaben.',
         'steps'=>[
-            ['title'=>'1. Anmelden','text'=>'Wählen Sie Ihren Namen und geben Sie Ihre vierstellige PIN ein.'],
+            ['title'=>'1. Anmelden','text'=>'Wählen Sie Ihren Namen und geben Sie Ihre vierstellige PIN ein. Die PIN erscheint beim Eintippen nur als Punkte (seit beta.454), damit niemand mitlesen kann; auf Tablet und Handy kommt die Zifferntastatur.'],
             ['title'=>'2. Betrieb öffnen','text'=>'Im Buchungsplan sehen Sie Zimmer, Belegung und den heutigen Tag auf einen Blick.'],
             ['title'=>'3. Tagesliste prüfen','text'=>'Öffnen Sie Anreisen und Abreisen. Notieren Sie Besonderheiten direkt in der Buchungsakte.'],
             ['title'=>'4. Offene Aufgaben erledigen','text'=>'Prüfen Sie Housekeeping, Frühstück, Nachrichten und Zahlungen.'],
@@ -547,6 +547,7 @@ $pages = [
         'title'=>'Neu in NELVUO', 'group'=>'Hilfe', 'icon'=>'★',
         'intro'=>'Hier steht, was sich in NELVUO zuletzt geändert hat – kurz und verständlich. Die vollständige Liste finden Sie im Programm unter Änderungsprotokoll › „Was ist neu“.',
         'steps'=>[
+            ['id'=>'beta-454', 'title'=>'NELVUO beta.454 · 18.12.2026: PIN bei der Anmeldung verdeckt', 'text'=>'Bei der Anmeldung am Arbeitsplatz erscheint die PIN beim Eintippen nur noch als Punkte, damit niemand mitlesen kann. Auf Tablet und Handy kommt weiterhin die Zifferntastatur. Auch beim Anlegen eines Benutzers und beim Neusetzen einer PIN ist das Feld verdeckt. Siehe Erste Schritte › „1. Anmelden“.'],
             ['id'=>'beta-453', 'title'=>'NELVUO beta.453 · 18.12.2026: Fastenbuchung abweichend von Start-/Endtagen', 'text'=>'Der Admin kann Fastenkuren jetzt auch an anderen Tagen oder mit anderer Nächtezahl anlegen und ändern. NELVUO fragt „Trotzdem anlegen?“ und vermerkt die Abweichung; der Arrangementpreis gilt dann anteilig je Nacht. Andere Rollen und die Online-Formulare bleiben bei den festen Tagen. Siehe Eigene Onlinebuchung und WordPress › „Fastenbuchung abweichend von Start-/Endtagen (nur Admin)“.'],
             ['id'=>'beta-452', 'title'=>'NELVUO beta.452 · 17.12.2026: Hund, Therme und Yoga in der Belegungsmatrix', 'text'=>'Im Balken der Belegungsmatrix zeigt ein kleiner Hund 🐕 Gäste mit Hund, ein Thermensymbol ♨️ Gäste im Arrangement mit Thermeneintritt und eine Yoga-Figur 🧘 Buchungen mit Yoga. Die Legende unter der Matrix erklärt jetzt alle Symbole am Balken. Siehe Belegungsplan › „Symbole am Balken: Hund, Therme, Yoga“.'],
             ['id'=>'beta-451', 'title'=>'NELVUO beta.451 · 14.12.2026: Wiederholer auf einen Blick', 'text'=>'Belegungsplan, Tageslisten und Buchungsakte zeigen jetzt, der wievielte Aufenthalt eine Buchung ist (Abzeichen „3.“), auch mit Aufenthalten aus Ibelsa. Bei der Gastsuche in „Neue Buchung“ und im Buchungsassistenten sehen Sie, wie oft der Gast schon da war und welches Zimmer er zuletzt hatte. Die Gästeakte hat eine Zimmerhistorie, die Geschäftsentwicklung teilt den Umsatz in Neukunden und Wiederholer. Siehe Gäste und Kundenkartei › „Wiederholer: wie oft war der Gast schon da?“.'],
