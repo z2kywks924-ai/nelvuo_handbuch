@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 18.12.2026 · NELVUO beta.453 · Fastenbuchung abweichend von Start-/Endtagen (nur Admin)
+
+Mike 18.12.2026: „ich brauche die Möglichkeit als Mike Muellers im System auch Fastenbuchungen vorzunehmen die nicht den regulären Start und Endtagen entspricht, z.b. mit ‚Bestätigung Buchung trotzdem anlegen‘“ – „nur dem Admin“.
+
+**Im Handbuch**
+- Neuer Schritt `fasten-abweichend` (nach `fasten-anreisetag`).
+- Seite `/neuigkeiten`: Abschnitt `beta-453`.
+
 ## 17.12.2026 · NELVUO beta.452 · Hund, Therme und Yoga in der Belegungsmatrix
 
 Mike 17.12.2026: „buchungsmatrix, da machen wir einen kleinen Hund rein für Gäste mit Hund“ und ein Thermensymbol für Gäste im Arrangement mit Thermeneintritt, dazu „ein Symbol für Yoga wäre auch top“.
