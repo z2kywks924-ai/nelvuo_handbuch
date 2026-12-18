@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 18.12.2026 · NELVUO beta.454 · PIN bei der Anmeldung verdeckt
+
+Mike 18.12.2026: „bei der Anmeldung bitte die code eingabe verschleiern“.
+
+**Im Handbuch**
+- Schritt „1. Anmelden“ ergänzt (PIN als Punkte, Zifferntastatur bleibt).
+- Seite `/neuigkeiten`: Abschnitt `beta-454`.
+
 ## 18.12.2026 · NELVUO beta.453 · Fastenbuchung abweichend von Start-/Endtagen (nur Admin)
 
 Mike 18.12.2026: „ich brauche die Möglichkeit als Mike Muellers im System auch Fastenbuchungen vorzunehmen die nicht den regulären Start und Endtagen entspricht, z.b. mit ‚Bestätigung Buchung trotzdem anlegen‘“ – „nur dem Admin“.
