@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 20.12.2026 · NELVUO beta.455 · Eigener Versandserver (SMTP) gegen Spam
+
+Mike 20.12.2026: „Wir müssen unseren eigenen SMTP-Versand einbauen, wir landen zu oft im Spam.“
+
+**Im Handbuch**
+- Seite `/mail`: neue Schritte `eigener-versand`, `ersatzweg`, `spf-dkim-dmarc`, `unzustellbar`.
+- Seite `/neuigkeiten`: Abschnitt `beta-455`.
+
 ## 18.12.2026 · NELVUO beta.454 · PIN bei der Anmeldung verdeckt
 
 Mike 18.12.2026: „bei der Anmeldung bitte die code eingabe verschleiern“.
