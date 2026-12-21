@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 21.12.2026 · NELVUO beta.456 · DKIM-Signierung
+
+Mike 21.12.2026: Anforderung „NELVUO: DKIM-Signierung für den E-Mail-Versand“.
+
+**Im Handbuch**
+- Seite `/mail`: neuer Schritt `dkim-signierung`; `spf-dkim-dmarc` und `ersatzweg` angepasst.
+- Seite `/neuigkeiten`: Abschnitt `beta-456`.
+
 ## 20.12.2026 · NELVUO beta.455 · Eigener Versandserver (SMTP) gegen Spam
 
 Mike 20.12.2026: „Wir müssen unseren eigenen SMTP-Versand einbauen, wir landen zu oft im Spam.“
