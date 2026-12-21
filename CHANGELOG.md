@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 21.12.2026 · NELVUO beta.457 · Rechnung und Inforechnung per E-Mail
+
+Mike 21.12.2026: „da und bei Rechnung braucht es die Option diese per Email zu versenden“.
+
+**Im Handbuch**
+- Seite `/rechnungen`: neuer Schritt `per-e-mail`.
+- Seite `/neuigkeiten`: Abschnitt `beta-457`.
+
 ## 21.12.2026 · NELVUO beta.456 · DKIM-Signierung
 
 Mike 21.12.2026: Anforderung „NELVUO: DKIM-Signierung für den E-Mail-Versand“.
