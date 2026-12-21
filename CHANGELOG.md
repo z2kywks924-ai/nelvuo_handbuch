@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 21.12.2026 · NELVUO beta.459 · Fastenpreise inklusive Thermalbaden
+
+Mike 21.12.2026: „bei den Fastenarrangement ab 03.01.2027 ist der Preis inklusive der zwei Thermeneintritte a 3h je Person und sollte nicht hinterher aufsummiert werden“; 2 Personen Superior 7 Nächte = 1.830 € plus Kurtaxe.
+
+**In NELVUO (Repo nelvuo, beta.459, PR #159)**
+- 2 Personen im Superior zum 2-Personen-Preis der Kur; Thermalbaden nie obendrauf; Preis von Hand gilt für das ganze Arrangement.
+
+**Im Handbuch**
+- Seite `/preise`: Schritt `arrangement-waehlbar` ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `beta-459`.
+
 ## 21.12.2026 · NELVUO beta.458 · NHZ-Goldlogo auf den Anmeldeseiten
 
 Mike 21.12.2026: „alles mergen“ (freigegebenes gelb-goldenes NHZ-Logo).
