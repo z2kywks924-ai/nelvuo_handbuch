@@ -797,6 +797,36 @@ Mike 18.11.2026: „scrollen auf der Belegungsmatrix, nach erreichen des unteren
 **Im Handbuch**
 - Seite `/neuigkeiten`: Abschnitt `beta-364`.
 
+## 17.11.2026 · NELVUO beta.363 · Produkte im bisherigen System auch über den Namen zuordnen
+
+Nachtrag 21.12.2026 (Abgleich): Diese Version fehlte bisher im Handbuch.
+
+**In NELVUO (Repo nelvuo, beta.363)**
+- Administration › Schnittstellen › Ibelsa › Schreiben nach Ibelsa › 2.: Die Spalte „Ibelsa-Produkt (Nr. oder Name)“ nimmt auch den genauen Produktnamen; NELVUO holt die Nummer beim Speichern nur lesend.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-363`.
+
+## 17.11.2026 · NELVUO beta.362 · Produktabgleich vor dem Einschalten
+
+Nachtrag 21.12.2026 (Abgleich): Diese Version fehlte bisher im Handbuch.
+
+**In NELVUO (Repo nelvuo, beta.362)**
+- Knopf „Produkte in Ibelsa prüfen (nur lesen)“ mit klarem Stand je Produkt; mehrdeutige oder nicht gefundene Produkte werden nie still übertragen und stehen als Warnung in der Vorschau.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-362`.
+
+## 17.11.2026 · NELVUO beta.361 · Parallelbetrieb überträgt mehr
+
+Nachtrag 21.12.2026 (Abgleich): Diese Version fehlte bisher im Handbuch.
+
+**In NELVUO (Repo nelvuo, beta.361)**
+- Schreiben ins bisherige Buchungssystem: geänderte Gastdaten werden nachgetragen, der Hinweis nennt Herkunft, Portal-Nummer, Arrangement und Notiz, Portalbuchungen gehen sofort hinüber, eine Vorschau zeigt vor dem Einschalten alle Änderungen.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-361`.
+
 ## 17.11.2026 · NELVUO beta.360 · Mailing an Anreisen
 
 Mike 17.11.2026: „ich brauche ein Mailing für meine Fasten Anreisen am Sonntag, mit unserem schönen Fastenbereich dem neuen Button, kein Stornolink“.
