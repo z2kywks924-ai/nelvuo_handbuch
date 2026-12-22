@@ -2,6 +2,13 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 22.12.2026 · NELVUO beta.460 · Fasten zu zweit nur im Superior
+
+Mike 22.12.2026 (Entscheidung „Nein, nur Superior“): „1 Fasten“ online nicht für 2 Personen.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-460`; Abschnitt `beta-459` und Schritt `arrangement-waehlbar` ergänzt.
+
 ## 21.12.2026 · NELVUO beta.459 · Fastenpreise inklusive Thermalbaden
 
 Mike 21.12.2026: „bei den Fastenarrangement ab 03.01.2027 ist der Preis inklusive der zwei Thermeneintritte a 3h je Person und sollte nicht hinterher aufsummiert werden“; 2 Personen Superior 7 Nächte = 1.830 € plus Kurtaxe.
