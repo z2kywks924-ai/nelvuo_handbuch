@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 22.12.2026 · NELVUO beta.463 · Plugin-Download unter System, Link „Ein Angebot erhalten“
+
+Mike 22.12.2026: „verleg das mal nach Administration/System/Updates“ und eigener Bereich „Ein Angebot erhalten“ auf der Website.
+
+**In NELVUO (Repo nelvuo, beta.463, PR #163)**
+- WordPress-Plugin-Bereich unter Administration › System › Lizenz, Updates & System; Link ?modus=angebot.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-463`; Schritt `buchen-oder-angebot` ergänzt; Pfad zum Plugin-Download angepasst.
+
 ## 22.12.2026 · NELVUO beta.462 · Buchung in einen Gutschein umwandeln
 
 Mike 22.12.2026: Buchung (z. B. aus gesundheitlichen Gründen) in der Buchungsakte und im Rechtsklickmenü in eine Gutscheinbuchung umwandeln, mit Rechnung, Eintrag in der Gutscheinverwaltung und Buchung auf das separate Konto.
