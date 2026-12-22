@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 22.12.2026 · NELVUO beta.462 · Buchung in einen Gutschein umwandeln
+
+Mike 22.12.2026: Buchung (z. B. aus gesundheitlichen Gründen) in der Buchungsakte und im Rechtsklickmenü in eine Gutscheinbuchung umwandeln, mit Rechnung, Eintrag in der Gutscheinverwaltung und Buchung auf das separate Konto.
+
+**In NELVUO (Repo nelvuo, beta.462, PR #162)**
+- Storno ohne Stornokosten, Rechnung storniert, Gezahltes auf Gutscheinkonto 1796, Mehrbetrag oder Vorkasse, Rechnung Wertgutschein ohne USt.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-462`; Schritt `buchung-in-gutschein` vor „Altgutscheine übernehmen“.
+
 ## 22.12.2026 · NELVUO beta.461 · Verbindlich buchen oder Angebot anfordern
 
 Mike 22.12.2026 (mikemuellers.com/anfragen-buchen und badbertrich.com): Gast wählt verbindlich buchen (Eingangsbestätigung) oder Angebot anfordern (Angebotsmail mit Buchen-Knopf, Verfall nach 7 Tagen).
