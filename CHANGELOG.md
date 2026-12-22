@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 22.12.2026 · NELVUO beta.467 · Ausweichtermine auch mit 2 Einzelzimmern
+
+Mike 22.12.2026: „bei kein Platz mehr ausweichtermine müssen bleiben“.
+
+**In NELVUO (Repo nelvuo, beta.467, PR #167)**
+- Ausweichtermine zählen auch mehrere Einzelzimmer; Sonntagsregel bleibt.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-467`.
+
 ## 22.12.2026 · NELVUO beta.466 · Fasten online nur sonntags, sonst Nachricht ans Hotel
 
 Mike 22.12.2026: „Online sollte Fasten nur mit Beginn Sonntags gebucht werden können, im System durch Mitarbeiter aber erlaubt … dem Hotel eine Nachricht schreiben kann und wir dann einen gemeinsamen Weg finden.“ Wiederholer-Knopf bleibt.
