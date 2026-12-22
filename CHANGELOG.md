@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 22.12.2026 · NELVUO beta.466 · Fasten online nur sonntags, sonst Nachricht ans Hotel
+
+Mike 22.12.2026: „Online sollte Fasten nur mit Beginn Sonntags gebucht werden können, im System durch Mitarbeiter aber erlaubt … dem Hotel eine Nachricht schreiben kann und wir dann einen gemeinsamen Weg finden.“ Wiederholer-Knopf bleibt.
+
+**In NELVUO (Repo nelvuo, beta.466, PR #166)**
+- Ohne Anreisetag an der Rate online immer Sonntag; Knopf „Nachricht an das Hotel schreiben“ für Terminwünsche (noch keine Buchung).
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-466`; Schritt `ausweichtermine-fasten` ergänzt.
+
 ## 22.12.2026 · NELVUO beta.465 · Fasten zu zweit in zwei Einzelzimmern
 
 Mike 22.12.2026: „bei Zwei Personen sollte auch die Möglichkeit zwei Einzelzimmer zu nutzen angezeigt werden“ – „bei Angebot und Buchung“.
