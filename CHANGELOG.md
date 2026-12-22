@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 22.12.2026 · NELVUO beta.465 · Fasten zu zweit in zwei Einzelzimmern
+
+Mike 22.12.2026: „bei Zwei Personen sollte auch die Möglichkeit zwei Einzelzimmer zu nutzen angezeigt werden“ – „bei Angebot und Buchung“.
+
+**In NELVUO (Repo nelvuo, beta.465, PR #165)**
+- Zusätzliche Karte „n Einzelzimmer · je 1 Person“ im Fasten-/Arrangementformular.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-465`; Schritt `buchen-oder-angebot` ergänzt.
+
 ## 22.12.2026 · NELVUO beta.464 · Rechnung Wertgutschein mit Rechnungsnummer
 
 Mike 22.12.2026: „die Rechnung Wertgutschein muss eine Nummer aus dem Rechnungskreis erhalten“.
