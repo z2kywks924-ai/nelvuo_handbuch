@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 22.12.2026 · NELVUO beta.461 · Verbindlich buchen oder Angebot anfordern
+
+Mike 22.12.2026 (mikemuellers.com/anfragen-buchen und badbertrich.com): Gast wählt verbindlich buchen (Eingangsbestätigung) oder Angebot anfordern (Angebotsmail mit Buchen-Knopf, Verfall nach 7 Tagen).
+
+**In NELVUO (Repo nelvuo, beta.461, PR #161)**
+- Auswahl in allen Buchungsstrecken, Eingangsbestätigung, Angebotsmail, Seite /buchen/angebot.html, automatischer Verfall.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-461`; Schritt `buchen-oder-angebot` neben „Offene Anfragen übernehmen“.
+
 ## 22.12.2026 · NELVUO beta.460 · Fasten zu zweit nur im Superior
 
 Mike 22.12.2026 (Entscheidung „Nein, nur Superior“): „1 Fasten“ online nicht für 2 Personen.
