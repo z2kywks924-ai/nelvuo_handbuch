@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 22.12.2026 · NELVUO beta.464 · Rechnung Wertgutschein mit Rechnungsnummer
+
+Mike 22.12.2026: „die Rechnung Wertgutschein muss eine Nummer aus dem Rechnungskreis erhalten“.
+
+**In NELVUO (Repo nelvuo, beta.464)**
+- Rechnung Wertgutschein und Stornorechnung Wertgutschein bekommen Nummern aus der Rechnungsfolge; Vergabe im Rechnungsjournal.
+
+**Im Handbuch**
+- Gutscheine › „Buchung in einen Gutschein umwandeln“ ergänzt; Neuigkeiten-Abschnitt beta-464.
+
 ## 22.12.2026 · NELVUO beta.463 · Plugin-Download unter System, Link „Ein Angebot erhalten“
 
 Mike 22.12.2026: „verleg das mal nach Administration/System/Updates“ und eigener Bereich „Ein Angebot erhalten“ auf der Website.
