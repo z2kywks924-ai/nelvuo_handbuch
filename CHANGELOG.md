@@ -2,6 +2,21 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 25.12.2026 · NELVUO beta.468 · NELVUO-App für iPhone und iPad im App Store
+
+Mike 25.12.2026: „ich denke wir machen app store“, „also iphone und ipad“.
+
+**In NELVUO (Repo nelvuo, beta.468, PR #168)**
+- In der NELVUO-App kein Abo-Link, keine Abo-Preise, kein „App installieren“; Push-Hinweis für Hausmeister/Zimmerservice.
+
+**In der App (Repo nelvuo_app, 1.1.0, PR #1)**
+- iPad (Universal-App), Datenschutz-Manifest, Ersatzseite ohne Verbindung, Build mit Xcode 26.
+
+**Im Handbuch**
+- Neue Seite `/app-datenschutz` (Datenschutzerklärung der App, Datenschutz-URL für App Store und Google Play).
+- Seite Start › `handy-app`: iPad, Ersatzseite, kein Abo-Kauf in der App.
+- Seite `/neuigkeiten`: Abschnitt `beta-468`.
+
 ## 22.12.2026 · NELVUO beta.467 · Ausweichtermine auch mit 2 Einzelzimmern
 
 Mike 22.12.2026: „bei kein Platz mehr ausweichtermine müssen bleiben“.
