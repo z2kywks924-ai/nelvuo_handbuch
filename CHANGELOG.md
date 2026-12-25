@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 25.12.2026 · NELVUO beta.472 · Handy-Zimmerplan überarbeitet
+
+Mike 25.12.2026: Die Vorlage war nur eine Idee, das Aussehen soll eigenständig sein.
+
+**In NELVUO (Repo nelvuo, beta.472, PR #173)**
+- Monat mit Auslastungsbalken und Anreisen „+n“; „Freie Zimmer“ als Übersicht Kategorien × 14 Tage.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-472`.
+
 ## 25.12.2026 · NELVUO beta.471 · Zimmerplan fürs Handy
 
 Mike 25.12.2026: „die Buchungsmatrix ist nicht zu bedienen in der App“, dazu Vorlage-Bildschirmfotos (Monat mit Punkten, Verfügbarkeit je Kategorie).
