@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 25.12.2026 · NELVUO beta.470 · Knopf „Angebot annehmen“
+
+Mike 25.12.2026: „bau doch bitte die Funktion mit Button, Angebot annehmen mit in die Angebotsvorlage mit ein, so dass der Gast, wenn er es wünscht, die Reservierung selbst vollziehen kann“.
+
+**In NELVUO (Repo nelvuo, beta.470, PR #170)**
+- Knopf „Angebot annehmen“ im Anschreiben, Annahmeseite mit Stornobedingungen; mit Zimmerblockade sofort fest gebucht, sonst Mail an das Haus; abgelaufene Angebote neu anfragen.
+
+**Im Handbuch**
+- Seite Reservierung › `angebot-annehmen` (neu, nach `zimmerangebot`).
+- Seite `/neuigkeiten`: Abschnitt `beta-470`.
+
 ## 25.12.2026 · NELVUO beta.469 · Handy-Ansicht zum Arbeiten
 
 Mike 25.12.2026: „wir müssen ein Design für Mobilfon bauen, mit dem man arbeiten kann“, „in der App alle Verwaltungs- und Administrationsfunktionen heraus, richten uns nach den vereinfachten Darstellungen“.
