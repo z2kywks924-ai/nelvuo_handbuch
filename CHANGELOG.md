@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 25.12.2026 · NELVUO beta.471 · Zimmerplan fürs Handy
+
+Mike 25.12.2026: „die Buchungsmatrix ist nicht zu bedienen in der App“, dazu Vorlage-Bildschirmfotos (Monat mit Punkten, Verfügbarkeit je Kategorie).
+
+**In NELVUO (Repo nelvuo, beta.471, PR #172)**
+- Handy/NELVUO-App: Belegungsplan mit Ansichten Tag, Monat und Verfügbarkeit statt Matrix; Zimmer antippen öffnet die Buchung mit allen Aktionen.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-471`.
+
 ## 25.12.2026 · NELVUO beta.470 · Knopf „Angebot annehmen“
 
 Mike 25.12.2026: „bau doch bitte die Funktion mit Button, Angebot annehmen mit in die Angebotsvorlage mit ein, so dass der Gast, wenn er es wünscht, die Reservierung selbst vollziehen kann“.
