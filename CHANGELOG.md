@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 25.12.2026 · NELVUO beta.469 · Handy-Ansicht zum Arbeiten
+
+Mike 25.12.2026: „wir müssen ein Design für Mobilfon bauen, mit dem man arbeiten kann“, „in der App alle Verwaltungs- und Administrationsfunktionen heraus, richten uns nach den vereinfachten Darstellungen“.
+
+**In NELVUO (Repo nelvuo, beta.469, PR #169)**
+- Handy und NELVUO-App: einfache Ansicht für alle, nur Tagesgeschäft, Leiste unten, Suche, Blätter von unten, Assistent Schritt für Schritt.
+
+**Im Handbuch**
+- Seite Start › `handy-app`: Handy-Ansicht statt „volle Ansicht wie am PC“.
+- Seite `/neuigkeiten`: Abschnitt `beta-469`.
+
 ## 25.12.2026 · NELVUO beta.468 · NELVUO-App für iPhone und iPad im App Store
 
 Mike 25.12.2026: „ich denke wir machen app store“, „also iphone und ipad“.
