@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 26.12.2026 · NELVUO beta.473 · Kurtaxe auf Rechnung und Inforechnung
+
+Mike 26.12.2026: „Auf der Inforechnung fehlt die Kurtaxe“, „wahrscheinlich jene welche von Ibelsa übernommen werden“.
+
+**In NELVUO (Repo nelvuo, beta.473, PR #174)**
+- Rechnung und Inforechnung ergänzen die aktive Kurtaxe, wenn die Buchung (Ibelsa-Übernahme, Channex) keine gespeichert hat.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-473`.
+
 ## 25.12.2026 · NELVUO beta.472 · Handy-Zimmerplan überarbeitet
 
 Mike 25.12.2026: Die Vorlage war nur eine Idee, das Aussehen soll eigenständig sein.
