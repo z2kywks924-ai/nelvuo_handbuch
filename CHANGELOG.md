@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 26.12.2026 · NELVUO beta.476 · Thermalbaden ohne Berechnung, nur intern
+
+Mike 26.12.2026: „ich brauche diese beiden Produkte zusätzlich ohne Berechnung nur in der Kundenakte und Interne Buchung, nicht extern oder webform“.
+
+**In NELVUO (Repo nelvuo, beta.476, PR #177)**
+- Produkte „Thermalbaden 3h ohne Sauna (inklusive)“ und „Thermalbaden Tageskarte mit Sauna (inklusive)“ mit 0 €, nur Buchungsakte und Neue Buchung; nie online, Webformular, Portale, Kasse.
+- Buchungsbestätigung: „inklusive Thermalbaden …“ ohne Betrag.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-476`.
+
 ## 26.12.2026 · NELVUO beta.475 · Gesamtpreis in der Buchungsakte fett unterstrichen
 
 Mike 26.12.2026: „Mach bitte den Gesamtpreis fett unterstrichen.“ (Buchungsakte)
