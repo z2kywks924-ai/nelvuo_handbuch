@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 26.12.2026 · NELVUO beta.474 · Interne Information zur Buchung
+
+Mike 26.12.2026: „dort wäre ein Feld für interne Informationen nötig, das sollte auch in der Buchungsakte erscheinen und zu bearbeiten sein“.
+
+**In NELVUO (Repo nelvuo, beta.474, PR #175)**
+- Feld „Interne Information“ je Zimmer in „Buchung bearbeiten“, eigener Kasten in der Buchungsakte mit „Bearbeiten“; nur für das Haus.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-474`.
+
 ## 26.12.2026 · NELVUO beta.473 · Kurtaxe auf Rechnung und Inforechnung
 
 Mike 26.12.2026: „Auf der Inforechnung fehlt die Kurtaxe“, „wahrscheinlich jene welche von Ibelsa übernommen werden“.
