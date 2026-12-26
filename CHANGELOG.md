@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 26.12.2026 · NELVUO-App 1.474 · Android direkt aufs Handy
+
+Mike 26.12.2026: „haben wir eine Android version?“ – ja, ohne Google Play.
+
+**In der App (Repo nelvuo_app, PR #3)**
+- Mit hinterlegtem Signierschlüssel liegt in jedem Release eine signierte `NELVUO-Android.apk` unter festem Link; Updates ohne Löschen.
+
+**Im Handbuch**
+- Startseite (Abschnitt `handy-app`): Android-Installation ergänzt.
+- Seite `/neuigkeiten`: Abschnitt `app-android-apk`.
+
 ## 26.12.2026 · NELVUO beta.474 · Interne Information zur Buchung
 
 Mike 26.12.2026: „dort wäre ein Feld für interne Informationen nötig, das sollte auch in der Buchungsakte erscheinen und zu bearbeiten sein“.
