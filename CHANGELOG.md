@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 26.12.2026 · NELVUO beta.475 · Gesamtpreis in der Buchungsakte fett unterstrichen
+
+Mike 26.12.2026: „Mach bitte den Gesamtpreis fett unterstrichen.“ (Buchungsakte)
+
+**In NELVUO (Repo nelvuo, beta.475, PR #176)**
+- Zeile „Mit Zusatzleistungen und Kurtaxe: … €“ im Kasten „Übernachtung brutto“ fett, unterstrichen, dunkel.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-475`.
+
 ## 26.12.2026 · NELVUO-App 1.474 · Android direkt aufs Handy
 
 Mike 26.12.2026: „haben wir eine Android version?“ – ja, ohne Google Play.
