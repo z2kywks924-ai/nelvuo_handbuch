@@ -2,6 +2,18 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 27.12.2026 · NELVUO beta.478 · Restaufenthalt als Gutschein
+
+Mike 27.12.2026: „wenn ein Gast aus irgendwelchen Gründen einen Tag früher abreisen will muss der Restaufenthalt in einen Gutschein umgewandelt werden können“.
+
+**In NELVUO (Repo nelvuo, beta.478, PR #179)**
+- Buchungsakte und Rechtsklick: „Restaufenthalt als Gutschein“; Buchung endet früher, Wert der entfallenen Nächte wird Wertgutschein ohne USt.
+- Ausgestellte Rechnung wird storniert und über den verkürzten Aufenthalt neu ausgestellt, Gezahltes verrechnet.
+
+**Im Handbuch**
+- Seite Gutscheine: Abschnitt `restaufenthalt-gutschein`.
+- Seite `/neuigkeiten`: Abschnitt `beta-478`.
+
 ## 27.12.2026 · NELVUO beta.477 · Daten des Reisenden in der Buchungsakte
 
 Mike 27.12.2026: „mach doch da mal die Daten des Reisenden hin, mit Klick auf das Feld zum bearbeiten“, „Telefonnummern sind wichtig“.
