@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 27.12.2026 · NELVUO beta.479 · Bondruck in Echtzeit
+
+Mike 27.12.2026 an der Kasse: „Bon Druck Echtzeit“.
+
+**In NELVUO (Repo nelvuo, beta.479, PR #180)**
+- Druck an der Kasse vorbereitet (ein stehender Druckrahmen), Einrichtungsdatei für Edge oder Chrome mit Schnelldruck (PrintRasterizationMode).
+- Kassen-Einstellung „Bonlänge an den Inhalt anpassen“, „Letzter Bon“ misst auch Nachdrucke.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-479`.
+
 ## 27.12.2026 · NELVUO beta.478 · Restaufenthalt als Gutschein
 
 Mike 27.12.2026: „wenn ein Gast aus irgendwelchen Gründen einen Tag früher abreisen will muss der Restaufenthalt in einen Gutschein umgewandelt werden können“.
