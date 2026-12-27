@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 27.12.2026 · NELVUO beta.477 · Daten des Reisenden in der Buchungsakte
+
+Mike 27.12.2026: „mach doch da mal die Daten des Reisenden hin, mit Klick auf das Feld zum bearbeiten“, „Telefonnummern sind wichtig“.
+
+**In NELVUO (Repo nelvuo, beta.477, PR #178)**
+- Kopf der Buchungsakte: Telefon, weitere Telefonnummern, E-Mail, Anschrift, Geburtstag aus der Kundenkarte; Klick auf ein Feld bearbeitet es.
+- Gespeichert in der Kundenkarte, mit Protokoll; Anschrift keine Pflicht.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-477`.
+
 ## 26.12.2026 · NELVUO beta.476 · Thermalbaden ohne Berechnung, nur intern
 
 Mike 26.12.2026: „ich brauche diese beiden Produkte zusätzlich ohne Berechnung nur in der Kundenakte und Interne Buchung, nicht extern oder webform“.
