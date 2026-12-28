@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 28.12.2026 · NELVUO beta.480 · Listen im Betrieb eingeklappt
+
+Mike 28.12.2026: „bitte blende doch mal alle Listen aus“ (Seite Betrieb).
+
+**In NELVUO (Repo nelvuo, beta.480, PR #181)**
+- Alle Listen auf der Seite Betrieb ab Werk eingeklappt, Anzahl neben der Überschrift, Klick klappt auf; bleibt je Sitzung offen.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-480`.
+
 ## 27.12.2026 · NELVUO beta.479 · Bondruck in Echtzeit
 
 Mike 27.12.2026 an der Kasse: „Bon Druck Echtzeit“.
