@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 28.12.2026 · NELVUO beta.482 · Restaufenthalt-Gutschein mit Zimmerbelastungen
+
+**In NELVUO (Repo nelvuo, beta.482, PR #183)**
+- Fehlerbehebung zu beta.478: Mindestwert des Restaufenthalt-Gutscheins rechnet Zimmerbelastungen der vorab bezahlten Rechnung mit; Test datumsunabhängig.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-482`.
+
 ## 28.12.2026 · NELVUO beta.481 · Frühstücks-Tablet groß und im Vollbild
 
 Mike 28.12.2026: „Frühstückcheckin für das Tablet, bitte alles größer darstellen, vollbild auf 10"“, ohne Rahmen, als App für iPad und Android.
