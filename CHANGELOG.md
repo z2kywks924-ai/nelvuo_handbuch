@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 28.12.2026 · NELVUO beta.481 · Frühstücks-Tablet groß und im Vollbild
+
+Mike 28.12.2026: „Frühstückcheckin für das Tablet, bitte alles größer darstellen, vollbild auf 10"“, ohne Rahmen, als App für iPad und Android.
+
+**In NELVUO (Repo nelvuo, beta.481, PR #182; NELVUO-App 1.481.0, Repo nelvuo_app PR #4)**
+- Tablet-Seite wächst mit dem Bildschirm (10"-Tablet hoch und quer), Vollbild-Manifest, Freischaltcode (6 Ziffern, 10 Minuten), App-Bereich „Frühstücks-Tablet“ ohne Leisten.
+
+**Im Handbuch**
+- Seite `/fruehstueck`: Schritt „Frühstücks-Tablet im Vollbild (iPad und Android)“ (`tablet-vollbild`).
+- Seite `/neuigkeiten`: Abschnitt `beta-481`.
+
 ## 28.12.2026 · NELVUO beta.480 · Listen im Betrieb eingeklappt
 
 Mike 28.12.2026: „bitte blende doch mal alle Listen aus“ (Seite Betrieb).
