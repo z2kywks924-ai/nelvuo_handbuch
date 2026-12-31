@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 31.12.2026 · NELVUO 1.483 · Ibelsa beenden, Testbuchungen Kasse, ohne „Beta“
+
+Mike 31.12.2026: „Ibelsa hat uns den Zugriff abgeschaltet, wir müssen NELVUO scharf schalten“; „bitte noch alle Testkassenbuchungen stornieren, der Gutscheinverkauf muss erhalten bleiben“; „nimm die Bezeichnung beta aus allen Programmpunkten und Namen“.
+
+**In NELVUO (Repo nelvuo, beta.483, PR #184)**
+- Knopf „Ibelsa beenden“ (Umstieg ohne Verbindung), Ruhemodus bei gesperrtem Ibelsa, Testbuchungen der Kasse auf Konto 1000 stornieren, Versionen ohne „beta“ als 1.N.0 angezeigt.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-483`; Titel aller Neuigkeiten zeigen „NELVUO 1.N“ statt „NELVUO beta.N“ (Anker bleiben).
+
 ## 28.12.2026 · NELVUO beta.482 · Restaufenthalt-Gutschein mit Zimmerbelastungen
 
 **In NELVUO (Repo nelvuo, beta.482, PR #183)**
