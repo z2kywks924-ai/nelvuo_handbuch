@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 31.12.2026 · NELVUO 1.484 · Artikel „Parken auf Parkplatz Ost“
+
+Mike 31.12.2026: „Bitte leg mir noch einen Artikel „Parken auf Parkplatz Ost“ an, kostet 3,- pro Tag, der muss hinzuzufügen sein und online verfügbar“, „auch für die Rechnung“, „und Systembuchung“.
+
+**In NELVUO (Repo nelvuo, beta.484, PR #185)**
+- Artikel per Update: 3,00 € brutto je Nacht, an allen Raten und Arrangements wählbar, online, in der Buchungsakte immer gezeigt, auf der Rechnung.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-484`.
+
 ## 31.12.2026 · NELVUO 1.483 · Ibelsa beenden, Testbuchungen Kasse, ohne „Beta“
 
 Mike 31.12.2026: „Ibelsa hat uns den Zugriff abgeschaltet, wir müssen NELVUO scharf schalten“; „bitte noch alle Testkassenbuchungen stornieren, der Gutscheinverkauf muss erhalten bleiben“; „nimm die Bezeichnung beta aus allen Programmpunkten und Namen“.
