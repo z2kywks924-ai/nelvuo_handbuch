@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 01.01.2027 · NELVUO 1.491 · „Rechnung als bezahlt setzen“ auch bei Ibelsa-Rechnungen
+
+Mike 01.01.2027: „ich kann den Button nicht finden“.
+
+**In NELVUO (Repo nelvuo, beta.491)**
+- Rechtsklick und Aktive Auswahl zeigen „Rechnung als bezahlt setzen“ auch bei Buchungen, deren Rechnung in Ibelsa liegt und laut letztem Ibelsa-Stand offen war. Nur Zahlungsstand, keine Buchung in NELVUO.
+
+**Im Handbuch**
+- Neuigkeiten: Abschnitt 1.491.
+
 ## 01.01.2027 · NELVUO 1.490 · Automatische Angebote in der Angebotsliste
 
 Mike 01.01.2027 (Bildschirmfoto der Angebotsliste): „Da sollten auch die automatischen Angebote stehen“.
