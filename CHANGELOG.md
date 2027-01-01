@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 01.01.2027 · NELVUO 1.485 · Anzahl beim Zubuchen, Rechnung/Inforechnung, Gesamtpreis bei den Leistungen
+
+Mike 01.01.2027: „Beim zu buchen muss man die Anzahl angeben können“, „Und einen Button Rechnung/Inforechnung“ „In der Buchungsakte“, „Und eine Anzeige Gesamtpreis inklusive Nebenleistung“.
+
+**In NELVUO (Repo nelvuo, beta.485, PR #186)**
+- Tabelle „Leistungen“: Einschalten fragt die Anzahl, „Anzahl ändern“, Knöpfe Rechnung/Inforechnung, Zeile „Gesamtpreis inklusive Nebenleistungen“.
+
+**Im Handbuch**
+- Seite `/neuigkeiten`: Abschnitt `beta-485`.
+
 ## 31.12.2026 · NELVUO 1.484 · Artikel „Parken auf Parkplatz Ost“
 
 Mike 31.12.2026: „Bitte leg mir noch einen Artikel „Parken auf Parkplatz Ost“ an, kostet 3,- pro Tag, der muss hinzuzufügen sein und online verfügbar“, „auch für die Rechnung“, „und Systembuchung“.
