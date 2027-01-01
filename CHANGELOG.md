@@ -2,6 +2,19 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 01.01.2027 · NELVUO 1.486 · Bestätigung drucken mit QR-Code, Gast-Storno mit Stornorechnung, Bestätigung für alle Gäste
+
+Mike 01.01.2027: „die Buchungsbestätigung sollte man auch ausdrucken können mit QR-Code für Storno“, kostenlos stornieren innerhalb der Bedingungen, danach Storno durch den Gast mit Stornogebühren und automatischer Stornorechnung per E-Mail an die private Adresse; „alle Gäste erhalten eine automatische Buchungsbestätigung, auch die von Booking und anderen Portalen“.
+
+**In NELVUO (Repo nelvuo, beta.486, PR #187)**
+- Knopf „Drucken“ bei der Buchungsbestätigung (Brief, QR-Code zum Stornolink, tonersparend).
+- Stornoseite: kostenfrei in der Frist, danach mit Stornokosten, private E-Mail-Adresse, Stornokostenrechnung als PDF.
+- Buchungsbestätigung auch für Portalbuchungen.
+
+**Im Handbuch**
+- Seite „Stornieren und Nichtanreise“: Schritt „Storno durch den Gast“ neu gefasst.
+- Seite `/neuigkeiten`: Abschnitt `beta-486`.
+
 ## 01.01.2027 · NELVUO 1.485 · Anzahl beim Zubuchen, Rechnung/Inforechnung, Gesamtpreis bei den Leistungen
 
 Mike 01.01.2027: „Beim zu buchen muss man die Anzahl angeben können“, „Und einen Button Rechnung/Inforechnung“ „In der Buchungsakte“, „Und eine Anzeige Gesamtpreis inklusive Nebenleistung“.
