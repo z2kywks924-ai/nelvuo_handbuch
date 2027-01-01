@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 01.01.2027 · NELVUO 1.494 · Split-Rechnung für alle Portale mit Vorabzahlung
+
+Mike 01.01.2027: „das war nicht nur für Expedia gedacht, ich habe mehrere OTAs die Vorabzahlung haben“.
+
+**In NELVUO (Repo nelvuo, beta.494)**
+- Haken „kassiert vorab“ je Portal in Channel-Manager › Externe Anbieter; Split-Rechnung dort ab Werk an.
+
+**Im Handbuch**
+- Rechnungen › Split-Rechnung ergänzt, Neuigkeiten: Abschnitt 1.494.
+
 ## 01.01.2027 · NELVUO 1.493 · Split-Rechnung für Portalbuchungen und Teilzahlung
 
 Mike 01.01.2027: „Buchung z. B. von Expedia, der Gast hat nur den Aufenthalt schon vorab bezahlt … eine Debitorenrechnung für den OTA und eine Endkundenrechnung für den Gast“, „bleibt offen bis eingelöst, Button ‚eingelöst am‘“, „Teilzahlungen des Gastes, z. B. 100,- Bar, Rest Karte“.
