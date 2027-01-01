@@ -2,6 +2,18 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 01.01.2027 · NELVUO 1.487 · Rechnung als bezahlt markieren
+
+Mike 01.01.2027: „Ich brauche eine Möglichkeit eine Rechnung manuell als bezahlt zu markieren, durch den verfrühten Abbruch der Verbindung zu Ibelsa sind in NELVUO einige noch offen.“
+
+**In NELVUO (Repo nelvuo, beta.487, PR #188)**
+- „Als bezahlt markieren“ in Verwaltung › Offene Posten und in der Buchungsakte (Zahlungen der Rechnung).
+- Buchung auf Konto 1590 „Zahlungen außerhalb NELVUO (Ibelsa)“, ohne Kasse und TSE; Rechnungsjournal und Protokoll; eigenes Recht.
+
+**Im Handbuch**
+- Seite „Verwaltung“: Schritt „Rechnung als bezahlt markieren“.
+- Seite `/neuigkeiten`: Abschnitt `beta-487`.
+
 ## 01.01.2027 · NELVUO 1.486 · Bestätigung drucken mit QR-Code, Gast-Storno mit Stornorechnung, Bestätigung für alle Gäste
 
 Mike 01.01.2027: „die Buchungsbestätigung sollte man auch ausdrucken können mit QR-Code für Storno“, kostenlos stornieren innerhalb der Bedingungen, danach Storno durch den Gast mit Stornogebühren und automatischer Stornorechnung per E-Mail an die private Adresse; „alle Gäste erhalten eine automatische Buchungsbestätigung, auch die von Booking und anderen Portalen“.
