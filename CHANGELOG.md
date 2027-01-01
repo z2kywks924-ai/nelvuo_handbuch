@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 01.01.2027 · NELVUO 1.490 · Automatische Angebote in der Angebotsliste
+
+Mike 01.01.2027 (Bildschirmfoto der Angebotsliste): „Da sollten auch die automatischen Angebote stehen“.
+
+**In NELVUO (Repo nelvuo, beta.490)**
+- Verwaltung › Rechnungen & Angebote › Angebote zeigt die automatischen Angebote aus dem Buchungsformular, markiert „automatisch“, Kennung OA-… ohne Nummer aus dem Angebotskreis, Status offen/angenommen/abgelaufen/abgelehnt, Einzelansicht per Klick, Auswahl „Anzeigen“.
+
+**Im Handbuch**
+- Seite „Rechnungen, Storno und Versand“: Schritt `automatische-angebote`.
+- Seite `/neuigkeiten`: Abschnitt `beta-490`.
+
 ## 01.01.2027 · NELVUO 1.489 · „Rechnung als bezahlt setzen“ an der Buchung
 
 Mike 01.01.2027: „Bitte klick auf Buchung, im rechten Menü und unter rechter Maustaste eine Option Rechnung als bezahlt setzen“.
