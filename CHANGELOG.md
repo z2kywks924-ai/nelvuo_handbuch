@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 01.01.2027 · NELVUO 1.492 · „Rechnung als bezahlt setzen“ steht immer da
+
+Mike 01.01.2027 (Bildschirmfoto): „nicht vorhanden“.
+
+**In NELVUO (Repo nelvuo, beta.492)**
+- Menüpunkt immer sichtbar, auch ohne NELVUO-Rechnung (nur Zahlungsstand), „(nichts offen)“, „Bezahlt-Markierung zurücknehmen“.
+
+**Im Handbuch**
+- Neuigkeiten: Abschnitt 1.492.
+
 ## 01.01.2027 · NELVUO 1.491 · „Rechnung als bezahlt setzen“ auch bei Ibelsa-Rechnungen
 
 Mike 01.01.2027: „ich kann den Button nicht finden“.
