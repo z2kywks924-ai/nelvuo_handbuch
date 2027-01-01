@@ -2,6 +2,18 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 01.01.2027 · NELVUO 1.493 · Split-Rechnung für Portalbuchungen und Teilzahlung
+
+Mike 01.01.2027: „Buchung z. B. von Expedia, der Gast hat nur den Aufenthalt schon vorab bezahlt … eine Debitorenrechnung für den OTA und eine Endkundenrechnung für den Gast“, „bleibt offen bis eingelöst, Button ‚eingelöst am‘“, „Teilzahlungen des Gastes, z. B. 100,- Bar, Rest Karte“.
+
+**In NELVUO (Repo nelvuo, beta.493)**
+- Kasten „Split-Rechnung“ in der Buchungsakte, zwei Rechnungen (Portal/Gast), „Eingelöst am …“ in Buchungsakte und Offene Posten, PDF im Rechnungsarchiv.
+- Zahlart „Teilzahlung“ beim Erzeugen einer Rechnung.
+
+**Im Handbuch**
+- Rechnungen: Abschnitte „Split-Rechnung bei Portalbuchungen“ und „Teilzahlung“.
+- Neuigkeiten: Abschnitt 1.493.
+
 ## 01.01.2027 · NELVUO 1.492 · „Rechnung als bezahlt setzen“ steht immer da
 
 Mike 01.01.2027 (Bildschirmfoto): „nicht vorhanden“.
