@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 01.01.2027 · NELVUO 1.488 · Knopf „Bezahlt“
+
+Mike 01.01.2027: „mach mir einfach einen Button“.
+
+**In NELVUO (Repo nelvuo, beta.488, PR #189)**
+- Ein-Klick-Knopf „Bezahlt“ in Offene Posten und in der Buchungsakte.
+
+**Im Handbuch**
+- Schritt „Rechnung als bezahlt markieren“ ergänzt, Seite `/neuigkeiten`: Abschnitt `beta-488`.
+
 ## 01.01.2027 · NELVUO 1.487 · Rechnung als bezahlt markieren
 
 Mike 01.01.2027: „Ich brauche eine Möglichkeit eine Rechnung manuell als bezahlt zu markieren, durch den verfrühten Abbruch der Verbindung zu Ibelsa sind in NELVUO einige noch offen.“
