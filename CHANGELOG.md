@@ -2,6 +2,15 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 02.01.2027 · NELVUO 1.501 · Keine Pflichtfelder in der Kundenkarte, alle Stammdaten in der Buchungsakte
+
+Mike 02.01.2027: „bitte nimm die Pflichtfelder in der Kundenakte raus, und in der Buchungsakte sollten die kompletten Stammdaten änderbar sein“.
+
+**In NELVUO (Repo nelvuo, beta.501)**
+- Kundenkarte, Gästeakte, Neue Buchung, Buchungsassistent: nur Name oder Firma nötig. Kopf der Buchungsakte: Name, Sprache, Vorlieben, „Alle bearbeiten …“; Name zieht in die Buchungen mit. Geburtstag plausibel.
+
+**Im Handbuch**
+- Gäste und Kundenkartei: „Neue Gäste anlegen“ ohne Pflichtfelder, neuer Schritt „Stammdaten direkt in der Buchungsakte ändern“; Neuigkeiten: Abschnitt 1.501.
 ## 02.01.2027 · NELVUO 1.500 · Rechnung aus der Buchungsakte ohne „Kopie“
 
 Mike 02.01.2027: „bitte beim Rechnungs Ausdruck aus der Buchungsakte diese nicht als Kopie bezeichnen, nur wenn die Rechnung aus dem Rechnungsarchiv ausgedruckt oder versand wird“.
