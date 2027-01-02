@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 02.01.2027 · NELVUO 1.497 · Zahlungspunkt gelb bei Teilzahlung
+
+Mike 02.01.2027: „bei Teilzahlungen sollte der Punkt gelb sein, grün erst mit vollständiger Begleichung der Rechnung“.
+
+**In NELVUO (Repo nelvuo, beta.497)**
+- Zahlungspunkt: bei Split-Rechnung zählt die Gesamtrechnung (Portal + Gast); fehlt ein Teil oder ist er offen, bleibt der Punkt gelb.
+
+**Im Handbuch**
+- Rechnungen: Abschnitt „Zahlungspunkt im Belegungsplan“, Neuigkeiten: Abschnitt 1.497.
+
 ## 02.01.2027 · NELVUO 1.496 · Knopf „Gesamt“
 
 Mike 02.01.2027: „da sollte ein Button hin ‚Gesamt‘“.
