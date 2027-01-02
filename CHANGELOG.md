@@ -2,6 +2,15 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 02.01.2027 · NELVUO 1.502 · Split-Rechnung für Touridat, Social Deal und andere Vermittler
+
+Mike 02.01.2027: „Bei den Arrangements für Touridat und Social Deals müssen zwei Rechnungsempfänger in der Buchungsakte hinterlegt sein, der Gast zahlt beim OTA und bei uns bekommt er nur Kurtaxe und Parken usw. berechnet.“
+
+**In NELVUO (Repo nelvuo, beta.502)**
+- Vermittler-Arrangements (Touridat, Social Deal, Feld „Vorab bezahlt über Vermittler“): Split-Rechnung ab Werk, auch von Hand gebucht; Empfänger ist der Vermittler.
+
+**Im Handbuch**
+- Rechnungen: neuer Schritt „Split-Rechnung bei Touridat, Social Deal und anderen Vermittlern“; Neuigkeiten: Abschnitt 1.502.
 ## 02.01.2027 · NELVUO 1.501 · Keine Pflichtfelder in der Kundenkarte, alle Stammdaten in der Buchungsakte
 
 Mike 02.01.2027: „bitte nimm die Pflichtfelder in der Kundenakte raus, und in der Buchungsakte sollten die kompletten Stammdaten änderbar sein“.
