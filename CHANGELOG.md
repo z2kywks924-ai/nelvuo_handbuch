@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 02.01.2027 · NELVUO 1.498 · Preis oder Rate am Abreisetag ändern
+
+Mike 02.01.2027: „ich muss Preise auch am Abreisetag ändern können“.
+
+**In NELVUO (Repo nelvuo, beta.498)**
+- Dialog „Preis oder Rate ändern“: Abreise heute bleibt stehen, Preis/Rate speicherbar; neue Abreise frühestens morgen. Abgeschaltete Rate behält für bestehende Buchungen ihren Preis.
+
+**Im Handbuch**
+- Buchungsakte: „Preis oder Rate ändern“ ergänzt, Neuigkeiten: Abschnitt 1.498.
+
 ## 02.01.2027 · NELVUO 1.497 · Zahlungspunkt gelb bei Teilzahlung
 
 Mike 02.01.2027: „bei Teilzahlungen sollte der Punkt gelb sein, grün erst mit vollständiger Begleichung der Rechnung“.
