@@ -2,6 +2,15 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 02.01.2027 · NELVUO 1.500 · Rechnung aus der Buchungsakte ohne „Kopie“
+
+Mike 02.01.2027: „bitte beim Rechnungs Ausdruck aus der Buchungsakte diese nicht als Kopie bezeichnen, nur wenn die Rechnung aus dem Rechnungsarchiv ausgedruckt oder versand wird“.
+
+**In NELVUO (Repo nelvuo, beta.500)**
+- Druck/PDF/E-Mail aus der Buchungsakte = Original („Erneut drucken“); „KOPIE“ nur bei erneuter Ausgabe aus dem Rechnungsarchiv. Journal mit Herkunft.
+
+**Im Handbuch**
+- Rechnungen: Schritt „Original oder Kopie“, Neuigkeiten: Abschnitt 1.500.
 ## 02.01.2027 · NELVUO 1.499 · Check-out-Abfrage nach dem Ausdruck
 
 Mike 02.01.2027: „wenn die Rechnung am Abreisetag bezahlt wird sollte nach dem Ausdruck die Abfrage zum Checkout als Popup aufgehen“.
