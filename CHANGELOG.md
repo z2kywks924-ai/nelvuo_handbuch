@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 02.01.2027 · NELVUO 1.495 · Kassenbuch mit „Einkauf eintragen“, Menüpunkt Finanzen
+
+Mike 02.01.2027: „das Kassenbuch in dem ich alle Bewegungen sehe und ich auch Einkäufe eintragen kann“, „leg einen Button Finanzen in das linke Menü unter Verwaltung“.
+
+**In NELVUO (Repo nelvuo, beta.495)**
+- Menüpunkt Finanzen unter Verwaltung öffnet das Kassenbuch (vorher „Kassenbericht“) mit Bestand, „Einkauf eintragen“, „Einlage“, Stornieren.
+
+**Im Handbuch**
+- Finanzen › Kassenbuch neu, Auswertungen umbenannt, Neuigkeiten: Abschnitt 1.495.
+
 ## 01.01.2027 · NELVUO 1.494 · Split-Rechnung für alle Portale mit Vorabzahlung
 
 Mike 01.01.2027: „das war nicht nur für Expedia gedacht, ich habe mehrere OTAs die Vorabzahlung haben“.
