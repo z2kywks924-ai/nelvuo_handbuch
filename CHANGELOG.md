@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 02.01.2027 · NELVUO 1.496 · Knopf „Gesamt“
+
+Mike 02.01.2027: „da sollte ein Button hin ‚Gesamt‘“.
+
+**In NELVUO (Repo nelvuo, beta.496)**
+- Kontoblatt und Kassenbuch: Schnellwahl „Gesamt“ ab der ersten Buchung.
+
+**Im Handbuch**
+- Finanzen › Kassenbuch ergänzt, Neuigkeiten: Abschnitt 1.496.
+
 ## 02.01.2027 · NELVUO 1.495 · Kassenbuch mit „Einkauf eintragen“, Menüpunkt Finanzen
 
 Mike 02.01.2027: „das Kassenbuch in dem ich alle Bewegungen sehe und ich auch Einkäufe eintragen kann“, „leg einen Button Finanzen in das linke Menü unter Verwaltung“.
