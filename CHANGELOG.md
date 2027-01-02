@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jede NELVUO-Version, die Funktionen oder Hilfe ändert, bekommt hier einen Eintrag und auf der Seite `/neuigkeiten` einen Abschnitt.
 
+## 02.01.2027 · NELVUO 1.499 · Check-out-Abfrage nach dem Ausdruck
+
+Mike 02.01.2027: „wenn die Rechnung am Abreisetag bezahlt wird sollte nach dem Ausdruck die Abfrage zum Checkout als Popup aufgehen“.
+
+**In NELVUO (Repo nelvuo, beta.499)**
+- Nach dem Druck einer vollständig bezahlten Rechnung (oder der Zahlungsquittung) am Abreisetag: Popup „Rechnung bezahlt. Jetzt auschecken?“. Keine Abfrage bei Teilzahlung oder offener Rechnung.
+
+**Im Handbuch**
+- Check-in und Check-out: „Check-out-Abfrage nach dem Ausdruck“ ergänzt, Neuigkeiten: Abschnitt 1.499.
+
 ## 02.01.2027 · NELVUO 1.498 · Preis oder Rate am Abreisetag ändern
 
 Mike 02.01.2027: „ich muss Preise auch am Abreisetag ändern können“.
